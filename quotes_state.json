@@ -113843,7 +113843,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-02T18:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -114083,7 +114083,7 @@
    "relisted_count": 0,
    "relist_of": "2639074407",
    "first_seen": "2026-11-03T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -114363,7 +114363,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-11-03T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -114443,7 +114443,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-11-03T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -114483,7 +114483,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-03T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -114843,7 +114843,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-03T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -116247,7 +116247,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-11-03T18:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -117891,7 +117891,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-05T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -118166,8 +118166,8 @@
    "unit_key": "41465|진산마을성원상떼빌|A1|115|1|133.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-02",
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-11-05T14:00:08+09:00",
@@ -118655,7 +118655,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-05T18:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -118895,7 +118895,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-06T14:00:09+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -118935,7 +118935,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-06T14:00:09+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -121215,7 +121215,7 @@
    "relisted_count": 0,
    "relist_of": "2639074407",
    "first_seen": "2026-11-07T14:00:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -121735,7 +121735,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-11-07T18:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -122259,7 +122259,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-10T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -122294,8 +122294,8 @@
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|고|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-02",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-10T14:00:07+09:00",
@@ -123183,7 +123183,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-10T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -126280,7 +126280,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-12T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -126360,7 +126360,7 @@
    "relisted_count": 0,
    "relist_of": "2644867388",
    "first_seen": "2026-11-12T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -127804,7 +127804,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-13T08:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -127884,7 +127884,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-13T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -127924,7 +127924,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-13T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -129608,7 +129608,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-11-13T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -129688,7 +129688,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-11-13T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130128,7 +130128,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-13T18:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130208,7 +130208,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-13T18:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130328,7 +130328,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-13T18:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130532,7 +130532,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-14T08:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130976,7 +130976,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-14T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -131500,7 +131500,7 @@
    "relisted_count": 0,
    "relist_of": "2656044688",
    "first_seen": "2026-11-14T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -132224,7 +132224,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-17T08:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -133748,7 +133748,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-11-17T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -134748,7 +134748,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-11-17T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -134788,7 +134788,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-11-17T14:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -135748,7 +135748,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -135912,7 +135912,7 @@
    "relisted_count": 0,
    "relist_of": "2644867388",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -136272,7 +136272,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -137032,7 +137032,7 @@
    "relisted_count": 0,
    "relist_of": "2655436091",
    "first_seen": "2026-11-18T18:00:07+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -137596,7 +137596,7 @@
    "relisted_count": 0,
    "relist_of": "2636111405",
    "first_seen": "2026-11-19T14:00:08+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -138676,7 +138676,7 @@
    "relisted_count": 0,
    "relist_of": "2643069331",
    "first_seen": "2026-11-19T18:00:04+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -138720,7 +138720,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-19T18:00:04+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -139480,7 +139480,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140040,7 +140040,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140120,7 +140120,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140160,7 +140160,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140200,7 +140200,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140240,7 +140240,7 @@
    "relisted_count": 0,
    "relist_of": "2641126203",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -141684,7 +141684,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-20T18:00:38+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -141764,7 +141764,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-20T18:00:38+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143324,7 +143324,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-11-21T14:00:03+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143644,7 +143644,7 @@
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-11-21T14:00:03+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143684,7 +143684,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-11-21T18:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143724,7 +143724,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-21T18:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143884,7 +143884,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-21T18:00:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144004,7 +144004,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144044,7 +144044,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144084,7 +144084,7 @@
    "relisted_count": 0,
    "relist_of": "2639723831",
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144164,7 +144164,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-24T08:00:29+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144812,7 +144812,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-24T14:00:13+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -146572,7 +146572,7 @@
    "relisted_count": 0,
    "relist_of": "2654409373",
    "first_seen": "2026-11-24T14:00:13+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -147692,7 +147692,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-11-25T14:00:25+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -148052,7 +148052,7 @@
    "relisted_count": 0,
    "relist_of": "2641045372",
    "first_seen": "2026-11-25T14:00:25+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -148612,7 +148612,7 @@
    "relisted_count": 0,
    "relist_of": "2635613416",
    "first_seen": "2026-11-26T14:00:58+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -148892,7 +148892,7 @@
    "relisted_count": 0,
    "relist_of": "2638038600",
    "first_seen": "2026-11-26T14:00:58+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149052,7 +149052,7 @@
    "relisted_count": 0,
    "relist_of": "2657285803",
    "first_seen": "2026-11-26T14:00:58+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149732,7 +149732,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-26T18:02:09+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149772,7 +149772,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-26T18:02:09+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149816,7 +149816,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-27T08:00:22+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150456,7 +150456,7 @@
    "relisted_count": 0,
    "relist_of": "2660784316",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150900,7 +150900,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150940,7 +150940,7 @@
    "relisted_count": 0,
    "relist_of": "2658489313",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150980,7 +150980,7 @@
    "relisted_count": 0,
    "relist_of": "2661040053",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -151060,7 +151060,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -151180,7 +151180,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -152388,7 +152388,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-27T18:00:48+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -152508,7 +152508,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-27T18:00:48+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -152868,7 +152868,7 @@
    "relisted_count": 0,
    "relist_of": "2643202220",
    "first_seen": "2026-11-28T08:01:36+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153352,7 +153352,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-11-28T14:01:38+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153472,7 +153472,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-28T14:01:38+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153512,7 +153512,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-28T14:01:38+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153992,7 +153992,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-28T18:01:34+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154112,7 +154112,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-30T14:01:32+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154192,7 +154192,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154232,7 +154232,7 @@
    "relisted_count": 0,
    "relist_of": "2645657128",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154272,7 +154272,7 @@
    "relisted_count": 0,
    "relist_of": "2661756727",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154312,7 +154312,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154352,7 +154352,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154392,7 +154392,7 @@
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154432,7 +154432,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154472,7 +154472,7 @@
    "relisted_count": 0,
    "relist_of": "2652956552",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154512,7 +154512,7 @@
    "relisted_count": 0,
    "relist_of": "2659402405",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154552,7 +154552,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154592,7 +154592,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-01T08:00:23+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154752,7 +154752,7 @@
    "relisted_count": 0,
    "relist_of": "2660784316",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154912,7 +154912,7 @@
    "relisted_count": 0,
    "relist_of": "2636057719",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155021,7 +155021,7 @@
    "rent_man": 0,
    "realtor": "단지내미래(031-266-8100)공인중개사사무소",
    "cp_name": "부동산써브",
-   "feature": "입주협의  방확장 부분수리 입구동이라 상가 정류장편리함",
+   "feature": "입주협의  예전올수리 입구동이라 상가 정류장편리함",
    "confirm_ymd": "20261201",
    "same_addr_cnt": 1,
    "unit_key": "41465|진산마을성원상떼빌|A1|101|12|84.0|남동",
@@ -155032,7 +155032,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155072,7 +155072,7 @@
    "relisted_count": 0,
    "relist_of": "2659594302",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155112,7 +155112,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155152,7 +155152,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155232,7 +155232,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155272,7 +155272,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155592,7 +155592,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155672,7 +155672,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155712,7 +155712,7 @@
    "relisted_count": 0,
    "relist_of": "2660043616",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155752,7 +155752,7 @@
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155792,7 +155792,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155832,7 +155832,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155872,7 +155872,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155912,7 +155912,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155952,7 +155952,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155992,7 +155992,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156032,7 +156032,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156052,7 +156052,7 @@
    "area_supply": 136.0,
    "area": 101.0,
    "area_name": "136G",
-   "floor_self": "고",
+   "floor_self": "28",
    "floor_total": "38",
    "direction": "남동",
    "building_name": "6112",
@@ -156064,7 +156064,7 @@
    "feature": "41G I 전망 좋은 집 I 시에4 I LED조명 I 잘 관리된 집",
    "confirm_ymd": "20261201",
    "same_addr_cnt": 5,
-   "unit_key": "41117|e편한세상광교|A1|6112|고|101.0|남동",
+   "unit_key": "41117|e편한세상광교|A1|6112|28|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
    "miss_count": 0,
@@ -156072,7 +156072,7 @@
    "relisted_count": 0,
    "relist_of": "2652956552",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156112,7 +156112,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156152,7 +156152,7 @@
    "relisted_count": 0,
    "relist_of": "2659402405",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156192,7 +156192,7 @@
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156232,7 +156232,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156272,7 +156272,7 @@
    "relisted_count": 0,
    "relist_of": "2659402405",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156312,7 +156312,7 @@
    "relisted_count": 0,
    "relist_of": "2663916008",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156352,7 +156352,7 @@
    "relisted_count": 0,
    "relist_of": "2659402405",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156392,7 +156392,7 @@
    "relisted_count": 0,
    "relist_of": "2661591073",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156432,7 +156432,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156472,7 +156472,7 @@
    "relisted_count": 0,
    "relist_of": "2655184048",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156592,7 +156592,7 @@
    "relisted_count": 0,
    "relist_of": "2655794388",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156672,7 +156672,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156912,7 +156912,7 @@
    "relisted_count": 0,
    "relist_of": "2635611879",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156952,7 +156952,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157032,7 +157032,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157072,7 +157072,7 @@
    "relisted_count": 0,
    "relist_of": "2659411165",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157192,7 +157192,7 @@
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157272,7 +157272,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157312,7 +157312,7 @@
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157352,7 +157352,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157392,7 +157392,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157432,7 +157432,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157472,7 +157472,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157512,7 +157512,7 @@
    "relisted_count": 0,
    "relist_of": "2639723831",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157552,7 +157552,7 @@
    "relisted_count": 0,
    "relist_of": "2660784316",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157592,7 +157592,7 @@
    "relisted_count": 0,
    "relist_of": "2663882708",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157632,7 +157632,7 @@
    "relisted_count": 0,
    "relist_of": "2643643546",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157672,7 +157672,7 @@
    "relisted_count": 0,
    "relist_of": "2662892001",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157712,7 +157712,7 @@
    "relisted_count": 0,
    "relist_of": "2660814914",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157752,7 +157752,7 @@
    "relisted_count": 0,
    "relist_of": "2647656588",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157792,7 +157792,7 @@
    "relisted_count": 0,
    "relist_of": "2643899248",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157832,7 +157832,7 @@
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157872,7 +157872,7 @@
    "relisted_count": 0,
    "relist_of": "2643899248",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157912,7 +157912,7 @@
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157952,7 +157952,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157992,7 +157992,7 @@
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158032,7 +158032,7 @@
    "relisted_count": 0,
    "relist_of": "2654506709",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158072,7 +158072,7 @@
    "relisted_count": 0,
    "relist_of": "2657285803",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158112,7 +158112,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158152,7 +158152,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158192,7 +158192,7 @@
    "relisted_count": 0,
    "relist_of": "2661040053",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158232,7 +158232,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158272,7 +158272,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158312,7 +158312,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158352,7 +158352,7 @@
    "relisted_count": 0,
    "relist_of": "2661040053",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158392,7 +158392,7 @@
    "relisted_count": 0,
    "relist_of": "2654151587",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158432,7 +158432,7 @@
    "relisted_count": 0,
    "relist_of": "2656348073",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158472,7 +158472,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158512,7 +158512,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158552,7 +158552,7 @@
    "relisted_count": 0,
    "relist_of": "2641045200",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158592,7 +158592,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158632,7 +158632,7 @@
    "relisted_count": 0,
    "relist_of": "2641045372",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158672,7 +158672,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158712,7 +158712,7 @@
    "relisted_count": 0,
    "relist_of": "2661103118",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158752,7 +158752,7 @@
    "relisted_count": 0,
    "relist_of": "2660043616",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158792,7 +158792,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158832,7 +158832,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158872,7 +158872,7 @@
    "relisted_count": 0,
    "relist_of": "2658594496",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158912,7 +158912,7 @@
    "relisted_count": 0,
    "relist_of": "2663068116",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158952,12 +158952,172 @@
    "relisted_count": 0,
    "relist_of": "2655184048",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-02T14:01:01+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
    "gone_date": null,
    "price_history": [
     {
      "date": "2026-12-02",
      "price": 120000
+    }
+   ]
+  },
+  "2665467052": {
+   "article_no": "2665467052",
+   "complex": "시흥목감 리벤티움",
+   "naver_id": "166117",
+   "apt_nm": "리벤티움",
+   "lawd_cd": "41390",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 85.0,
+   "area": 59.0,
+   "area_name": "85A2",
+   "floor_self": "중",
+   "floor_total": "21",
+   "direction": "남",
+   "building_name": "1109",
+   "price": 45000,
+   "price_raw": "4억 5,000",
+   "rent_man": 0,
+   "realtor": "리벤티움 공인중개사사무소",
+   "cp_name": "부동산써브",
+   "feature": "빠른입주가능.초중고 인접,  수변산책로, 신안산선목감역 계통예정",
+   "confirm_ymd": "20261202",
+   "same_addr_cnt": 2,
+   "unit_key": "41390|시흥목감 리벤티움|A1|1109|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2635945811",
+   "first_seen": "2026-12-02T18:01:16+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price": 45000
+    }
+   ]
+  },
+  "2665531400": {
+   "article_no": "2665531400",
+   "complex": "시흥목감 리벤티움",
+   "naver_id": "166117",
+   "apt_nm": "리벤티움",
+   "lawd_cd": "41390",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 85.0,
+   "area": 59.0,
+   "area_name": "85A2",
+   "floor_self": "중",
+   "floor_total": "21",
+   "direction": "남",
+   "building_name": "1109",
+   "price": 45000,
+   "price_raw": "4억 5,000",
+   "rent_man": 0,
+   "realtor": "목감 황금손 공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "즉시 입주 가능, 초,고 인근, 생활편리성G, 대단지 중심가",
+   "confirm_ymd": "20261202",
+   "same_addr_cnt": 2,
+   "unit_key": "41390|시흥목감 리벤티움|A1|1109|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2635945811",
+   "first_seen": "2026-12-02T18:01:16+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price": 45000
+    }
+   ]
+  },
+  "2665511270": {
+   "article_no": "2665511270",
+   "complex": "진산마을성원상떼빌",
+   "naver_id": "2221",
+   "apt_nm": "진산마을성원상떼빌",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 161.0,
+   "area": 133.0,
+   "area_name": "161",
+   "floor_self": "1",
+   "floor_total": "20",
+   "direction": "남동",
+   "building_name": "115",
+   "price": 97000,
+   "price_raw": "9억 7,000",
+   "rent_man": 0,
+   "realtor": "진선미공인중개사사무소",
+   "cp_name": "한경부동산",
+   "feature": "입구방확장 아이들키우기좋음 이현중학군",
+   "confirm_ymd": "20261202",
+   "same_addr_cnt": 4,
+   "unit_key": "41465|진산마을성원상떼빌|A1|115|1|133.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2642907420",
+   "first_seen": "2026-12-02T18:01:16+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price": 97000
+    }
+   ]
+  },
+  "2665491017": {
+   "article_no": "2665491017",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 159.0,
+   "area": 127.0,
+   "area_name": "159",
+   "floor_self": "18",
+   "floor_total": "19",
+   "direction": "남동",
+   "building_name": "305",
+   "price": 140000,
+   "price_raw": "14억",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "전체올수리 전망좋은 로얄동 성복역롯데몰도보7분 초품아",
+   "confirm_ymd": "20261202",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|서원마을3단지아이파크|A1|305|18|127.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": null,
+   "first_seen": "2026-12-02T18:01:16+09:00",
+   "last_seen": "2026-12-02T18:01:16+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price": 140000
     }
    ]
   }
@@ -159020,11 +159180,11 @@
    "active_cnt": 14
   },
   "시흥목감 리벤티움": {
-   "last_ok": "2026-12-02T14:01:01+09:00",
-   "active_cnt": 27
+   "last_ok": "2026-12-02T18:01:16+09:00",
+   "active_cnt": 29
   },
   "성복역 현대홈타운": {
-   "last_ok": "2026-12-02T14:01:01+09:00",
+   "last_ok": "2026-12-02T18:01:16+09:00",
    "active_cnt": 45
   },
   "수지구청 신정7단지 24평": {
@@ -159052,8 +159212,8 @@
    "active_cnt": 8
   },
   "서원마을3단지아이파크": {
-   "last_ok": "2026-12-02T14:01:01+09:00",
-   "active_cnt": 45
+   "last_ok": "2026-12-02T18:01:16+09:00",
+   "active_cnt": 46
   },
   "진산마을성원상떼빌 32평": {
    "last_ok": "2026-08-11T18:00:07+09:00",
@@ -159064,18 +159224,18 @@
    "active_cnt": 20
   },
   "진산마을성원상떼빌": {
-   "last_ok": "2026-12-02T14:01:01+09:00",
-   "active_cnt": 34
+   "last_ok": "2026-12-02T18:01:16+09:00",
+   "active_cnt": 35
   },
   "분당 시범우성 29, 32평": {
    "last_ok": "2026-08-25T18:00:07+09:00",
    "active_cnt": 130
   },
   "e편한세상광교": {
-   "last_ok": "2026-12-02T14:01:01+09:00",
+   "last_ok": "2026-12-02T18:01:16+09:00",
    "active_cnt": 60
   }
  },
  "tracking_since": "2026-06-14",
- "last_run": "2026-12-02T14:01:01+09:00"
+ "last_run": "2026-12-02T18:01:16+09:00"
 }
