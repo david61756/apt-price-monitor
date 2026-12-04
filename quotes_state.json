@@ -117882,7 +117882,7 @@
    "cp_name": "매경부동산",
    "feature": "트인조망, 채광좋음, 주인거주관리잘된집",
    "confirm_ymd": "20261105",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -117891,7 +117891,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-05T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -118655,7 +118655,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-05T18:00:07+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -118895,7 +118895,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-06T14:00:09+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -118935,7 +118935,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-06T14:00:09+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -121206,7 +121206,7 @@
    "cp_name": "부동산뱅크",
    "feature": "추천 확트인전망 주인거주 목감예정역도보가능 초중고인접",
    "confirm_ymd": "20261107",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -121215,7 +121215,7 @@
    "relisted_count": 0,
    "relist_of": "2639074407",
    "first_seen": "2026-11-07T14:00:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -121730,8 +121730,8 @@
    "unit_key": "41465|진산마을성원상떼빌|A1|115|1|133.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-11-07T18:00:07+09:00",
@@ -122259,7 +122259,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-10T14:00:07+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -123183,7 +123183,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-10T14:00:07+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -126280,7 +126280,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-12T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -126360,7 +126360,7 @@
    "relisted_count": 0,
    "relist_of": "2644867388",
    "first_seen": "2026-11-12T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -127804,7 +127804,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-13T08:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -127875,7 +127875,7 @@
    "cp_name": "매경부동산",
    "feature": "一목감역예정지도보권一 마트.학원.편의시설인접,거주만족도좋음,초중고인접",
    "confirm_ymd": "20261113",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -127884,7 +127884,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-13T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -127915,7 +127915,7 @@
    "cp_name": "매경부동산",
    "feature": ". 목 감 . 상 권. 입지 좋은 단지.  초등 고등 인접. 컨디션좋은집",
    "confirm_ymd": "20261113",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -127924,7 +127924,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-13T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -129603,8 +129603,8 @@
    "unit_key": "41117|e편한세상광교|A1|6116|저|101.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-11-13T14:00:08+09:00",
@@ -129683,8 +129683,8 @@
    "unit_key": "41117|e편한세상광교|A1|6104|저|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-11-13T14:00:08+09:00",
@@ -130128,7 +130128,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-13T18:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130208,7 +130208,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-13T18:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130328,7 +130328,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-13T18:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130532,7 +130532,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-14T08:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -130976,7 +130976,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-14T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -131500,7 +131500,7 @@
    "relisted_count": 0,
    "relist_of": "2656044688",
    "first_seen": "2026-11-14T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -132224,7 +132224,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-17T08:00:07+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -133748,7 +133748,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-11-17T14:00:07+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -134748,7 +134748,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-11-17T14:00:07+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -134788,7 +134788,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-11-17T14:00:07+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -135739,7 +135739,7 @@
    "cp_name": "매경부동산",
    "feature": "탁트인 전망, 초중고 인접, 교통 상권 이용편리, 이사협의",
    "confirm_ymd": "20261118",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -135748,7 +135748,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -135912,7 +135912,7 @@
    "relisted_count": 0,
    "relist_of": "2644867388",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -136272,7 +136272,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -137032,7 +137032,7 @@
    "relisted_count": 0,
    "relist_of": "2655436091",
    "first_seen": "2026-11-18T18:00:07+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -137596,7 +137596,7 @@
    "relisted_count": 0,
    "relist_of": "2636111405",
    "first_seen": "2026-11-19T14:00:08+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -138667,7 +138667,7 @@
    "cp_name": "매경부동산",
    "feature": "신분당선,최고 학군,개발호재소유주직접 세안고",
    "confirm_ymd": "20261119",
-   "same_addr_cnt": 3,
+   "same_addr_cnt": 4,
    "unit_key": "41465|진산마을성원상떼빌|A1|101|11|84.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -138676,7 +138676,7 @@
    "relisted_count": 0,
    "relist_of": "2643069331",
    "first_seen": "2026-11-19T18:00:04+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -138720,7 +138720,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-19T18:00:04+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -139480,7 +139480,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140040,7 +140040,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140120,7 +140120,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140151,7 +140151,7 @@
    "cp_name": "부동산써브",
    "feature": "세안고 화2수리 씽크대교체 입구동이랑 생활편리 플랫폼시티인접지역",
    "confirm_ymd": "20261120",
-   "same_addr_cnt": 3,
+   "same_addr_cnt": 4,
    "unit_key": "41465|진산마을성원상떼빌|A1|101|11|84.0|남동",
    "unit_key_confident": true,
    "status": "active",
@@ -140160,7 +140160,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140200,7 +140200,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140240,7 +140240,7 @@
    "relisted_count": 0,
    "relist_of": "2641126203",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -141684,7 +141684,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-20T18:00:38+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -141764,7 +141764,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-20T18:00:38+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143324,7 +143324,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-11-21T14:00:03+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143644,7 +143644,7 @@
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-11-21T14:00:03+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143684,7 +143684,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-11-21T18:00:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143724,7 +143724,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-21T18:00:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143995,7 +143995,7 @@
    "cp_name": "매경부동산",
    "feature": "채광, 조망 좋음, 상권이용 편리, 초, 고교 인접",
    "confirm_ymd": "20261123",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -144004,7 +144004,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144044,7 +144044,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144084,7 +144084,7 @@
    "relisted_count": 0,
    "relist_of": "2639723831",
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144164,7 +144164,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-24T08:00:29+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144803,7 +144803,7 @@
    "cp_name": "매경부동산",
    "feature": "입 주,트인조망,목감역예정지도보가능,상권.교통 편리한 단지,집상태 깔끔",
    "confirm_ymd": "20261124",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -144812,7 +144812,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-24T14:00:13+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -146567,8 +146567,8 @@
    "unit_key": "41117|e편한세상광교|A1|6104|중|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2654409373",
    "first_seen": "2026-11-24T14:00:13+09:00",
@@ -148052,7 +148052,7 @@
    "relisted_count": 0,
    "relist_of": "2641045372",
    "first_seen": "2026-11-25T14:00:25+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -148612,7 +148612,7 @@
    "relisted_count": 0,
    "relist_of": "2635613416",
    "first_seen": "2026-11-26T14:00:58+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -148892,7 +148892,7 @@
    "relisted_count": 0,
    "relist_of": "2638038600",
    "first_seen": "2026-11-26T14:00:58+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149052,7 +149052,7 @@
    "relisted_count": 0,
    "relist_of": "2657285803",
    "first_seen": "2026-11-26T14:00:58+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149732,7 +149732,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-26T18:02:09+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149772,7 +149772,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-26T18:02:09+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149816,7 +149816,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-27T08:00:22+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150891,7 +150891,7 @@
    "cp_name": "아실",
    "feature": "세끼고,입구동,부분수리로 깨끗,신분당선,개발호재,최고학군,관리비 저렴",
    "confirm_ymd": "20261127",
-   "same_addr_cnt": 3,
+   "same_addr_cnt": 4,
    "unit_key": "41465|진산마을성원상떼빌|A1|101|11|84.0|남동",
    "unit_key_confident": true,
    "status": "active",
@@ -150900,7 +150900,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150940,7 +150940,7 @@
    "relisted_count": 0,
    "relist_of": "2658489313",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150980,7 +150980,7 @@
    "relisted_count": 0,
    "relist_of": "2661040053",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -151055,8 +151055,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|301|3|84.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-11-27T14:00:57+09:00",
@@ -152388,7 +152388,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-27T18:00:48+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -152508,7 +152508,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-27T18:00:48+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -152868,7 +152868,7 @@
    "relisted_count": 0,
    "relist_of": "2643202220",
    "first_seen": "2026-11-28T08:01:36+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153352,7 +153352,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-11-28T14:01:38+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153472,7 +153472,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-28T14:01:38+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153512,7 +153512,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-28T14:01:38+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153992,7 +153992,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-28T18:01:34+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154112,7 +154112,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-30T14:01:32+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154743,7 +154743,7 @@
    "cp_name": "매경부동산",
    "feature": "성복역 롯데몰 6분컷  귀한 24P 실입주 매물 채광 뷰 최고 초품아",
    "confirm_ymd": "20261201",
-   "same_addr_cnt": 3,
+   "same_addr_cnt": 4,
    "unit_key": "41465|성복역 현대홈타운|A1|206|12|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -154752,7 +154752,7 @@
    "relisted_count": 0,
    "relist_of": "2660784316",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154912,7 +154912,7 @@
    "relisted_count": 0,
    "relist_of": "2636057719",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155032,7 +155032,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155072,7 +155072,7 @@
    "relisted_count": 0,
    "relist_of": "2659594302",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155112,7 +155112,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155152,7 +155152,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155272,7 +155272,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155592,7 +155592,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155672,7 +155672,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155707,8 +155707,8 @@
    "unit_key": "41117|e편한세상광교|A1|6112|28|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2660043616",
    "first_seen": "2026-12-01T14:01:02+09:00",
@@ -155752,7 +155752,7 @@
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155787,8 +155787,8 @@
    "unit_key": "41117|e편한세상광교|A1|6118|13|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-01T14:01:02+09:00",
@@ -155832,7 +155832,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155872,7 +155872,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155912,7 +155912,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155952,7 +155952,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155992,7 +155992,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156032,7 +156032,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156072,7 +156072,7 @@
    "relisted_count": 0,
    "relist_of": "2652956552",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156112,7 +156112,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156147,8 +156147,8 @@
    "unit_key": "41117|e편한세상광교|A1|6108|저|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2659402405",
    "first_seen": "2026-12-01T14:01:02+09:00",
@@ -156192,7 +156192,7 @@
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156227,8 +156227,8 @@
    "unit_key": "41117|e편한세상광교|A1|6104|저|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-01T14:01:02+09:00",
@@ -156267,8 +156267,8 @@
    "unit_key": "41117|e편한세상광교|A1|6108|저|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2659402405",
    "first_seen": "2026-12-01T14:01:02+09:00",
@@ -156307,8 +156307,8 @@
    "unit_key": "41117|e편한세상광교|A1|6122|중|100.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2663916008",
    "first_seen": "2026-12-01T14:01:02+09:00",
@@ -156392,7 +156392,7 @@
    "relisted_count": 0,
    "relist_of": "2661591073",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156467,8 +156467,8 @@
    "unit_key": "41117|e편한세상광교|B1|6112|고|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2655184048",
    "first_seen": "2026-12-01T14:01:02+09:00",
@@ -156587,8 +156587,8 @@
    "unit_key": "41117|e편한세상광교|B1|6112|고|101.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2655794388",
    "first_seen": "2026-12-01T14:01:02+09:00",
@@ -156663,7 +156663,7 @@
    "cp_name": "매경부동산",
    "feature": "트인조망. 수변산책로. 초중고 인접. 상권편리. 상태최상. 빠른입주협의",
    "confirm_ymd": "20261201",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -156672,7 +156672,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156907,8 +156907,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|205|고|84.0|동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2635611879",
    "first_seen": "2026-12-01T18:01:05+09:00",
@@ -156956,7 +156956,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157031,8 +157031,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|303|14|127.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-12-01T18:01:05+09:00",
@@ -157076,7 +157076,7 @@
    "relisted_count": 0,
    "relist_of": "2659411165",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157191,8 +157191,8 @@
    "unit_key": "41117|e편한세상광교|A1|6122|13|100.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-12-01T18:01:05+09:00",
@@ -157276,7 +157276,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157316,7 +157316,7 @@
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157356,7 +157356,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157396,7 +157396,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157507,7 +157507,7 @@
    "cp_name": "매경부동산",
    "feature": "유치원과초중고,어울림센터 ,편의시설,목감역이 가까운 목감의 대단지 아파",
    "confirm_ymd": "20261201",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|중|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -157516,7 +157516,7 @@
    "relisted_count": 0,
    "relist_of": "2639723831",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157596,7 +157596,7 @@
    "relisted_count": 0,
    "relist_of": "2663882708",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157876,7 +157876,7 @@
    "relisted_count": 0,
    "relist_of": "2643899248",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157916,7 +157916,7 @@
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157956,7 +157956,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158116,7 +158116,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158156,7 +158156,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158196,7 +158196,7 @@
    "relisted_count": 0,
    "relist_of": "2661040053",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158236,7 +158236,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158276,7 +158276,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158436,7 +158436,7 @@
    "relisted_count": 0,
    "relist_of": "2656348073",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158596,7 +158596,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158676,7 +158676,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158751,8 +158751,8 @@
    "unit_key": "41117|e편한세상광교|A1|6112|28|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2660043616",
    "first_seen": "2026-12-02T14:01:01+09:00",
@@ -158791,8 +158791,8 @@
    "unit_key": "41117|e편한세상광교|A1|6118|13|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-02T14:01:01+09:00",
@@ -158871,8 +158871,8 @@
    "unit_key": "41117|e편한세상광교|B1|6118|중|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2658594496",
    "first_seen": "2026-12-02T14:01:01+09:00",
@@ -158911,8 +158911,8 @@
    "unit_key": "41117|e편한세상광교|B1|6103|중|101.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2663068116",
    "first_seen": "2026-12-02T14:01:01+09:00",
@@ -158951,8 +158951,8 @@
    "unit_key": "41117|e편한세상광교|B1|6112|고|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2655184048",
    "first_seen": "2026-12-02T14:01:01+09:00",
@@ -158996,7 +158996,7 @@
    "relisted_count": 0,
    "relist_of": "2635945811",
    "first_seen": "2026-12-02T18:01:16+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159036,7 +159036,7 @@
    "relisted_count": 0,
    "relist_of": "2635945811",
    "first_seen": "2026-12-02T18:01:16+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159076,7 +159076,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-12-02T18:01:16+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159231,8 +159231,8 @@
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159276,7 +159276,7 @@
    "relisted_count": 0,
    "relist_of": "2635945811",
    "first_seen": "2026-12-03T14:00:32+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159311,8 +159311,8 @@
    "unit_key": "41390|시흥목감 리벤티움|A1|1109|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2635945811",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159351,8 +159351,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|206|12|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2660784316",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159391,8 +159391,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|201|17|84.0|동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2643643546",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159431,8 +159431,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|201|6|84.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2662892001",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159471,8 +159471,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|206|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2660814914",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159511,8 +159511,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|205|중|84.0|동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159551,8 +159551,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|203|고|84.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2647656588",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159591,8 +159591,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|204|중|84.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2643899248",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159636,7 +159636,7 @@
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-03T14:00:32+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159671,8 +159671,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|203|저|84.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2654506709",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159711,8 +159711,8 @@
    "unit_key": "41465|성복역 현대홈타운|A1|205|2|84.0|동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2657285803",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159751,8 +159751,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|305|고|127.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159791,8 +159791,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|303|3|127.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2661040053",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159836,7 +159836,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-03T14:00:32+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159876,7 +159876,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-12-03T14:00:32+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159911,8 +159911,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|301|3|84.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159951,8 +159951,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|304|중|127.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2641045200",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -159996,7 +159996,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-03T14:00:32+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160031,8 +160031,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|302|중|84.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -160071,8 +160071,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|303|고|127.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2641045372",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -160111,8 +160111,8 @@
    "unit_key": "41465|서원마을3단지아이파크|A1|306|중|127.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2654151587",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -160156,7 +160156,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-03T14:00:32+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160191,8 +160191,8 @@
    "unit_key": "41465|서원마을3단지아이파크|B1|304|중|127.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-04",
    "relisted_count": 0,
    "relist_of": "2661103118",
    "first_seen": "2026-12-03T14:00:32+09:00",
@@ -160236,7 +160236,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-12-03T18:01:16+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160276,7 +160276,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-03T18:01:16+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160316,7 +160316,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-03T18:01:16+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160347,7 +160347,7 @@
    "cp_name": "매경부동산",
    "feature": "추천, 해잘들고 탁트인뷰, 집상태 굿, 유초중고학원 등 학세권, 교통편리",
    "confirm_ymd": "20261204",
-   "same_addr_cnt": 11,
+   "same_addr_cnt": 12,
    "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -160356,7 +160356,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160396,7 +160396,7 @@
    "relisted_count": 0,
    "relist_of": "2645657128",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160436,7 +160436,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160476,7 +160476,7 @@
    "relisted_count": 0,
    "relist_of": "2652956552",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160516,7 +160516,7 @@
    "relisted_count": 0,
    "relist_of": "2661756727",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160556,7 +160556,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160596,7 +160596,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160636,7 +160636,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160676,7 +160676,7 @@
    "relisted_count": 0,
    "relist_of": "2659402405",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160716,7 +160716,7 @@
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160756,7 +160756,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160796,7 +160796,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160836,7 +160836,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160876,7 +160876,7 @@
    "relisted_count": 0,
    "relist_of": "2659402405",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160916,7 +160916,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160956,7 +160956,1767 @@
    "relisted_count": 0,
    "relist_of": "2663212572",
    "first_seen": "2026-12-04T08:00:27+09:00",
-   "last_seen": "2026-12-04T08:00:27+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 120000
+    }
+   ]
+  },
+  "2665875152": {
+   "article_no": "2665875152",
+   "complex": "시흥목감 리벤티움",
+   "naver_id": "166117",
+   "apt_nm": "리벤티움",
+   "lawd_cd": "41390",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 85.0,
+   "area": 59.0,
+   "area_name": "85A1",
+   "floor_self": "12",
+   "floor_total": "21",
+   "direction": "남서",
+   "building_name": "1111",
+   "price": 45000,
+   "price_raw": "4억 5,000",
+   "rent_man": 0,
+   "realtor": "목감 황금손 공인중개사사무소",
+   "cp_name": "부동산포스",
+   "feature": "U 황금손 생활 인프라 완벽한 목감대단지 ,로얄동 로얄층 놓치지마세요",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 12,
+   "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2638978838",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 45000
+    }
+   ]
+  },
+  "2665906531": {
+   "article_no": "2665906531",
+   "complex": "시흥목감 리벤티움",
+   "naver_id": "166117",
+   "apt_nm": "리벤티움",
+   "lawd_cd": "41390",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 85.0,
+   "area": 59.0,
+   "area_name": "85A1",
+   "floor_self": "12",
+   "floor_total": "21",
+   "direction": "남",
+   "building_name": "1111",
+   "price": 45000,
+   "price_raw": "4억 5,000",
+   "rent_man": 0,
+   "realtor": "해밀합동 공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "트인조망,초중인접,상권이용편리,교통편리",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 12,
+   "unit_key": "41390|시흥목감 리벤티움|A1|1111|12|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2639074407",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 45000
+    }
+   ]
+  },
+  "2665875250": {
+   "article_no": "2665875250",
+   "complex": "시흥목감 리벤티움",
+   "naver_id": "166117",
+   "apt_nm": "리벤티움",
+   "lawd_cd": "41390",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 85.0,
+   "area": 59.0,
+   "area_name": "85A2",
+   "floor_self": "중",
+   "floor_total": "21",
+   "direction": "남",
+   "building_name": "1109",
+   "price": 45000,
+   "price_raw": "4억 5,000",
+   "rent_man": 0,
+   "realtor": "목감 황금손 공인중개사사무소",
+   "cp_name": "부동산포스",
+   "feature": "U 황금손 생활 인프라 완벽한 목감대단지 ,로얄동 로얄층 놓치지마세요",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41390|시흥목감 리벤티움|A1|1109|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2635945811",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 45000
+    }
+   ]
+  },
+  "2665844904": {
+   "article_no": "2665844904",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 81.0,
+   "area": 59.0,
+   "area_name": "81",
+   "floor_self": "12",
+   "floor_total": "18",
+   "direction": "남",
+   "building_name": "206",
+   "price": 109500,
+   "price_raw": "10억 9,500",
+   "rent_man": 0,
+   "realtor": "골드(898-0770)공인중개사사무소",
+   "cp_name": "이실장플러스",
+   "feature": "성복역 롯데몰 6분컷  귀한 24P 실입주 매물 채광 뷰 최고 초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41465|성복역 현대홈타운|A1|206|12|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2660784316",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 109500
+    }
+   ]
+  },
+  "2665882393": {
+   "article_no": "2665882393",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "17",
+   "floor_total": "20",
+   "direction": "동",
+   "building_name": "201",
+   "price": 120000,
+   "price_raw": "12억",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "최근올수리 전망좋은 실입주 매물",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|성복역 현대홈타운|A1|201|17|84.0|동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2643643546",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 120000
+    }
+   ]
+  },
+  "2665887685": {
+   "article_no": "2665887685",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "6",
+   "floor_total": "20",
+   "direction": "남동",
+   "building_name": "201",
+   "price": 116000,
+   "price_raw": "11억 6,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "실입주가능 전망굿 예전올수리 성복역롯데몰도보5분 초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|성복역 현대홈타운|A1|201|6|84.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2662892001",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 116000
+    }
+   ]
+  },
+  "2665875162": {
+   "article_no": "2665875162",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 81.0,
+   "area": 59.0,
+   "area_name": "81",
+   "floor_self": "12",
+   "floor_total": "18",
+   "direction": "남",
+   "building_name": "206",
+   "price": 109500,
+   "price_raw": "10억 9,500",
+   "rent_man": 0,
+   "realtor": "현대홈타운031-262-7100공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "입주가,남향,깨끗하게관리잘된집,심곡초품아,성복역롯데몰인접",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41465|성복역 현대홈타운|A1|206|12|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2660784316",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 109500
+    }
+   ]
+  },
+  "2665888383": {
+   "article_no": "2665888383",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "저",
+   "floor_total": "18",
+   "direction": "남동",
+   "building_name": "203",
+   "price": 116000,
+   "price_raw": "11억 6,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "귀한남향집 성복역롯데몰도보5분 심곡초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|성복역 현대홈타운|A1|203|저|84.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2654506709",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 116000
+    }
+   ]
+  },
+  "2665883645": {
+   "article_no": "2665883645",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 81.0,
+   "area": 59.0,
+   "area_name": "81",
+   "floor_self": "중",
+   "floor_total": "18",
+   "direction": "남동",
+   "building_name": "206",
+   "price": 109500,
+   "price_raw": "10억 9,500",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "귀한실입주매물 성복역롯데몰도보5분",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41465|성복역 현대홈타운|A1|206|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2660814914",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 109500
+    }
+   ]
+  },
+  "2665883087": {
+   "article_no": "2665883087",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "중",
+   "floor_total": "20",
+   "direction": "남",
+   "building_name": "204",
+   "price": 123000,
+   "price_raw": "12억 3,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "정남향 조용한로얄동 부분수리 초품아 성복역롯데몰도보5분",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|성복역 현대홈타운|A1|204|중|84.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2643899248",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 123000
+    }
+   ]
+  },
+  "2665877809": {
+   "article_no": "2665877809",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "고",
+   "floor_total": "20",
+   "direction": "동",
+   "building_name": "205",
+   "price": 118000,
+   "price_raw": "11억 8,000",
+   "rent_man": 0,
+   "realtor": "현대홈타운031-262-7100공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "입주가능,확장일부수리,성복역롯데몰인접,지하주차장연결편리해요",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|성복역 현대홈타운|A1|205|고|84.0|동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2635611879",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 118000
+    }
+   ]
+  },
+  "2665876527": {
+   "article_no": "2665876527",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "고",
+   "floor_total": "18",
+   "direction": "남",
+   "building_name": "203",
+   "price": 114000,
+   "price_raw": "11억 4,000",
+   "rent_man": 0,
+   "realtor": "현대홈타운031-262-7100공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "급매입주가 남향,깨끗하게관리잘된집,지하주차장연결편리해요,성복역롯데몰인접",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|성복역 현대홈타운|A1|203|고|84.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2647656588",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 114000
+    }
+   ]
+  },
+  "2665876448": {
+   "article_no": "2665876448",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "중",
+   "floor_total": "20",
+   "direction": "동",
+   "building_name": "205",
+   "price": 115000,
+   "price_raw": "11억 5,000",
+   "rent_man": 0,
+   "realtor": "현대홈타운031-262-7100공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "싱크대 신발장 전등 도배장판 앞뒤 베란다페인트칠 화장실수리,집상태굿",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|성복역 현대홈타운|A1|205|중|84.0|동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2643923857",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 115000
+    }
+   ]
+  },
+  "2665882075": {
+   "article_no": "2665882075",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "2",
+   "floor_total": "20",
+   "direction": "동",
+   "building_name": "205",
+   "price": 112000,
+   "price_raw": "11억 2,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "실입주가능매물 성복역롯데몰도보5분 지하주차장연결편리",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 2,
+   "unit_key": "41465|성복역 현대홈타운|A1|205|2|84.0|동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2657285803",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 112000
+    }
+   ]
+  },
+  "2665921949": {
+   "article_no": "2665921949",
+   "complex": "성복역 현대홈타운",
+   "naver_id": "8692",
+   "apt_nm": "성복역현대홈타운",
+   "lawd_cd": "41465",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "저",
+   "floor_total": "20",
+   "direction": "동",
+   "building_name": "205",
+   "price": 65000,
+   "price_raw": "6억 5,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "관리잘된집 화장실2개수리완료 성복역롯데몰도보5분 초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|성복역 현대홈타운|B1|205|저|84.0|동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2649479105",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 65000
+    }
+   ]
+  },
+  "2665962967": {
+   "article_no": "2665962967",
+   "complex": "진산마을성원상떼빌",
+   "naver_id": "2221",
+   "apt_nm": "진산마을성원상떼빌",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 161.0,
+   "area": 133.0,
+   "area_name": "161",
+   "floor_self": "1",
+   "floor_total": "20",
+   "direction": "남동",
+   "building_name": "115",
+   "price": 97000,
+   "price_raw": "9억 7,000",
+   "rent_man": 0,
+   "realtor": "성원(031-261-5050)공인중개사사무소",
+   "cp_name": "아실",
+   "feature": "1층의메리트.쥔거주깨끗방1확장.숲세권.플랫폼시티호재.이현학군지.성복역도보",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41465|진산마을성원상떼빌|A1|115|1|133.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2642907420",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 97000
+    }
+   ]
+  },
+  "2665880285": {
+   "article_no": "2665880285",
+   "complex": "진산마을성원상떼빌",
+   "naver_id": "2221",
+   "apt_nm": "진산마을성원상떼빌",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 108.0,
+   "area": 84.0,
+   "area_name": "108",
+   "floor_self": "11",
+   "floor_total": "20",
+   "direction": "남동",
+   "building_name": "101",
+   "price": 100000,
+   "price_raw": "10억",
+   "rent_man": 0,
+   "realtor": "고려(진산마을262-2400) 공인중개사사무소",
+   "cp_name": "부동산써브",
+   "feature": "세안고, 부분수리, 입구동,명문학군,신분당선도보이용가능",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41465|진산마을성원상떼빌|A1|101|11|84.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2652539674",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 100000
+    }
+   ]
+  },
+  "2665879667": {
+   "article_no": "2665879667",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 159.0,
+   "area": 127.0,
+   "area_name": "159",
+   "floor_self": "14",
+   "floor_total": "17",
+   "direction": "남동",
+   "building_name": "303",
+   "price": 119800,
+   "price_raw": "11억 9,800",
+   "rent_man": 0,
+   "realtor": "현대홈타운031-262-7100공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "공실, 집 보기 쉬워요,심곡초품아,성복역롯데몰인접,잔금전수리협의가능",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 6,
+   "unit_key": "41465|서원마을3단지아이파크|A1|303|14|127.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2640895857",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 119800
+    }
+   ]
+  },
+  "2665931166": {
+   "article_no": "2665931166",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 113.0,
+   "area": 84.0,
+   "area_name": "113",
+   "floor_self": "3",
+   "floor_total": "20",
+   "direction": "남동",
+   "building_name": "301",
+   "price": 125000,
+   "price_raw": "12억 5,000",
+   "rent_man": 0,
+   "realtor": "현대(272-5200)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "34P 주인거주 입주협의가능 초품아 성복역도보권",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41465|서원마을3단지아이파크|A1|301|3|84.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2641045282",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 125000
+    }
+   ]
+  },
+  "2665889854": {
+   "article_no": "2665889854",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 113.0,
+   "area": 84.0,
+   "area_name": "113",
+   "floor_self": "3",
+   "floor_total": "20",
+   "direction": "남동",
+   "building_name": "301",
+   "price": 125000,
+   "price_raw": "12억 5,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "귀한 실입주화장실씽크대일부수리 성복역 롯데몰도보7분 초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41465|서원마을3단지아이파크|A1|301|3|84.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2641045282",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 125000
+    }
+   ]
+  },
+  "2665889371": {
+   "article_no": "2665889371",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 159.0,
+   "area": 127.0,
+   "area_name": "159",
+   "floor_self": "3",
+   "floor_total": "17",
+   "direction": "남동",
+   "building_name": "303",
+   "price": 114800,
+   "price_raw": "11억 4,800",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "실입주가능 조용하고 전망 좋아요",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 5,
+   "unit_key": "41465|서원마을3단지아이파크|A1|303|3|127.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2661040053",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 114800
+    }
+   ]
+  },
+  "2665888261": {
+   "article_no": "2665888261",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 159.0,
+   "area": 127.0,
+   "area_name": "159",
+   "floor_self": "고",
+   "floor_total": "17",
+   "direction": "남동",
+   "building_name": "303",
+   "price": 119800,
+   "price_raw": "11억 9,800",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "귀한실입주매물 인테리어기간협의가능 성복역롯데몰도보8분",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 6,
+   "unit_key": "41465|서원마을3단지아이파크|A1|303|고|127.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2641045372",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 119800
+    }
+   ]
+  },
+  "2665889615": {
+   "article_no": "2665889615",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 159.0,
+   "area": 127.0,
+   "area_name": "159",
+   "floor_self": "중",
+   "floor_total": "17",
+   "direction": "남동",
+   "building_name": "304",
+   "price": 137000,
+   "price_raw": "13억 7,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "샷시포함전체올수리 올확장 고급진올수리 성복역롯데몰도보8분 초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|서원마을3단지아이파크|A1|304|중|127.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2641045200",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 137000
+    }
+   ]
+  },
+  "2665888878": {
+   "article_no": "2665888878",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 113.0,
+   "area": 84.0,
+   "area_name": "113",
+   "floor_self": "중",
+   "floor_total": "20",
+   "direction": "남동",
+   "building_name": "302",
+   "price": 132000,
+   "price_raw": "13억 2,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "34 완벽하게올수리한집 최신트랜드로수리한집이예요",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 6,
+   "unit_key": "41465|서원마을3단지아이파크|A1|302|중|84.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2641044980",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 132000
+    }
+   ]
+  },
+  "2665888474": {
+   "article_no": "2665888474",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 159.0,
+   "area": 127.0,
+   "area_name": "159",
+   "floor_self": "중",
+   "floor_total": "17",
+   "direction": "남동",
+   "building_name": "306",
+   "price": 125000,
+   "price_raw": "12억 5,000",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "실입주가능 올수리 성복역롯데몰도보7분 초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|서원마을3단지아이파크|A1|306|중|127.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2654151587",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 125000
+    }
+   ]
+  },
+  "2665890067": {
+   "article_no": "2665890067",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 159.0,
+   "area": 127.0,
+   "area_name": "159",
+   "floor_self": "고",
+   "floor_total": "19",
+   "direction": "남동",
+   "building_name": "305",
+   "price": 140000,
+   "price_raw": "14억",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "전체올수리 전망좋은 로얄동 성복역롯데몰도보7분 초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 2,
+   "unit_key": "41465|서원마을3단지아이파크|A1|305|고|127.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": null,
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 140000
+    }
+   ]
+  },
+  "2665890576": {
+   "article_no": "2665890576",
+   "complex": "서원마을3단지아이파크",
+   "naver_id": "8425",
+   "apt_nm": "서원마을3단지아이파크",
+   "lawd_cd": "41465",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 159.0,
+   "area": 127.0,
+   "area_name": "159",
+   "floor_self": "중",
+   "floor_total": "17",
+   "direction": "남동",
+   "building_name": "304",
+   "price": 69500,
+   "price_raw": "6억 9,500",
+   "rent_man": 0,
+   "realtor": "가나(266-1155)공인중개사사무소",
+   "cp_name": "부동산렛츠",
+   "feature": "샷시제외 전체수리  조용한동 관리잘된집 성복역롯데몰도보7분 초품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41465|서원마을3단지아이파크|B1|304|중|127.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2661103118",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 69500
+    }
+   ]
+  },
+  "2665870796": {
+   "article_no": "2665870796",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136G",
+   "floor_self": "13",
+   "floor_total": "37",
+   "direction": "남동",
+   "building_name": "6118",
+   "price": 220000,
+   "price_raw": "22억",
+   "rent_man": 0,
+   "realtor": "광교대림사랑공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "41 단지중앙동 탁트인 전망 신분당선역세권 커뮤니티가까운 동 초중품아",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 6,
+   "unit_key": "41117|e편한세상광교|A1|6118|13|101.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2645662848",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 220000
+    }
+   ]
+  },
+  "2665932594": {
+   "article_no": "2665932594",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136G",
+   "floor_self": "13",
+   "floor_total": "37",
+   "direction": "남동",
+   "building_name": "6118",
+   "price": 220000,
+   "price_raw": "22억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "41G 커뮤니티광장. 단지 중앙동. 광교중앙역. 산의초 연무중",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 6,
+   "unit_key": "41117|e편한세상광교|A1|6118|13|101.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2645662848",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 220000
+    }
+   ]
+  },
+  "2665937303": {
+   "article_no": "2665937303",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136G",
+   "floor_self": "28",
+   "floor_total": "38",
+   "direction": "남동",
+   "building_name": "6112",
+   "price": 230000,
+   "price_raw": "23억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "로얄동. 양방향 트여 뷰가 훌륭하고 따뜻한 남동향 고층. 시에 4대",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6112|28|101.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2660043616",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 230000
+    }
+   ]
+  },
+  "2665935841": {
+   "article_no": "2665935841",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 131.0,
+   "area": 100.0,
+   "area_name": "131D",
+   "floor_self": "13",
+   "floor_total": "15",
+   "direction": "남서",
+   "building_name": "6122",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "산의초 바로 앞, 조용하고 채광좋은 곳. 개방감 우수. 실거주 추천",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6122|13|100.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2645779675",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 250000
+    }
+   ]
+  },
+  "2665872495": {
+   "article_no": "2665872495",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136G",
+   "floor_self": "28",
+   "floor_total": "38",
+   "direction": "남동",
+   "building_name": "6112",
+   "price": 230000,
+   "price_raw": "23억",
+   "rent_man": 0,
+   "realtor": "광교대림사랑공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "41G 로얄동 탁트인 다산공원 뷰 햇살맛집 시에4 LED 신분당선초역세권",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6112|28|101.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2660043616",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 230000
+    }
+   ]
+  },
+  "2665871945": {
+   "article_no": "2665871945",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 130.0,
+   "area": 100.0,
+   "area_name": "130A",
+   "floor_self": "저",
+   "floor_total": "10",
+   "direction": "남동",
+   "building_name": "6104",
+   "price": 230000,
+   "price_raw": "23억",
+   "rent_man": 0,
+   "realtor": "광교대림사랑공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "39판상 넓은드레스룸 신분당선초역세권 연무중 가까운동",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6104|저|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2650522436",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 230000
+    }
+   ]
+  },
+  "2665917554": {
+   "article_no": "2665917554",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 130.0,
+   "area": 100.0,
+   "area_name": "130A",
+   "floor_self": "중",
+   "floor_total": "10",
+   "direction": "남동",
+   "building_name": "6104",
+   "price": 230000,
+   "price_raw": "23억",
+   "rent_man": 0,
+   "realtor": "대림스카이(e편한세상 정문 단지내)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "일부수리  I 관리잘 된집 I 새 시스템에어컨 I 앞동 로얄 I 뷰 맛집",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41117|e편한세상광교|A1|6104|중|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2654409373",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 230000
+    }
+   ]
+  },
+  "2665905240": {
+   "article_no": "2665905240",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 137.0,
+   "area": 101.0,
+   "area_name": "137H",
+   "floor_self": "저",
+   "floor_total": "37",
+   "direction": "남서",
+   "building_name": "6116",
+   "price": 235000,
+   "price_raw": "23억 5,000",
+   "rent_man": 0,
+   "realtor": "대림스카이(e편한세상 정문 단지내)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "풀인테리어 I 41H I 풀시에 I 주방확장 I필로티 I 커뮤니티이용편리",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6116|저|101.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2645742271",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 235000
+    }
+   ]
+  },
+  "2665902557": {
+   "article_no": "2665902557",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 130.0,
+   "area": 100.0,
+   "area_name": "130A",
+   "floor_self": "저",
+   "floor_total": "10",
+   "direction": "남동",
+   "building_name": "6108",
+   "price": 215000,
+   "price_raw": "21억 5,000",
+   "rent_man": 0,
+   "realtor": "대림스카이(e편한세상 정문 단지내)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "12월 한정 초 급매  I 최신 풀 인테리어 I 입주가능  I 단독세대",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6108|저|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2659402405",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 215000
+    }
+   ]
+  },
+  "2665904625": {
+   "article_no": "2665904625",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 130.0,
+   "area": 100.0,
+   "area_name": "130A",
+   "floor_self": "저",
+   "floor_total": "10",
+   "direction": "남동",
+   "building_name": "6104",
+   "price": 230000,
+   "price_raw": "23억",
+   "rent_man": 0,
+   "realtor": "대림스카이(e편한세상 정문 단지내)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "명품아파트 I 39판상형 I 로얄동 I 역이랑 가까운동 I 연무중초인접",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6104|저|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2650522436",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 230000
+    }
+   ]
+  },
+  "2665871822": {
+   "article_no": "2665871822",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 131.0,
+   "area": 100.0,
+   "area_name": "131D",
+   "floor_self": "중",
+   "floor_total": "15",
+   "direction": "남서",
+   "building_name": "6122",
+   "price": 225000,
+   "price_raw": "22억 5,000",
+   "rent_man": 0,
+   "realtor": "광교대림사랑공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "39 탁트인 다산공원뷰 햇살 맛집 산의초 근접동 신분당선 역세권",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6122|중|100.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2663916008",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 225000
+    }
+   ]
+  },
+  "2665869556": {
+   "article_no": "2665869556",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 130.0,
+   "area": 100.0,
+   "area_name": "130A",
+   "floor_self": "저",
+   "floor_total": "10",
+   "direction": "남동",
+   "building_name": "6108",
+   "price": 215000,
+   "price_raw": "21억 5,000",
+   "rent_man": 0,
+   "realtor": "광교대림사랑공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "초급매 12월한정계약 39판상  최신풀인테리어  귀한편백룸  단독세대",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6108|저|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2659402405",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 215000
+    }
+   ]
+  },
+  "2665925428": {
+   "article_no": "2665925428",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136G",
+   "floor_self": "중",
+   "floor_total": "37",
+   "direction": "남동",
+   "building_name": "6118",
+   "price": 110000,
+   "price_raw": "11억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "41G. 단.독. 풀시에. 도배해줌. 탁트인전망과 정원뷰.",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41117|e편한세상광교|B1|6118|중|101.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2658594496",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 110000
+    }
+   ]
+  },
+  "2665899924": {
+   "article_no": "2665899924",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136F",
+   "floor_self": "고",
+   "floor_total": "38",
+   "direction": "남서",
+   "building_name": "6112",
+   "price": 120000,
+   "price_raw": "12억",
+   "rent_man": 0,
+   "realtor": "대림스카이(e편한세상 정문 단지내)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "41F I 판상형  I 확 트인뷰 I 초등 가까운 로얄동 I 시스템에어컨",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 3,
+   "unit_key": "41117|e편한세상광교|B1|6112|고|101.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2655794388",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 120000
+    }
+   ]
+  },
+  "2665926034": {
+   "article_no": "2665926034",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 137.0,
+   "area": 101.0,
+   "area_name": "137H",
+   "floor_self": "중",
+   "floor_total": "36",
+   "direction": "남서",
+   "building_name": "6103",
+   "price": 110000,
+   "price_raw": "11억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "41 로얄동 로얄층 판상형 귀한 전세매물.",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 1,
+   "unit_key": "41117|e편한세상광교|B1|6103|중|101.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2663068116",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 110000
+    }
+   ]
+  },
+  "2665876382": {
+   "article_no": "2665876382",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136F",
+   "floor_self": "고",
+   "floor_total": "38",
+   "direction": "남동",
+   "building_name": "6112",
+   "price": 120000,
+   "price_raw": "12억",
+   "rent_man": 0,
+   "realtor": "e편한세상광교공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "41판상, 로얄동, 채광굿, 중앙역과 초교 근접 , 탁트인뷰",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 3,
+   "unit_key": "41117|e편한세상광교|B1|6112|고|101.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2655184048",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 120000
+    }
+   ]
+  },
+  "2665924584": {
+   "article_no": "2665924584",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136F",
+   "floor_self": "고",
+   "floor_total": "38",
+   "direction": "남동",
+   "building_name": "6112",
+   "price": 120000,
+   "price_raw": "12억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "로얄동 41 타워형, 귀한 전세, 탁 틔인 고층 뷰, 전망 최고.",
+   "confirm_ymd": "20261204",
+   "same_addr_cnt": 3,
+   "unit_key": "41117|e편한세상광교|B1|6112|고|101.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2655184048",
+   "first_seen": "2026-12-04T14:01:17+09:00",
+   "last_seen": "2026-12-04T14:01:17+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -161024,12 +162784,12 @@
    "active_cnt": 14
   },
   "시흥목감 리벤티움": {
-   "last_ok": "2026-12-04T08:00:27+09:00",
-   "active_cnt": 28
+   "last_ok": "2026-12-04T14:01:17+09:00",
+   "active_cnt": 31
   },
   "성복역 현대홈타운": {
-   "last_ok": "2026-12-04T08:00:27+09:00",
-   "active_cnt": 31
+   "last_ok": "2026-12-04T14:01:17+09:00",
+   "active_cnt": 43
   },
   "수지구청 신정7단지 24평": {
    "last_ok": "2026-08-01T18:00:25+09:00",
@@ -161056,8 +162816,8 @@
    "active_cnt": 8
   },
   "서원마을3단지아이파크": {
-   "last_ok": "2026-12-04T08:00:27+09:00",
-   "active_cnt": 34
+   "last_ok": "2026-12-04T14:01:17+09:00",
+   "active_cnt": 44
   },
   "진산마을성원상떼빌 32평": {
    "last_ok": "2026-08-11T18:00:07+09:00",
@@ -161068,18 +162828,18 @@
    "active_cnt": 20
   },
   "진산마을성원상떼빌": {
-   "last_ok": "2026-12-04T08:00:27+09:00",
-   "active_cnt": 33
+   "last_ok": "2026-12-04T14:01:17+09:00",
+   "active_cnt": 35
   },
   "분당 시범우성 29, 32평": {
    "last_ok": "2026-08-25T18:00:07+09:00",
    "active_cnt": 130
   },
   "e편한세상광교": {
-   "last_ok": "2026-12-04T08:00:27+09:00",
-   "active_cnt": 69
+   "last_ok": "2026-12-04T14:01:17+09:00",
+   "active_cnt": 86
   }
  },
  "tracking_since": "2026-06-14",
- "last_run": "2026-12-04T08:00:27+09:00"
+ "last_run": "2026-12-04T14:01:17+09:00"
 }
