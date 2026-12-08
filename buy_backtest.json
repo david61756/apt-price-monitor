@@ -1,0 +1,15 @@
+{
+ "discount_pct": 5.0,
+ "min_floor": 3,
+ "embargo": 45,
+ "horizon": 91,
+ "asofs": 49,
+ "n": 372,
+ "fill": 22.3,
+ "fill_down": 65.1,
+ "fill_up": 9.4,
+ "n_down": 86,
+ "n_up": 286,
+ "urgent_fill": 14.2,
+ "deals_used": 752
+}

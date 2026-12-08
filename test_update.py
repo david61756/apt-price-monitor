@@ -92,4 +92,32 @@ s = _vs_prev(d, deals + [d])
 chk("직전 비교는 같은 평형(84)만 — 더 최근 59㎡ 거래는 무시", "10억 7,000만(10-17)" in s and "+8.9%" in s)
 chk("직전 거래 없으면 빈 문자열", _vs_prev(dict(d, apt_seq="NONE"), deals) == "")
 
+# 11) 저점 매수가 알림 — 3층 이상 매매 세대만, 1~2층 제외, 급매선 표시, 수동 목표가 우선
+from datetime import datetime  # noqa: E402
+import update  # noqa: E402
+BUY = {("현대홈타운", 84): {"fair": 107000, "target": 101650, "urgent": 99296}}
+NOW = datetime(2026, 12, 8, 14, 0)
+update._load_alert_rules = lambda: (CX, {}, set())                 # config 의존 제거
+mk = lambda an, price, floor: dict(quote(an, price), floor_self=floor, unit_key="U" + an)  # noqa: E731
+new_units = [(mk("A", 101000, "12"), 1), (mk("B", 98000, "1"), 1), (mk("C", 99000, "고"), 2), (mk("D", 105000, "9"), 1)]
+s = update.build_summary(NOW, ([], []), ([], [], [], []), (new_units, [], [], []), [], buy_now=BUY)
+sec = s.split("🎯 **저점 매수가 이하 매물**")[1].split("\n\n")[0] if "저점 매수가 이하" in s else ""
+chk("3층 이상 저점 이하 → 알림", "12층" in sec and "10억 1,000만원" in sec)
+chk("1층은 저점 이하여도 알림 제외", "1층" not in sec)
+chk("급매선 이하면 🔥 표시", "🔥 급매선 이하" in sec and "고층" in sec)
+chk("저점 위 매물은 알림 없음", "10억 5,000만원" not in sec)
+update._load_alert_rules = lambda: (CX, {("현대홈타운", 84): 100000}, set())   # 수동 목표가 10억
+s2 = update.build_summary(NOW, ([], []), ([], [], [], []), (new_units, [], [], []), [], buy_now=BUY)
+chk("수동 목표가가 있으면 그 값 우선(10억1천은 목표 10억 초과 → 제외)",
+    "목표 10억" in s2 and "10억 1,000만원" not in s2.split("🎯")[1].split("\n\n")[0])
+dl = [{"complex": "현대홈타운", "area": 84.85, "floor": "7", "amount": 100000, "date": "2026-12-01",
+       "apt_seq": "S", "cancelled": False},
+      {"complex": "현대홈타운", "area": 84.85, "floor": "2", "amount": 95000, "date": "2026-12-02",
+       "apt_seq": "S", "cancelled": False}]
+update._load_alert_rules = lambda: (CX, {}, set())
+s3 = update.build_summary(NOW, (dl, []), ([], [], [], []), ([], [], [], []), [], buy_prev=BUY)
+low = s3.split("📉 **저점 이하 실거래**")[1].split("\n\n")[0] if "저점 이하 실거래" in s3 else ""
+chk("3층 이상 저점 이하 실거래 → 📉 신호", "7층" in low and "10억원" in low)
+chk("2층 실거래는 📉 신호에서 제외", "2층" not in low)
+
 print("\n✅ 모든 테스트 통과")

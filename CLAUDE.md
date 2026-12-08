@@ -27,7 +27,9 @@ venv 없음. 스크립트는 시스템 `python3`(= /opt/anaconda3/bin, 셸 스�
 
 ## 테스트
 `python3 test_quotes.py` — quotes.py 순수 로직을 네트워크 없이 검증(가격 파싱·재등록·차단 가드·리네임 재연결 등).
-`python3 test_update.py` — Discord 요약 로직(세대 단위 diff·평형 라벨·직전 거래 대비) 검증.
+`python3 test_update.py` — Discord 요약 로직(세대 단위 diff·평형 라벨·직전 거래 대비·저점 매수가 알림) 검증.
+`python3 test_analytics.py` — 밴드·상대가치·매수 기준가(3층 이상 시세·저점·급매선) 검증.
+`python3 backtest_buy.py --save` — 저점 매수가 워크포워드 도달률 → `buy_backtest.json`(대시보드 '과거 검증' 문구).
 
 ## 스케줄러 / 주의·함정
 - LaunchAgent 2개: `com.aptmonitor.quotes`(run_quotes.sh, **매일 08:00/14:00/18:00 KST**) / `com.aptmonitor.sync`(sync_quotes.sh, **900초=15분 주기**로 원격 config 변경 감지 시에만 호가 동기화). 확인: `launchctl list | grep aptmonitor`.
@@ -47,3 +49,8 @@ venv 없음. 스크립트는 시스템 `python3`(= /opt/anaconda3/bin, 셸 스�
   📌 watch만 매물번호 단위. (2026-11-11 실측: 기존 방식 94건 → 세대 기준 4건)
 - 호가는 단지를 이름으로 구분하므로, 단지명 변경 시 `quotes.retag_quotes`가 레코드의 `naver_id`로 새 이름에
   재연결한다(수집 전 실행). 이게 없으면 내려간 매물 이력이 prune에서 삭제된다(당시 3,146건 중 2,953건).
+- 매수 기준가(`analytics.buy_levels`): 시세 = **3층 이상** 최근 90일 실거래 중앙값(2건 미만이면 3층↑ 최근 3건,
+  `basis=last3`로 표시), 🎯 저점 = 시세 −5%(사용자 지정), 🔥 급매선 = 밴드 하단 비율(최소 −7.2%).
+  1~2층은 원래 5~10% 싸서 기준·비교·알림 모두 제외(호가 층 '저'도 제외, '중'·'고'는 포함). 수동 `targets`가 있으면 우선.
+  실측(2026-12-08, 7단지 752건): 3개월 내 도달 22% — 내린 장 65% / 오른 장 9%. **예측 아님, 기준선.**
+  📉 저점 이하 실거래(3층↑)는 직전 기준(이번 거래 반영 전)과 비교 — 시장 약세 신호 후보.

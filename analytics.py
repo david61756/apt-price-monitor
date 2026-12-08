@@ -28,6 +28,11 @@ PYEONG = 3.3058                         # ㎡ → 평
 # → ±1.2816η ≈ ±7.2%. 시장이 정지해 있어도 층·향·동에 따라 이만큼 흩어지므로
 #   밴드 반폭이 이보다 좁으면 비현실적이다(특히 상승장 표본에서 하단이 중심에 붙는 문제 보정).
 MIN_HALF_WIDTH_PCT = 7.2
+# 매수 기준가 — 저층(1~2층)은 원래 5~10% 싸게 거래돼 시세를 끌어내리므로 3층 이상 거래로만 산정한다.
+# 저점 매수가 = 3층 이상 시세 −5%(사용자 지정). 급매선 = 밴드 하단 비율(최소 −7.2%)을 같은 시세에 적용.
+# 실측 도달률은 backtest_buy.py --save → buy_backtest.json (대시보드 '과거 검증' 문구 근거).
+BUY_MIN_FLOOR = 3
+BUY_DISCOUNT_PCT = 5.0
 
 
 def _day(date_str):
@@ -62,6 +67,35 @@ def forward_changes(deals):
             if gap >= FWD_LO_DAYS:
                 out.append((b["amount"] - a["amount"]) / a["amount"] * 100)
     return out
+
+
+def is_upper_floor(floor):
+    """3층 이상인가. 실거래 층은 숫자('12'), 호가는 숫자 또는 '저'·'중'·'고'.
+    '저'는 1~3층일 수 있어 3층 이상으로 보지 않는다."""
+    s = str(floor or "").strip()
+    if s.lstrip("-").isdigit():
+        return int(s) >= BUY_MIN_FLOOR
+    return s in ("중", "고")
+
+
+def buy_levels(g, cut_day, urgent_pct):
+    """3층 이상 실거래 기준 시세·저점 매수가·급매선. g는 날짜순 정렬된 같은 단위(단지×평형) 거래.
+
+    시세 = 최근 90일 3층 이상 거래 중앙값(2건 미만이면 3층 이상 최근 3건 중앙값 — basis='last3'로 표시).
+    """
+    g3 = [d for d in g if is_upper_floor(d.get("floor"))]
+    if not g3:
+        return None
+    recent = [d for d in g3 if _day(d["date"]) >= cut_day]
+    base = recent if len(recent) >= 2 else g3[-3:]
+    fair = int(median([d["amount"] for d in base]))
+    return {
+        "fair": fair,
+        "target": int(fair * (1 - BUY_DISCOUNT_PCT / 100)),
+        "urgent": int(fair * (1 + urgent_pct / 100)),
+        "basis": "recent" if len(recent) >= 2 else "last3",
+        "n": len(base), "last_date": base[-1]["date"],
+    }
 
 
 def unit_key(d):
@@ -175,6 +209,9 @@ def compute_analytics(deals, now_date=None, asof=None, embargo_days=0):
                 "recent_n": len(recent), "clamped": clamped,
             }
 
+        # 급매선 비율 = 밴드 하단과 같은 기준(과거 3개월 하락폭 하위 10%, 최소 −7.2%)
+        urgent_pct = min(p10, -MIN_HALF_WIDTH_PCT) if p10 is not None else -MIN_HALF_WIDTH_PCT
+
         units[f"{cx}|{area}"] = {
             "complex": cx, "area_band": area, "deals": n,
             "lawd_cd": last.get("lawd_cd", ""),
@@ -183,6 +220,7 @@ def compute_analytics(deals, now_date=None, asof=None, embargo_days=0):
             "center": center,
             "pyeong": round(center * PYEONG / (last.get("area") or area)) if area else 0,
             "band": band,
+            "buy": buy_levels(g, cut, urgent_pct),
             "reliable": n >= 30 and (band or {}).get("source") == "own",
         }
 
@@ -214,6 +252,14 @@ def compute_analytics(deals, now_date=None, asof=None, embargo_days=0):
     except Exception:
         bt = None
 
+    bbt = None                               # 저점 매수가 도달률 실측(backtest_buy.py --save)
+    try:
+        p = _Path(__file__).resolve().parent / "buy_backtest.json"
+        if p.exists():
+            bbt = _json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        bbt = None
+
     caveats = [
         "밴드는 예측이 아니라 과거 3개월 변동폭의 분포입니다. 폭이 넓어 점 예측을 대체하지 못합니다.",
         "하락기(2022)는 거래절벽으로 표본이 적어 밴드 하단이 낙관적으로 치우칠 수 있습니다.",
@@ -230,4 +276,4 @@ def compute_analytics(deals, now_date=None, asof=None, embargo_days=0):
             f"상승 국면에서는 밴드 위쪽으로 체결되는 일이 흔합니다. "
             f"시점별 적중률은 {bt['asof_min']:.0f}~{bt['asof_max']:.0f}%로 크게 흩어집니다.")
     return {"units": units, "pooled": pooled_band, "caveats": caveats,
-            "backtest": bt}
+            "backtest": bt, "buy_backtest": bbt}

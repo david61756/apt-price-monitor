@@ -21,6 +21,7 @@ import requests
 
 import monitor
 from monitor import KST, STATE_PATH, fmt_money, load_env
+from analytics import compute_analytics, is_upper_floor
 from quotes import QUOTES_PATH, retag_quotes
 
 # 요약에 단지별로 나열할 최대 항목 수(초과분은 '외 N건'으로 축약)
@@ -188,7 +189,14 @@ def _load_alert_rules():
     return cx, targets, watch
 
 
-def build_summary(now, deal_diff, quote_diff, unit_diff, failures, deals=()):
+def buy_map(deals):
+    """실거래 → {(단지, 면적대): 매수 기준가(analytics.buy_levels)}."""
+    return {(u["complex"], u["area_band"]): u["buy"]
+            for u in compute_analytics(list(deals))["units"].values() if u.get("buy")}
+
+
+def build_summary(now, deal_diff, quote_diff, unit_diff, failures, deals=(),
+                  buy_now=None, buy_prev=None):
     new_d, cancel_d = deal_diff
     new_q, down_q, up_q, gone_q = quote_diff      # 매물 단위 — 📌 관심 매물(매물번호 지정) 추적용
     new_u, down_u, up_u, gone_u = unit_diff       # 세대 단위 — 일반 호가 알림
@@ -202,18 +210,31 @@ def build_summary(now, deal_diff, quote_diff, unit_diff, failures, deals=()):
     def _target_of(q):
         return targets.get((q.get("complex"), int(float(q.get("area") or 0))))
 
-    def _hits_target(q):
+    def _buy_hit(q):
+        """매매·3층 이상 세대가 기준가 이하인가 → 설명 문구, 아니면 None.
+        수동 목표가(config targets)가 있으면 그 값을, 없으면 자동 저점 매수가를 쓴다. 1~2층은 알리지 않는다."""
+        if (q.get("trade_code", "A1") != "A1" or q.get("price") is None
+                or not is_upper_floor(q.get("floor_self"))):
+            return None
         t = _target_of(q)
-        return (t is not None and q.get("trade_code", "A1") == "A1"
-                and q.get("price") is not None and q["price"] <= t)
+        if t is not None:
+            return f"목표 {fmt_money(t)}" if q["price"] <= t else None
+        b = (buy_now or {}).get((q.get("complex"), int(float(q.get("area") or 0))))
+        if not b or q["price"] > b["target"]:
+            return None
+        tier = "🔥 급매선 이하 · " if q["price"] <= b["urgent"] else ""
+        pct = (q["price"] / b["fair"] - 1) * 100
+        return f"{tier}저점 {fmt_money(b['target'])} · 시세 {fmt_money(b['fair'])} 대비 {pct:.1f}%"
 
-    # 🎯 목표가 도달 — 새로 나왔거나 인하로 목표 이하가 된 매매 세대 (최우선 섹션)
-    hit = [(q, n) for q, n in new_u if _hits_target(q)] + \
-          [(q, n) for q, _old, _cur, n in down_u if _hits_target(q)]
+    # 🎯 저점 매수가 이하 — 새로 나왔거나 값을 내린 매매 세대 (최우선 섹션)
+    hit = []
+    for q, n in new_u + [(q, n) for q, _old, _cur, n in down_u]:
+        note = _buy_hit(q)
+        if note:
+            hit.append((q, n, note))
     if hit:
-        out.append("\n🎯 **목표가 도달**")
-        out += _bullets(hit, lambda t: f"{_q_label(t[0], cx, t[1])} — {fmt_money(t[0]['price'])}원 "
-                        f"(목표 {fmt_money(_target_of(t[0]))})")
+        out.append("\n🎯 **저점 매수가 이하 매물** (3층 이상)")
+        out += _bullets(hit, lambda t: f"{_q_label(t[0], cx, t[1])} — {fmt_money(t[0]['price'])}원 ({t[2]})")
 
     # 📌 관심 매물(워치) 변동 — 지정한 매물번호 그대로 추적, 축약 없이 전부 표기
     if watch:
@@ -236,6 +257,17 @@ def build_summary(now, deal_diff, quote_diff, unit_diff, failures, deals=()):
     if not changed:
         out.append("\n변동 없음 — 신규/해제/호가 변동이 없습니다.")
         return "\n".join(out)
+
+    # 📉 저점 이하 실거래 — 3층 이상 체결가가 직전 기준(이번 거래 반영 전) 저점 매수가 이하. 시장 약세 신호 후보
+    low_d = []
+    for d in new_d:
+        b = (buy_prev or {}).get((d.get("complex"), int(float(d.get("area") or 0))))
+        if b and is_upper_floor(d.get("floor")) and d["amount"] <= b["target"]:
+            low_d.append((d, b))
+    if low_d:
+        out.append("\n📉 **저점 이하 실거래** (3층 이상) — 시장이 약해지는 신호일 수 있음")
+        out += _bullets(low_d, lambda t: f"{_d_label(t[0], cx)} — {fmt_money(t[0]['amount'])}원 "
+                        f"({t[0]['date']}) · 저점 {fmt_money(t[1]['target'])}")
 
     # 실거래 — 평형 표기 + 직전 같은 평형 거래 대비 등락
     if new_d or cancel_d:
@@ -322,7 +354,8 @@ def main():
     unit_diff = diff_units(before_quotes, after_quotes)
 
     summary = build_summary(datetime.now(KST), deal_diff, quote_diff, unit_diff, failures,
-                            list(after_deals.values()))
+                            list(after_deals.values()),
+                            buy_now=buy_map(after_deals.values()), buy_prev=buy_map(before_deals.values()))
     print("\n" + "=" * 50 + "\n" + summary + "\n" + "=" * 50)
 
     if args.no_notify:

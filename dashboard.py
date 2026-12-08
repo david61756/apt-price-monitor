@@ -323,6 +323,31 @@ function fmtMoney(man) {
 const groupKey = d => d.apt_nm + " " + Math.floor(d.area) + "㎡";
 // 전용면적 표시: 소수 2자리까지, 불필요한 0 제거 (74.1285 → 74.13, 73 → 73)
 const fmtArea = a => (+a || 0).toFixed(2).replace(/\\.?0+$/, "");
+// 💡 매수 기준가 — analytics.buy(3층 이상 실거래 시세 기준). 1~2층은 원래 싸서 기준·비교에서 뺀다.
+const isUpperFloor = f => {
+  const s = String(f || "").trim();
+  return /^-?\\d+$/.test(s) ? +s >= 3 : (s === "중" || s === "고");
+};
+function buyBlock(complex, area, b) {
+  const asks = SALE_Q.filter(q => q.status === "active" && q.complex === complex
+                              && Math.floor(q.area) === +area && isUpperFloor(q.floor_self))
+                     .map(q => q.price);
+  const lo = asks.length ? Math.min(...asks) : null;
+  let state = `<span style="color:#9ca3af">3층 이상 매매 매물 없음</span>`;
+  if (lo !== null) {
+    const d = (lo / b.target - 1) * 100;
+    state = lo <= b.urgent ? `<span class="badge" style="background:#fee2e2;color:#b91c1c">🔥 급매선 이하 매물 ${fmtMoney(lo)}</span>`
+          : lo <= b.target ? `<span class="badge" style="background:#dcfce7;color:#15803d">🎯 저점 이하 매물 ${fmtMoney(lo)}</span>`
+          : `최저호가(3층↑) ${fmtMoney(lo)} · 저점까지 <b>${d.toFixed(1)}%</b>`;
+  }
+  const stale = b.basis === "last3" ? ` <span style="color:#b45309">(최근 90일 거래 부족 · ${b.last_date} 기준)</span>` : "";
+  const bt = ANALYTICS.buy_backtest;
+  const proof = bt ? `<div class="meta" style="color:#9ca3af">과거 검증: 3개월 안에 저점 이하 체결 ${Math.round(bt.fill)}%`
+    + ` (내린 장 ${Math.round(bt.fill_down)}% · 오른 장 ${Math.round(bt.fill_up)}%) — 예측 아님, 기준선</div>` : "";
+  return `<div class="meta">💡 ${areaLabel(complex, area)} 시세(3층↑) ${fmtMoney(b.fair)}${stale}`
+    + ` → 🎯 저점 <b>${fmtMoney(b.target)}</b> · 🔥 급매 ${fmtMoney(b.urgent)}</div>`
+    + `<div class="meta">${state}</div>` + proof;
+}
 // 표 셀용: '32평 · 84.85' (매핑 없으면 '84.85')
 const areaCell = (complex, area) => { const p = pyOf(complex, area); return p ? `${p}평 · ${fmtArea(area)}` : fmtArea(area); };
 
@@ -492,6 +517,7 @@ Object.entries(groups)
     outlierHtml = `<div class="meta" style="color:#b45309">⚠ 최근 1건이 시세중앙(${fmtMoney(an.center)})보다 `
       + `크게 ${dir}습니다 — 특수거래 가능성, 시세로 단정 금지</div>`;
   }
+  const buyHtml = an && an.buy ? buyBlock(last.complex, Math.floor(last.area), an.buy) : "";
   let bandHtml = "", relHtml = "";
   if (an && an.band) {
     const b = an.band, w = b.hi - b.lo;
@@ -525,6 +551,7 @@ Object.entries(groups)
       ${relHtml}
       ${askHtml}
       ${targetHtml}
+      ${buyHtml}
       ${supplyHtml}
       ${outlierHtml}
       ${thinHtml}
@@ -815,6 +842,11 @@ renderTable();
           return `${areaLabel(name, a)} <b>${fmtMoney(lo)}</b>`;
         }).join(" · ") + `</div>` : "";
 
+    const qBuyHtml = areasIn.map(a => {
+      const u = (ANALYTICS.units || {})[name + "|" + a];
+      return u && u.buy ? buyBlock(name, a, u.buy) : "";
+    }).join("");
+
     qCardsEl.insertAdjacentHTML("beforeend", `
       <div class="card" data-name="${esc(name)}" data-complex="${esc(name)}" data-region="${esc(__region)}">
         <h3>${esc(name)}</h3>
@@ -825,6 +857,7 @@ renderTable();
         ${pyeongQHtml}
         ${gapHtml}
         ${qTargetHtml}
+        ${qBuyHtml}
         ${qSupplyHtml}
         ${jeonseHtml}
         <div class="selhint">▸ 클릭하면 이 단지로 호가추이·목록 보기</div>

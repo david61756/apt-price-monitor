@@ -110,4 +110,23 @@ lo_pct = (b12["lo"] / b12["center"] - 1) * 100
 chk("하단이 최소 -7.2% 이하로 열려 있음", lo_pct <= -A.MIN_HALF_WIDTH_PCT + 0.01)
 chk("상단도 최소 +7.2% 이상", (b12["hi"] / b12["center"] - 1) * 100 >= A.MIN_HALF_WIDTH_PCT - 0.01)
 
+# 13) 매수 기준가 — 3층 이상 거래로만 시세를 내고, 저점 = 시세 −5%, 급매선은 그보다 아래
+chk("3층 이상 판정: 숫자", A.is_upper_floor("3") and not A.is_upper_floor("2") and not A.is_upper_floor("-1"))
+chk("3층 이상 판정: 호가 표기(중·고=예, 저=아니오)",
+    A.is_upper_floor("중") and A.is_upper_floor("고") and not A.is_upper_floor("저") and not A.is_upper_floor(""))
+fl = [dict(deal("2026-05-10", 100000), floor="10"), dict(deal("2026-05-20", 102000), floor="7"),
+      dict(deal("2026-05-25", 80000), floor="1"), dict(deal("2026-05-28", 82000), floor="2"),
+      dict(deal("2026-06-01", 101000), floor="15")]
+ub = A.compute_analytics(fl, now_date="2026-06-01")["units"]["A단지|84"]["buy"]
+chk("시세는 1~2층 거래(8억대)를 빼고 3층 이상 중앙값", ub["fair"] == 101000 and ub["basis"] == "recent")
+chk("저점 매수가 = 시세 −5%", ub["target"] == int(101000 * 0.95))
+chk("급매선은 저점보다 낮음(최소 −7.2%)", ub["urgent"] <= int(101000 * (1 - A.MIN_HALF_WIDTH_PCT / 100)) < ub["target"])
+low_only = [dict(deal("2026-05-10", 80000), floor="1"), dict(deal("2026-05-20", 81000), floor="2")]
+chk("3층 이상 거래가 없으면 기준가 없음", A.compute_analytics(low_only)["units"]["A단지|84"]["buy"] is None)
+old = [dict(deal("2025-01-10", 90000), floor="5"), dict(deal("2025-02-10", 92000), floor="8"),
+       dict(deal("2026-06-01", 100000), floor="9")]
+ob = A.compute_analytics(old, now_date="2026-06-01")["units"]["A단지|84"]["buy"]
+chk("최근 90일 3층↑ 거래가 2건 미만이면 최근 3건 중앙값(basis=last3)",
+    ob["basis"] == "last3" and ob["fair"] == 92000)
+
 print("\n✅ 모든 테스트 통과")
