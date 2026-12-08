@@ -389,6 +389,13 @@ function buyBlock(complex, area, b) {
     + ` → 🎯 저점 <b>${fmtMoney(b.target)}</b> · 🔥 급매 ${fmtMoney(b.urgent)}</div>`
     + `<div class="meta">${state}</div>` + proof;
 }
+// 같은 집(세대) 판정 — 수급(재고개월)에서 같은 집을 여러 중개사가 올린 매물을 한 번만 센다.
+// 동·층·향·면적(unit_key)이 같으면 같은 집. 단, 층이 '저/중/고'처럼 모호하면 다른 집이 섞이므로
+// 가격까지 같아야 같은 집으로 본다(실측 2026-12-09: 같은 묶음 안 가격이 다른 비율 — 숫자층 9%, 모호층 48%).
+// 동·층·향 중 하나라도 없으면 매물 하나를 한 집으로 센다(과소집계 방지).
+const homeKey = q => !q.unit_key_confident ? "solo:" + q.article_no
+  : /^-?[0-9]+$/.test(String(q.floor_self || "").trim()) ? q.unit_key : q.unit_key + "|" + q.price;
+const homeCount = list => new Set(list.map(homeKey)).size;
 // 표 셀용: '32평 · 84.85' (매핑 없으면 '84.85')
 const areaCell = (complex, area) => { const p = pyOf(complex, area); return p ? `${p}평 · ${fmtArea(area)}` : fmtArea(area); };
 
@@ -489,12 +496,13 @@ function unitStats(key, g) {
   // 신고가/신저가 — 표본 5건 이상, 특수거래 의심 건 제외(오도 방지)
   const isHigh = !susp && act.length >= 5 && last.amount === Math.max(...amts);
   const isLow = !susp && act.length >= 5 && last.amount === Math.min(...amts);
-  // 수급(재고개월) — 활성 매매호가 ÷ 최근 6개월 월평균 실거래
-  const listings = SALE_Q.filter(q => q.status === "active" && q.complex === last.complex
-    && Math.floor(q.area) === area).length;
+  // 수급(재고개월) — 활성 매매 '세대' ÷ 최근 6개월 월평균 실거래 (같은 집 중복 매물은 한 번만: homeKey)
+  const live = SALE_Q.filter(q => q.status === "active" && q.complex === last.complex
+    && Math.floor(q.area) === area);
+  const listings = homeCount(live), rawListings = live.length;
   const cut = new Date(new Date(last.date) - 183 * 86400000).toISOString().slice(0, 10);
   const monthly = act.filter(d => d.date >= cut).length / 6;
-  return { key, act, last, prev, area, uk, an, susp, isHigh, isLow, listings, monthly,
+  return { key, act, last, prev, area, uk, an, susp, isHigh, isLow, listings, rawListings, monthly,
            label: areaLabel(last.complex, area), ask: askMinByUnit[uk], target: TARGETS[uk],
            chg: prev ? (last.amount - prev.amount) / prev.amount * 100 : null };
 }
@@ -546,8 +554,9 @@ function dealCardHtml(complex, region, units) {
     const inv = u.monthly > 0 ? u.listings / u.monthly : null;
     const badge = inv != null ? supplyBadge(inv) + " " : "";
     return multi
-      ? `${u.label} ${badge}` + (inv != null && u.listings > 0 ? `재고 <b>${inv.toFixed(1)}개월</b>` : `매물 ${u.listings}건`)
-      : `${badge}매물 ${u.listings}건 · 월평균 거래 ${u.monthly.toFixed(1)}건`
+      ? `${u.label} ${badge}` + (inv != null && u.listings > 0 ? `재고 <b>${inv.toFixed(1)}개월</b>` : `매물 ${u.listings}세대`)
+        + GRAY(` (${u.listings}세대·매물 ${u.rawListings}건)`)
+      : `${badge}매물 ${u.listings}세대` + GRAY(`(중개 매물 ${u.rawListings}건)`) + ` · 월평균 거래 ${u.monthly.toFixed(1)}건`
         + (inv != null && u.listings > 0 ? ` → 재고 ${inv.toFixed(1)}개월` : "");
   });
   const supplyHtml = sup.length ? `<div class="meta">📦 수급 ${sup.join(" · ")}</div>` : "";
@@ -941,12 +950,13 @@ renderTable();
       const cut = new Date(Date.now() - 183 * 86400000).toISOString().slice(0, 10);
       const monthly = DEALS.filter(d => !d.cancelled && d.complex === name && d.date >= cut).length / 6;
       if (monthly > 0) {
-        const inv = act.length / monthly;
+        const homes = homeCount(act);                 // 같은 집 중복 매물은 한 번만
+        const inv = homes / monthly;
         const b = inv < 1 ? `<span class="badge" style="background:#fee2e2;color:#b91c1c">🔥 품귀</span>`
                 : inv > 4 ? `<span class="badge" style="background:#fdf4e3;color:#9a6b1f">⚠ 적체</span>`
                 : `<span class="badge" style="background:#f1f5f9;color:#475569">보통</span>`;
         qSupplyHtml = `<div class="meta">📦 수급 ${b} 재고 <b>${inv.toFixed(1)}개월</b>`
-          + ` <span style="color:#9ca3af">(월평균 거래 ${monthly.toFixed(1)}건)</span></div>`;
+          + ` <span style="color:#9ca3af">(매물 ${homes}세대·중개 ${act.length}건 ÷ 월평균 거래 ${monthly.toFixed(1)}건)</span></div>`;
       }
     }
 
