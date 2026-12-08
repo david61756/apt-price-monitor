@@ -282,6 +282,8 @@ def main():
     ap.add_argument("--no-notify", action="store_true", help="알림 없이 저장만")
     ap.add_argument("--backfill", type=int, metavar="N",
                     help="이번 달 포함 과거 N개월치를 한 번에 수집 (알림 없음)")
+    ap.add_argument("--lawd", metavar="CODE[,CODE]",
+                    help="이 법정동코드(5자리)만 조회 — 새 단지 추가 후 그 지역만 백필할 때 (전체 백필 ~25분 → 수 분)")
     args = ap.parse_args()
 
     load_env()
@@ -303,6 +305,14 @@ def main():
 
     # 지역코드별로 한 번만 조회 (여러 단지가 같은 구에 있어도 중복 호출 없음)
     lawd_cds = sorted({c["lawd_cd"] for c in cfg["complexes"]})
+    if args.lawd:
+        # 조회 범위만 줄인다. 저장은 기존 state에 '추가'만 하므로 다른 지역 거래는 그대로 남는다.
+        want = {x.strip().zfill(5) for x in args.lawd.split(",") if x.strip()}
+        unknown = want - set(lawd_cds)
+        if unknown:
+            sys.exit(f"--lawd {sorted(unknown)}: config 단지의 지역코드가 아닙니다 (가능: {lawd_cds})")
+        lawd_cds = sorted(want)
+        print(f"지역 한정 조회: {lawd_cds}")
     fetched = {}  # deal_id -> record (해제 레코드가 원거래와 중복되면 해제 우선)
     for lawd_cd in lawd_cds:
         for ymd in months:
@@ -327,6 +337,8 @@ def main():
 
     print("\n=== 단지별 조회 기간 내 매칭 ===")
     for c in cfg["complexes"]:
+        if c["lawd_cd"] not in lawd_cds:
+            continue                      # --lawd로 조회하지 않은 지역은 0건 경고를 띄우지 않는다
         n = per_complex[c["name"]]
         flag = "  ⚠ 0건 — 단지명(match)·면적(areas) 확인 필요" if n == 0 else ""
         print(f"  {n:4d}건  {c['name']}  "

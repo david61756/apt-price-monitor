@@ -7,6 +7,7 @@
 venv 없음. 스크립트는 시스템 `python3`(= /opt/anaconda3/bin, 셸 스크립트가 PATH 선두로 설정) 사용.
 - `python3 update.py` — 실거래+호가 통합 갱신 → 변동 요약 Discord (`--no-notify`). launchd가 호출하는 메인.
 - `python3 monitor.py` — 매매만. `--dry-run`(감지만) / `--no-notify` / `--backfill N`(N개월 과거 채움, 알림 없음)
+  / `--lawd 11710[,..]`(그 지역코드만 조회 — 새 단지 추가 후 지역 한정 백필, 저장은 추가만이라 타 지역 유지)
 - `python3 quotes_monitor.py` — 호가만. `--dry-run` / `--no-notify` / `--curl`(방식B) / `--headful`(브라우저 창)
 - `python3 search.py "경기도 용인시 수지구" [키워드]` — config용 실제 단지명·전용면적 조회
 - `python3 naver_lookup.py 이매촌삼성` — 단지의 naver_id 조회
@@ -38,6 +39,11 @@ venv 없음. 스크립트는 시스템 `python3`(= /opt/anaconda3/bin, 셸 스�
 - `naver.trade_types`에 `B1`(전세)을 넣으면 전세 호가도 수집된다. 대시보드는 `SALE_Q`/`JEONSE_Q`로
   **매매·전세를 분리**해 쓴다(최저호가·차트·수급은 매매만, 전세는 전세가율 계산에만 사용).
 - 카드 지표는 모두 **단지×면적대** 단위로 계산한다(단지 단위로 묶으면 다른 평형 가격이 섞여 갭·최저호가가 왜곡됨).
+  매매 카드는 **호가 카드처럼 단지당 1장**: 대표가(가장 최근 계약 평형) + '평형별 최근 실거래' 한 줄 + 평형별 💡저점 줄.
+  계산은 `unitStats`(평형별), 조립은 `dealCardHtml`. 평형 이름(`.uchip`) 클릭 → 그 평형만 차트·내역.
+  핵심 줄만 보이고 나머지는 `.more`(접힘) — `.more-toggle`/`toggleAllDeals`로 펼침(선택·스크롤과 분리).
+  거래 내역·현재 호가 목록 모두 단지·평형(`pyKeyOf`: '32평', 매핑 없으면 '84㎡', `fillPyeongSelect`) 필터 + 정렬
+  (`deal_sort`/`quote_sort` localStorage). 호가 목록은 **SALE_Q(매매)만** — 전세가 섞이지 않게.
 - 호가는 **네이버 비공식 API**(ToS 회색지대) — 하루 1회 수준으로만. **과거 백필 불가**(수집 시작일부터 스냅샷만 축적). 로그인 세션은 `.naver_profile`에 저장. 방식B는 `naver_curl.txt` 토큰이 ~3시간 만료.
 - 세션만료/차단 방어: 전체 0건이면 `BLOCKED_SUSPECT`로 저장 스킵(기존 보존), 부분 0건은 `EMPTY_SUSPECT`로 해당 단지 GONE 판정만 스킵. GONE은 연속 2회 미관측(2일 디바운스) 후 확정.
 - `config.yaml`의 `match`는 **실제 등록 단지명과 정확 일치** 필요(예: `이매촌(삼성)` — 괄호까지). `areas`는 실제 존재하는 전용면적 정수.

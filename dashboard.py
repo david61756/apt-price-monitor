@@ -76,6 +76,17 @@ _TEMPLATE = """<!DOCTYPE html>
   #cards .card.sel, #qCards .card.sel { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent) inset; background: #f0fdfa; }
   #cards .card .selhint, #qCards .card .selhint { font-size: 11px; color: #94a3b8; margin-top: 8px; }
   #cards .card.sel .selhint, #qCards .card.sel .selhint { color: var(--accent); }
+  /* 매매 카드 = 호가 카드처럼 단지 1장. 평형별 값은 줄 안에 나열, 평형 이름(.uchip) 클릭 → 그 평형만 */
+  #cards.cards { align-items: start; }   /* 짧은 카드가 옆 카드 높이로 늘어나 빈칸이 생기지 않게 */
+  #cards .card .more { display: none; }          /* 매매 카드는 핵심만 보이고 '자세히'로 펼침 */
+  #cards .card.open .more { display: block; }
+  .more-toggle { margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--accent);
+                 cursor: pointer; user-select: none; }
+  .more-toggle:hover { text-decoration: underline; }
+  .uchip { border-bottom: 1px dotted #94a3b8; cursor: pointer; }
+  .uchip:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  #cards .uchip.sel { background: #ccfbf1; color: var(--accent); font-weight: 700; border-radius: 4px;
+                      padding: 0 3px; border-bottom: none; }
   .diff-up { color: var(--up); font-weight: 600; }
   .diff-down { color: var(--down); font-weight: 600; }
   .section { background: var(--card); border: 1px solid var(--line);
@@ -148,6 +159,7 @@ _TEMPLATE = """<!DOCTYPE html>
 
 <div id="tab-dash">
   <div class="ord-bar">
+    <button class="btn" type="button" id="dealExpandAll" onclick="toggleAllDeals()">▾ 모두 펼치기</button>
     <button class="btn ord-edit-btn" type="button" onclick="toggleOrderEdit()">🔀 순서 편집</button>
     <button class="btn primary" type="button" onclick="saveCardOrder()">💾 순서 저장(로컬 공유)</button>
     <button class="btn" type="button" onclick="resetCardOrder()">🔄 공유순서 불러오기</button>
@@ -166,7 +178,15 @@ _TEMPLATE = """<!DOCTYPE html>
   <div class="section">
     <h2>거래 내역</h2>
     <div class="toolbar">
-      <select id="aptSel"></select>
+      <select id="aptSel" title="단지"></select>
+      <select id="areaSel" title="평형"></select>
+      <select id="sortSel" title="정렬">
+        <option value="date">최신순</option>
+        <option value="pyeong">평형별 (작은 평형부터)</option>
+        <option value="complex">단지별 묶음</option>
+        <option value="amt_desc">금액 높은순</option>
+        <option value="amt_asc">금액 낮은순</option>
+      </select>
       <span class="cnt" id="rowCnt"></span>
     </div>
     <table>
@@ -213,7 +233,15 @@ _TEMPLATE = """<!DOCTYPE html>
     <div class="section">
       <h2>현재 호가 <span class="legend">(동일세대 묶음 — 클릭하면 중개사별 펼침)</span></h2>
       <div class="toolbar">
-        <select id="qAptSel"></select>
+        <select id="qAptSel" title="단지"></select>
+        <select id="qAreaSel" title="평형"></select>
+        <select id="qSortSel" title="정렬">
+          <option value="date">최신순 (확인일)</option>
+          <option value="pyeong">평형별 (작은 평형부터 · 묶음 안은 저가순)</option>
+          <option value="complex">단지별 묶음</option>
+          <option value="price_asc">호가 낮은순</option>
+          <option value="price_desc">호가 높은순</option>
+        </select>
         <label style="font-size:12px;color:var(--sub)">
           <input type="checkbox" id="qShowGone"> 내려간 매물 포함</label>
         <span class="cnt" id="qRowCnt"></span>
@@ -328,11 +356,24 @@ const isUpperFloor = f => {
   const s = String(f || "").trim();
   return /^-?\\d+$/.test(s) ? +s >= 3 : (s === "중" || s === "고");
 };
-function buyBlock(complex, area, b) {
+// 3층 이상 활성 매매호가 중 최저가(없으면 null)
+function upperAskMin(complex, area) {
   const asks = SALE_Q.filter(q => q.status === "active" && q.complex === complex
                               && Math.floor(q.area) === +area && isUpperFloor(q.floor_self))
                      .map(q => q.price);
-  const lo = asks.length ? Math.min(...asks) : null;
+  return asks.length ? Math.min(...asks) : null;
+}
+// 접힌 매매 카드용 한 줄: 🎯 저점과 3층↑ 최저호가 상태만 (시세·급매·과거검증은 '자세히'의 buyBlock에)
+function buyBrief(complex, area, b, prefix) {
+  const lo = upperAskMin(complex, area);
+  const st = lo === null ? `<span style="color:#9ca3af">3층↑ 매물 없음</span>`
+    : lo <= b.urgent ? `<span class="badge" style="background:#fee2e2;color:#b91c1c">🔥 급매선 이하 매물 ${fmtMoney(lo)}</span>`
+    : lo <= b.target ? `<span class="badge" style="background:#dcfce7;color:#15803d">🎯 저점 이하 매물 ${fmtMoney(lo)}</span>`
+    : `3층↑ 최저 ${fmtMoney(lo)} · 저점까지 <b>${((lo / b.target - 1) * 100).toFixed(1)}%</b>`;
+  return `<div class="meta">🎯 ${prefix}저점 <b>${fmtMoney(b.target)}</b> · ${st}</div>`;
+}
+function buyBlock(complex, area, b) {
+  const lo = upperAskMin(complex, area);
   let state = `<span style="color:#9ca3af">3층 이상 매매 매물 없음</span>`;
   if (lo !== null) {
     const d = (lo / b.target - 1) * 100;
@@ -423,142 +464,181 @@ SALE_Q.filter(q => q.status === "active").forEach(q => {
 });
 
 const cardsEl = document.getElementById("cards");
-let __cardRegion = null;
-Object.entries(groups)
-  .filter(([key, g]) => activeOf(g).length)
-  .sort((a, b) => {
-    const la = activeOf(a[1]).slice(-1)[0], lb = activeOf(b[1]).slice(-1)[0];
-    return regionOf(la.complex).localeCompare(regionOf(lb.complex))
-        || String(la.apt_nm).localeCompare(String(lb.apt_nm));
-  })
-  .forEach(([key, g]) => {
+// 평형 키 — config pyeong이 있으면 '32평', 없으면 '84㎡'. 정렬값은 평(없으면 전용→공급 근사 환산)
+const pyKeyOf = d => { const p = pyOf(d.complex, d.area); return p ? p + "평" : Math.floor(d.area) + "㎡"; };
+const pyNumOf = d => pyOf(d.complex, d.area) || Math.floor(d.area) / 3.3058 * 1.33;
+const GRAY = s => `<span style="color:#9ca3af">${s}</span>`;
+const pctSpan = (v, digits = 1) => {           // v: 비율(%) 숫자 → 색·부호 붙인 span
+  const cls = v > 0 ? "diff-up" : v < 0 ? "diff-down" : "";
+  return `<span class="${cls}">${v > 0 ? "+" : ""}${v.toFixed(digits)}%</span>`;
+};
+const supplyBadge = inv => inv < 1 ? `<span class="badge" style="background:#fee2e2;color:#b91c1c">🔥 품귀</span>`
+  : inv > 4 ? `<span class="badge" style="background:#fdf4e3;color:#9a6b1f">⚠ 적체</span>`
+  : `<span class="badge" style="background:#f1f5f9;color:#475569">보통</span>`;
+
+// 단지×면적대 1개의 지표. 계산은 모두 이 단위로 한다(평형이 섞이면 갭·최저호가·밴드가 왜곡됨).
+// 카드는 호가 카드처럼 '단지 1장'으로 묶어 보여주기만 한다.
+function unitStats(key, g) {
   const act = activeOf(g);
   const last = act[act.length - 1], prev = act[act.length - 2];
-  const __region = regionOf(last.complex);
+  const area = Math.floor(last.area), uk = last.complex + "|" + area;
+  const an = (ANALYTICS.units || {})[uk];
+  // 최근 거래가 robust 중심(최근 90일/최근3건 중앙값)에서 15% 넘게 벗어나면 특수거래(증여·가족간 등) 의심
+  const susp = !!(an && an.center && Math.abs(last.amount - an.center) / an.center > 0.15);
+  const amts = act.map(d => d.amount);
+  // 신고가/신저가 — 표본 5건 이상, 특수거래 의심 건 제외(오도 방지)
+  const isHigh = !susp && act.length >= 5 && last.amount === Math.max(...amts);
+  const isLow = !susp && act.length >= 5 && last.amount === Math.min(...amts);
+  // 수급(재고개월) — 활성 매매호가 ÷ 최근 6개월 월평균 실거래
+  const listings = SALE_Q.filter(q => q.status === "active" && q.complex === last.complex
+    && Math.floor(q.area) === area).length;
+  const cut = new Date(new Date(last.date) - 183 * 86400000).toISOString().slice(0, 10);
+  const monthly = act.filter(d => d.date >= cut).length / 6;
+  return { key, act, last, prev, area, uk, an, susp, isHigh, isLow, listings, monthly,
+           label: areaLabel(last.complex, area), ask: askMinByUnit[uk], target: TARGETS[uk],
+           chg: prev ? (last.amount - prev.amount) / prev.amount * 100 : null };
+}
+const recBadgeOf = u => u.isHigh ? `<span class="badge" style="background:#fee2e2;color:#b91c1c">🔺 신고가</span>`
+  : u.isLow ? `<span class="badge" style="background:#dbeafe;color:#1d4ed8">🔻 신저가</span>` : "";
+
+function dealCardHtml(complex, region, units) {
+  const multi = units.length > 1;
+  const L = u => multi ? u.label + " " : "";          // 평형이 여러 개면 줄마다 평형 라벨
+  // 대표가 = 이 단지에서 가장 최근 계약된 평형의 최신 실거래 (호가 카드의 '최저호가 (24평 기준)'에 해당)
+  const hl = units.reduce((a, b) => b.last.date > a.last.date ? b : a);
+  const apts = [...new Set(units.flatMap(u => u.act.map(d => d.apt_nm)))];
+  const total = units.reduce((n, u) => n + u.act.length, 0);
+  const umds = [...new Set(units.flatMap(u => u.act.map(d => d.umd_nm)).filter(Boolean))].join("·");
+  const aptNote = apts.length > 1 || apts[0] !== complex ? " · " + GRAY("등록명 " + apts.map(esc).join("·")) : "";
+
+  let diffHtml = "<span class='meta'>직전 거래 없음</span>";
+  if (hl.prev) {
+    const diff = hl.last.amount - hl.prev.amount, pct = hl.chg.toFixed(1);
+    diffHtml = diff > 0 ? `<span class="diff-up">▲ ${fmtMoney(diff)} (+${pct}%)</span>`
+             : diff < 0 ? `<span class="diff-down">▼ ${fmtMoney(-diff)} (${pct}%)</span>`
+             : "<span>― 보합</span>";
+  }
+  // 평형별 최근 실거래 — 평형 이름을 누르면 그 평형만 차트·내역으로 (호가 카드의 '면적대별 최저'에 해당)
+  const areaBreak = multi ? `<div class="meta">평형별 최근 실거래: ` + units.map(u =>
+      `<span class="uchip" data-key="${esc(u.key)}" data-py="${esc(pyKeyOf(u.last))}">${u.label}</span> `
+      + `<b>${fmtMoney(u.last.amount)}</b>${u.chg != null ? " " + pctSpan(u.chg) : ""}`
+      + (u.isHigh ? ` <span style="color:#b91c1c;font-size:11px;font-weight:600">신고가</span>`
+         : u.isLow ? ` <span style="color:#1d4ed8;font-size:11px;font-weight:600">신저가</span>` : "")
+      + " " + GRAY(`(${u.last.date.slice(2)})`)).join(" · ")
+    + `</div>` : "";
+  const ppy = hl.last.area ? Math.round(hl.last.amount * 3.3058 / hl.last.area) : 0;
+  const pyeongHtml = ppy ? `<div class="pyeong">평단가 ${ppy.toLocaleString()}만/평${multi ? ` (${hl.label})` : ""}</div>` : "";
+  // 상대가치: '저평가/고평가' 라벨은 붙이지 않는다(평단가 격차가 이후 좁혀지지 않음 — 적중률 29.9%). 위치만 진술.
+  const rel = units.filter(u => u.an && u.an.rel).map(u => `${L(u)}${pctSpan(u.an.rel.gap_pct)} `
+    + GRAY(`(${u.an.rel.peers}곳 중앙 ${u.an.rel.peer_median.toLocaleString()}만/평)`));
+  const relHtml = rel.length ? `<div class="meta">⚖️ 동지역·동평형 평단가 ${rel.join(" · ")}</div>` : "";
+  // 현재 최저호가(매매만) — 같은 평형의 최신 실거래 대비
+  const ask = units.filter(u => u.ask != null).map(u =>
+    `${L(u)}<b>${fmtMoney(u.ask)}</b> (${pctSpan((u.ask - u.last.amount) / u.last.amount * 100)})`);
+  const askHtml = ask.length ? `<div class="meta">🏷️ 현재 최저호가 ${ask.join(" · ")}</div>` : "";
+  // 🎯 목표가(config targets) — 있으면 상태를 항상 표시, 도달 시 강조
+  const targetHtml = units.filter(u => u.target).map(u => (u.ask != null && u.ask <= u.target)
+    ? `<div class="meta" style="color:#15803d;font-weight:700">🎯 ${L(u)}목표가 도달! 최저호가 ${fmtMoney(u.ask)} ≤ 목표 ${fmtMoney(u.target)}</div>`
+    : `<div class="meta">🎯 ${L(u)}목표 ${fmtMoney(u.target)} — ${u.ask != null ? "최저호가" : "최근실거래"}와 `
+      + `<b>${fmtMoney((u.ask != null ? u.ask : u.last.amount) - u.target)}</b> 차이</div>`).join("");
+  const buyHtml = units.map(u => u.an && u.an.buy ? buyBlock(complex, u.area, u.an.buy) : "").join("");
+  const sup = units.filter(u => u.listings > 0 || u.monthly > 0).map(u => {
+    const inv = u.monthly > 0 ? u.listings / u.monthly : null;
+    const badge = inv != null ? supplyBadge(inv) + " " : "";
+    return multi
+      ? `${u.label} ${badge}` + (inv != null && u.listings > 0 ? `재고 <b>${inv.toFixed(1)}개월</b>` : `매물 ${u.listings}건`)
+      : `${badge}매물 ${u.listings}건 · 월평균 거래 ${u.monthly.toFixed(1)}건`
+        + (inv != null && u.listings > 0 ? ` → 재고 ${inv.toFixed(1)}개월` : "");
+  });
+  const supplyHtml = sup.length ? `<div class="meta">📦 수급 ${sup.join(" · ")}</div>` : "";
+  const warnHtml = units.map(u =>
+      (u.susp ? `<div class="meta" style="color:#b45309">⚠ ${L(u)}최근 1건이 시세중앙(${fmtMoney(u.an.center)})보다 `
+        + `크게 ${u.last.amount < u.an.center ? "낮" : "높"}습니다 — 특수거래 가능성, 시세로 단정 금지</div>` : "")
+    + (u.act.length < 5 ? `<div class="meta" style="color:#b45309">⚠ ${L(u)}실거래 표본 ${u.act.length}건 · 추세·갭은 참고용</div>` : "")
+  ).join("");
+  // 밴드(3개월 변동 참고범위) — 평형별 한 줄씩, 상자는 하나. 예측이 아니라 과거 변동폭(과거검증 적중률 병기)
+  const bandRows = units.filter(u => u.an && u.an.band).map(u => {
+    const b = u.an.band, w = b.hi - b.lo;
+    const pos = w > 0 ? Math.max(2, Math.min(98, (b.center - b.lo) / w * 100)) : 50;
+    const note = (b.source === "pooled" ? " · 표본부족(지역분포 대체)" : "") + (b.clamped ? " · 상승편향 보정" : "");
+    return `<div class="bandhead"><span>${multi ? `<b>${u.label}</b> ` : "3개월 변동 참고범위 "}${btLabel(u.uk)}</span>`
+      + `<span class="bandnote">${b.p10}%~${b.p90}%${note}</span></div>`
+      + `<div class="bandbar"><i style="left:${pos}%"></i></div>`
+      + `<div class="bandends"><span>${fmtMoney(b.lo)}</span><span>${fmtMoney(b.hi)}</span></div>`;
+  });
+  const bandHtml = bandRows.length ? `<div class="bandbox">`
+    + (multi ? `<div class="bandhead" style="margin-bottom:2px">3개월 변동 참고범위</div>` : "")
+    + bandRows.join("") + `</div>` : "";
+
+  const buyBriefHtml = units.map(u => u.an && u.an.buy ? buyBrief(complex, u.area, u.an.buy, L(u)) : "").join("");
+  // 핵심(항상 보임): 대표가·등락·평형별 최근가·최저호가·🎯저점 상태·목표가·경고
+  // 자세히(접힘): 평단가·상대가치·시세/급매/과거검증·수급·변동 참고범위
+  return `
+    <div class="card" data-key="${esc(hl.key)}" data-complex="${esc(complex)}" data-region="${esc(region)}">
+      <h3>${esc(complex)} ${recBadgeOf(hl)}</h3>
+      <div class="band">${esc(umds)} · 실거래 ${total}건${multi ? ` · 평형 ${units.length}개` : ` · ${hl.label}`}${aptNote}</div>
+      <div class="price">${fmtMoney(hl.last.amount)}원 <span class="meta">실거래</span>`
+      + (multi ? ` <span style="color:#9ca3af;font-size:12px">(${hl.label} 기준)</span>` : "") + `</div>
+      <div>${diffHtml} <span class="meta">· ${hl.last.date.slice(2)} · ${hl.last.floor || "?"}층</span></div>
+      ${areaBreak}
+      ${askHtml}
+      ${buyBriefHtml}
+      ${targetHtml}
+      ${warnHtml}
+      <div class="more">
+        ${pyeongHtml}
+        ${relHtml}
+        ${buyHtml}
+        ${supplyHtml}
+        ${bandHtml}
+      </div>
+      <div class="more-toggle">${MORE_OPEN}</div>
+      <div class="selhint">▸ ${multi ? "클릭하면 단지 전체 내역 + 대표 평형 차트 · 평형 이름을 누르면 그 평형만" : "클릭하면 이 단지로 차트·내역 보기"}</div>
+    </div>`;
+}
+
+// 단지(config)별 카드 1장 — 호가 카드와 같은 단위
+const MORE_OPEN = "▾ 자세히 보기 (평단가·시세·수급·변동범위)", MORE_CLOSE = "▴ 접기";
+function setDealOpen(card, open) {
+  card.classList.toggle("open", open);
+  const t = card.querySelector(".more-toggle");
+  if (t) t.textContent = open ? MORE_CLOSE : MORE_OPEN;
+}
+function toggleAllDeals() {
+  const cards = [...cardsEl.querySelectorAll(".card")];
+  const open = !cards.every(c => c.classList.contains("open"));
+  cards.forEach(c => setDealOpen(c, open));
+  document.getElementById("dealExpandAll").textContent = open ? "▴ 모두 접기" : "▾ 모두 펼치기";
+}
+// 카드 단위는 '단지×면적대'(analytics·호가·목표가와 같은 키). groups는 등록명(apt_nm)×면적이라,
+// 한 단지가 등록명 2개로 갈리면 같은 평형이 두 줄로 중복되므로 여기서 합친다(차트는 최근 거래 쪽 그룹).
+const dealsByUnit = {};
+Object.values(groups).forEach(g => {
+  const a = activeOf(g);
+  if (!a.length) return;
+  const uk = a[0].complex + "|" + Math.floor(a[0].area);
+  (dealsByUnit[uk] = dealsByUnit[uk] || []).push(...g);
+});
+const unitsByComplex = {};
+Object.values(dealsByUnit).forEach(list => {
+  const g = list.slice().sort((a, b) => a.date.localeCompare(b.date));   // 안정 정렬(같은 날은 원래 순서)
+  const u = unitStats(groupKey(activeOf(g).slice(-1)[0]), g);
+  (unitsByComplex[u.last.complex] = unitsByComplex[u.last.complex] || []).push(u);
+});
+let __cardRegion = null;
+Object.keys(unitsByComplex)
+  .sort((a, b) => regionOf(a).localeCompare(regionOf(b)) || a.localeCompare(b))
+  .forEach(complex => {
+  const units = unitsByComplex[complex].sort((a, b) => a.area - b.area
+    || String(a.last.apt_nm).localeCompare(String(b.last.apt_nm)));
+  const __region = regionOf(complex);
   if (__region !== __cardRegion) {
     __cardRegion = __region;
     cardsEl.insertAdjacentHTML("beforeend", `<div class="region-head" data-region="${esc(__region)}"><span>📍 ${esc(__region)}</span>` +
       `<span class="reg-move"><button type="button" data-regmove="-1">▲</button>` +
       `<button type="button" data-regmove="1">▼</button></span></div>`);
   }
-  let diffHtml = "<span class='meta'>직전 거래 없음</span>";
-  if (prev) {
-    const diff = last.amount - prev.amount, pct = (diff / prev.amount * 100).toFixed(1);
-    diffHtml = diff > 0 ? `<span class="diff-up">▲ ${fmtMoney(diff)} (+${pct}%)</span>`
-             : diff < 0 ? `<span class="diff-down">▼ ${fmtMoney(-diff)} (${pct}%)</span>`
-             : "<span>― 보합</span>";
-  }
-  // 같은 단지·같은 면적대의 현재 최저호가(매매만) — 실거래와 구분해 표시
-  const unitK = last.complex + "|" + Math.floor(last.area);
-  const ask = askMinByUnit[unitK];
-  let askHtml = "";
-  if (ask != null) {
-    const gap = ask - last.amount, p = (gap / last.amount * 100).toFixed(1);
-    const cls = gap > 0 ? "diff-up" : gap < 0 ? "diff-down" : "";
-    askHtml = `<div class="meta">🏷️ 현재 최저호가 <b>${fmtMoney(ask)}</b>`
-      + ` <span class="${cls}">(${gap >= 0 ? "+" : ""}${p}%)</span></div>`;
-  }
-  // 🎯 목표가 — config targets에 있으면 상태를 항상 표시, 도달 시 강조
-  let targetHtml = "";
-  const tgt = TARGETS[unitK];
-  if (tgt) {
-    if (ask != null && ask <= tgt) {
-      targetHtml = `<div class="meta" style="color:#15803d;font-weight:700">🎯 목표가 도달! `
-        + `최저호가 ${fmtMoney(ask)} ≤ 목표 ${fmtMoney(tgt)}</div>`;
-    } else {
-      const ref = ask != null ? ask : last.amount;
-      targetHtml = `<div class="meta">🎯 목표 ${fmtMoney(tgt)} — `
-        + `${ask != null ? "최저호가" : "최근실거래"}와 <b>${fmtMoney(ref - tgt)}</b> 차이</div>`;
-    }
-  }
-  // 수급(재고개월) — 활성 매매호가 ÷ 최근 6개월 월평균 실거래. 협상력 판단의 핵심 지표
-  let supplyHtml = "";
-  {
-    const listings = SALE_Q.filter(q => q.status === "active"
-      && q.complex === last.complex && Math.floor(q.area) === Math.floor(last.area)).length;
-    const cut = new Date(new Date(last.date) - 183 * 86400000).toISOString().slice(0, 10);
-    const monthly = act.filter(d => d.date >= cut).length / 6;
-    if (listings > 0 || monthly > 0) {
-      let badge = "", inv = null;
-      if (monthly > 0) {
-        inv = listings / monthly;
-        badge = inv < 1 ? `<span class="badge" style="background:#fee2e2;color:#b91c1c">🔥 품귀</span>`
-              : inv > 4 ? `<span class="badge" style="background:#fdf4e3;color:#9a6b1f">⚠ 적체</span>`
-              : `<span class="badge" style="background:#f1f5f9;color:#475569">보통</span>`;
-      }
-      supplyHtml = `<div class="meta">📦 수급 ${badge} 매물 ${listings}건 · 월평균 거래 ${monthly.toFixed(1)}건`
-        + (inv != null && listings > 0 ? ` → 재고 ${inv.toFixed(1)}개월` : "") + `</div>`;
-    }
-  }
-  // 평단가(만원/평) — 면적 다른 단지 비교용 핵심 지표
-  const pyeong = last.area ? Math.round(last.amount * 3.3058 / last.area) : 0;
-  const pyeongHtml = pyeong ? `<div class="pyeong">평단가 ${pyeong.toLocaleString()}만/평</div>` : "";
-  // #2 신고가/신저가 배지 — 추적기간 내 최신 거래가 최고/최저일 때(표본 5건 이상에서만).
-  //    단, 시세중앙에서 15% 넘게 벗어난 특수거래 의심 건에는 붙이지 않는다(오도 방지).
-  const _an0 = (ANALYTICS.units || {})[last.complex + "|" + Math.floor(last.area)];
-  const _susp = _an0 && _an0.center
-    && Math.abs(last.amount - _an0.center) / _an0.center > 0.15;
-  const amts = act.map(d => d.amount);
-  const isHigh = !_susp && act.length >= 5 && last.amount === Math.max(...amts);
-  const isLow = !_susp && act.length >= 5 && last.amount === Math.min(...amts);
-  const recBadge = isHigh ? `<span class="badge" style="background:#fee2e2;color:#b91c1c">🔺 신고가</span>`
-                 : isLow ? `<span class="badge" style="background:#dbeafe;color:#1d4ed8">🔻 신저가</span>` : "";
-  // #1 표본 부족 경고 — 거래 5건 미만이면 등락/호가갭이 불안정함을 고지
-  const thinHtml = act.length < 5
-    ? `<div class="meta" style="color:#b45309">⚠ 실거래 표본 ${act.length}건 · 추세·갭은 참고용</div>` : "";
-
-  // 밴드(3개월 예상 범위)·상대가치 — analytics.py 산출값(단지명|전용면적대 키)
-  const an = (ANALYTICS.units || {})[last.complex + "|" + Math.floor(last.area)];
-  // 최근 거래가 robust 중심(최근 90일/최근3건 중앙값)에서 크게 벗어나면 특수거래(증여·가족간 등) 의심.
-  // 사실은 그대로 보여주되, 이 값 하나로 시세를 판단하지 않도록 경고한다.
-  let outlierHtml = "";
-  if (an && an.center && Math.abs(last.amount - an.center) / an.center > 0.15) {
-    const dir = last.amount < an.center ? "낮" : "높";
-    outlierHtml = `<div class="meta" style="color:#b45309">⚠ 최근 1건이 시세중앙(${fmtMoney(an.center)})보다 `
-      + `크게 ${dir}습니다 — 특수거래 가능성, 시세로 단정 금지</div>`;
-  }
-  const buyHtml = an && an.buy ? buyBlock(last.complex, Math.floor(last.area), an.buy) : "";
-  let bandHtml = "", relHtml = "";
-  if (an && an.band) {
-    const b = an.band, w = b.hi - b.lo;
-    const pos = w > 0 ? Math.max(2, Math.min(98, (b.center - b.lo) / w * 100)) : 50;
-    const note = (b.source === "pooled" ? " · 표본부족(지역분포 대체)" : "")
-               + (b.clamped ? " · 상승편향 보정" : "");
-    bandHtml = `
-      <div class="bandbox">
-        <div class="bandhead">3개월 변동 참고범위 ${btLabel(last.complex + "|" + Math.floor(last.area))}<span class="bandnote">${b.p10}%~${b.p90}%${note}</span></div>
-        <div class="bandbar"><i style="left:${pos}%"></i></div>
-        <div class="bandends"><span>${fmtMoney(b.lo)}</span><span>${fmtMoney(b.hi)}</span></div>
-      </div>`;
-  }
-  if (an && an.rel) {
-    // '저평가/고평가' 라벨은 붙이지 않는다. 보유 데이터로 검증한 결과 평단가 격차는
-    // 이후에 좁혀지지 않았다(방향 적중률 29.9%, beta 부호가 평균회귀와 반대).
-    // 따라서 가치판단 없이 '가격 위치'라는 사실만 진술한다.
-    const g = an.rel.gap_pct;
-    const cls = g < 0 ? "diff-down" : g > 0 ? "diff-up" : "";
-    relHtml = `<div class="meta">⚖️ 동지역·동평형 ${an.rel.peers}곳 중 평단가 `
-      + `<span class="${cls}">${g > 0 ? "+" : ""}${g}%</span>`
-      + ` <span style="color:#9ca3af">(중앙 ${an.rel.peer_median.toLocaleString()}만/평)</span></div>`;
-  }
-  cardsEl.insertAdjacentHTML("beforeend", `
-    <div class="card" data-key="${esc(key)}" data-apt="${esc(last.apt_nm)}" data-complex="${esc(last.complex)}" data-region="${esc(__region)}">
-      <h3>${esc(last.apt_nm)} ${recBadge}</h3>
-      <div class="band">${pyOf(last.complex, last.area) ? pyOf(last.complex, last.area) + "평 · " : ""}전용 ${Math.floor(last.area)}㎡대 · ${esc(last.umd_nm)} · 기록 ${act.length}건</div>
-      <div class="price">${fmtMoney(last.amount)}원 <span class="meta">실거래</span></div>
-      <div>${diffHtml}</div>
-      ${pyeongHtml}
-      ${relHtml}
-      ${askHtml}
-      ${targetHtml}
-      ${buyHtml}
-      ${supplyHtml}
-      ${outlierHtml}
-      ${thinHtml}
-      ${bandHtml}
-      <div class="meta">최근 계약 ${last.date} · ${last.floor || "?"}층</div>
-      <div class="selhint">▸ 클릭하면 이 단지로 차트·내역 보기</div>
-    </div>`);
+  cardsEl.insertAdjacentHTML("beforeend", dealCardHtml(complex, __region, units));
 });
 
 // 밴드 한계 고지 — 예측으로 오독하지 않도록 카드 아래에 항상 노출
@@ -571,26 +651,37 @@ Object.entries(groups)
   el.style.display = "";
 })();
 
-// 카드 클릭 → 가격추이(차트)·거래내역(표)을 해당 단지로 필터. 같은 카드 재클릭 시 해제(토글).
+// 카드 클릭 → 가격추이(차트)·거래내역(표)을 그 단지로 필터. 카드 안 '평형 이름'을 누르면 그 평형만.
+// 같은 대상을 다시 누르면 해제(토글).
 let selCardKey = null;
 function clearCardSel() {
   selCardKey = null;
-  cardsEl.querySelectorAll(".card.sel").forEach(c => c.classList.remove("sel"));
+  cardsEl.querySelectorAll(".card.sel, .uchip.sel").forEach(c => c.classList.remove("sel"));
 }
 cardsEl.addEventListener("click", e => {
   const card = e.target.closest(".card");
   if (!card) return;
-  const key = card.dataset.key, apt = card.dataset.apt;
-  if (selCardKey === key) {                         // 토글 해제 → 기본(전체)로 복귀
-    clearCardSel();
-    if (sel.options.length) { sel.value = sel.options[0].value; drawChart(sel.value); }
-    aptSel.value = "__all__"; renderTable();
+  if (e.target.closest(".more-toggle")) {           // 펼치기/접기만 — 선택·스크롤은 하지 않음
+    setDealOpen(card, !card.classList.contains("open"));
     return;
   }
-  selCardKey = key;
-  cardsEl.querySelectorAll(".card").forEach(c => c.classList.toggle("sel", c === card));
+  const ub = e.target.closest(".uchip");            // 평형 이름(칩) → 그 평형만
+  const selKey = ub ? "U:" + ub.dataset.key : "C:" + card.dataset.complex;
+  if (selCardKey === selKey) {                      // 토글 해제 → 기본(전체)로 복귀
+    clearCardSel();
+    if (sel.options.length) { sel.value = sel.options[0].value; drawChart(sel.value); }
+    aptSel.value = "__all__"; fillAreaSel("__all__"); renderTable();
+    return;
+  }
+  clearCardSel();
+  selCardKey = selKey;
+  card.classList.add("sel");
+  const key = ub ? ub.dataset.key : card.dataset.key;
+  // 차트는 평형 1개만 그린다 — 카드 클릭이면 대표 평형(가장 최근 계약)을 그리므로 그 칩을 표시해 알 수 있게
+  const chip = ub || [...card.querySelectorAll(".uchip")].find(c => c.dataset.key === key);
+  if (chip) chip.classList.add("sel");
   if ([...sel.options].some(o => o.value === key)) { sel.value = key; drawChart(key); }
-  aptSel.value = apt; renderTable();
+  aptSel.value = card.dataset.complex; fillAreaSel(ub ? ub.dataset.py : "__all__"); renderTable();
   document.getElementById("chart").scrollIntoView({ behavior: "smooth", block: "center" });
 });
 
@@ -659,15 +750,36 @@ function drawChart(key) {
 sel.addEventListener("change", () => { clearCardSel(); drawChart(sel.value); });
 if (sel.options.length) { sel.value = sel.options[0].value; drawChart(sel.value); }
 
-// ============================== 거래 내역 (단지별 분류) ==============================
+// ============================== 거래 내역 (단지·평형 필터 + 정렬) ==============================
 const aptSel = document.getElementById("aptSel");
-const aptNames = [...new Set(DEALS.map(d => d.apt_nm))].sort();
-aptSel.insertAdjacentHTML("beforeend", `<option value="__all__">전체 단지 (최신순)</option>`);
-aptSel.insertAdjacentHTML("beforeend", `<option value="__grouped__">전체 단지 (단지별 묶음)</option>`);
-aptNames.forEach(n => {
-  const cnt = DEALS.filter(d => d.apt_nm === n).length;
+const areaSel = document.getElementById("areaSel");
+const sortSel = document.getElementById("sortSel");
+const dealComplexes = [...new Set(DEALS.map(d => d.complex || d.apt_nm))].sort();
+aptSel.insertAdjacentHTML("beforeend", `<option value="__all__">전체 단지</option>`);
+dealComplexes.forEach(n => {
+  const cnt = DEALS.filter(d => (d.complex || d.apt_nm) === n).length;
   aptSel.insertAdjacentHTML("beforeend", `<option value="${esc(n)}">${esc(n)} (${cnt}건)</option>`);
 });
+const inApt = d => aptSel.value === "__all__" || (d.complex || d.apt_nm) === aptSel.value;
+// 평형 선택 상자 채우기(매매·호가 공통) — list에 있는 평형만, 작은 평형부터. keep이 없으면 '전체 평형'
+function fillPyeongSelect(selEl, list, keep) {
+  const m = {};
+  list.forEach(x => {
+    const k = pyKeyOf(x);
+    const o = m[k] = m[k] || { n: pyNumOf(x), areas: new Set(), cnt: 0 };
+    o.areas.add(Math.floor(x.area)); o.cnt++;
+  });
+  selEl.innerHTML = `<option value="__all__">전체 평형</option>` + Object.entries(m)
+    .sort((a, b) => a[1].n - b[1].n || a[0].localeCompare(b[0]))
+    .map(([k, o]) => `<option value="${esc(k)}">${esc(k)}`
+      + (k.endsWith("평") ? ` · ${[...o.areas].sort((x, y) => x - y).join("/")}㎡` : "")
+      + ` (${o.cnt}건)</option>`).join("");
+  selEl.value = m[keep] ? keep : "__all__";
+}
+// 매매 평형 목록 = 선택한 단지에 있는 평형만. want를 주면 그 값, 없으면 현재 선택을 유지
+function fillAreaSel(want) {
+  fillPyeongSelect(areaSel, DEALS.filter(inApt), want !== undefined ? want : areaSel.value);
+}
 
 function rowHtml(d) {
   const g = activeOf(groups[groupKey(d)]);
@@ -681,7 +793,7 @@ function rowHtml(d) {
   }
   return `
     <tr class="${d.cancelled ? "cancelled" : ""}">
-      <td>${d.date}</td><td>${esc(d.apt_nm)}</td><td>${areaCell(d.complex, d.area)}</td>
+      <td>${d.date}</td><td>${esc(d.complex || d.apt_nm)}</td><td>${areaCell(d.complex, d.area)}</td>
       <td>${d.floor || "?"}</td><td><b>${fmtMoney(d.amount)}</b></td>
       <td>${diff}</td>
       <td>${d.cancelled ? '<span class="badge">해제</span>' : (d.dealing_gbn || "")}</td>
@@ -689,30 +801,48 @@ function rowHtml(d) {
 }
 
 function renderTable() {
-  const mode = aptSel.value;
-  const rowsEl = document.getElementById("rows");
-  rowsEl.innerHTML = "";
-  let shown = 0;
-  if (mode === "__grouped__") {
-    aptNames.forEach(n => {
-      const list = DEALS.filter(d => d.apt_nm === n)
-                        .sort((a,b) => b.date.localeCompare(a.date));
-      const act = list.filter(d => !d.cancelled);
-      const latest = act.length ? ` · 최신 ${fmtMoney(act[0].amount)}원 (${act[0].date})` : "";
-      rowsEl.insertAdjacentHTML("beforeend",
-        `<tr class="grp"><td colspan="7">📍 ${esc(n)} — ${list.length}건${latest}</td></tr>`);
-      list.forEach(d => rowsEl.insertAdjacentHTML("beforeend", rowHtml(d)));
-      shown += list.length;
-    });
+  const area = areaSel.value, sort = sortSel.value;
+  // reverse 후 안정 정렬 → 같은 날 거래는 원본 뒤쪽이 먼저. 카드의 '최신 거래'(마지막 원소)와 같은 건을 가리키게 함
+  const list = DEALS.slice().reverse().filter(d => inApt(d) && (area === "__all__" || pyKeyOf(d) === area));
+  const byDate = (a, b) => b.date.localeCompare(a.date);
+  let html = "";
+  if (sort === "pyeong" || sort === "complex") {
+    // 묶음 보기: 평형별(작은 평형부터) 또는 단지별. 묶음 안은 최신순.
+    const gk = sort === "pyeong" ? pyKeyOf : (d => d.complex || d.apt_nm);
+    const gs = {};
+    list.forEach(d => (gs[gk(d)] = gs[gk(d)] || []).push(d));
+    Object.keys(gs).sort(sort === "pyeong"
+        ? (a, b) => pyNumOf(gs[a][0]) - pyNumOf(gs[b][0]) || a.localeCompare(b)
+        : (a, b) => a.localeCompare(b))
+      .forEach(k => {
+        const rows = gs[k].sort(byDate);
+        const act = rows.filter(d => !d.cancelled);
+        const cs = new Set(rows.map(d => d.complex || d.apt_nm));
+        // 여러 단지가 섞인 평형 묶음엔 '최신가'를 붙이지 않는다(다른 단지 가격을 대표값처럼 보이게 함)
+        const info = cs.size > 1 ? ` · 단지 ${cs.size}곳`
+                   : act.length ? ` · 최신 ${fmtMoney(act[0].amount)}원 (${act[0].date})` : "";
+        html += `<tr class="grp"><td colspan="7">${sort === "pyeong" ? "📐" : "📍"} ${esc(k)} — ${rows.length}건${info}</td></tr>`
+              + rows.map(rowHtml).join("");
+      });
   } else {
-    const list = DEALS.filter(d => mode === "__all__" || d.apt_nm === mode)
-                      .sort((a,b) => b.date.localeCompare(a.date));
-    list.forEach(d => rowsEl.insertAdjacentHTML("beforeend", rowHtml(d)));
-    shown = list.length;
+    const cmp = sort === "amt_desc" ? (a, b) => b.amount - a.amount || byDate(a, b)
+              : sort === "amt_asc"  ? (a, b) => a.amount - b.amount || byDate(a, b) : byDate;
+    html = list.slice().sort(cmp).map(rowHtml).join("");
   }
-  document.getElementById("rowCnt").textContent = `${shown}건 표시`;
+  document.getElementById("rows").innerHTML = html;
+  document.getElementById("rowCnt").textContent = `${list.length}건 표시`;
 }
-aptSel.addEventListener("change", () => { clearCardSel(); renderTable(); });
+aptSel.addEventListener("change", () => { clearCardSel(); fillAreaSel(); renderTable(); });
+areaSel.addEventListener("change", () => { clearCardSel(); renderTable(); });
+// 정렬 방식은 이 브라우저에 기억(새로고침해도 유지)
+// localStorage가 막힌 브라우저(사이트 데이터 저장 차단 등)에선 접근 자체가 예외 → try로 감싼다(안 감싸면 이후 스크립트 전체 중단)
+try { sortSel.value = localStorage.getItem("deal_sort") || "date"; } catch (e) {}
+if (!sortSel.value) sortSel.value = "date";
+sortSel.addEventListener("change", () => {
+  renderTable();
+  try { localStorage.setItem("deal_sort", sortSel.value); } catch (e) {}
+});
+fillAreaSel("__all__");
 renderTable();
 
 // ============================== 호가 탭 ==============================
@@ -957,8 +1087,7 @@ renderTable();
 
   // ---- ③ 현재 호가 목록 (unit_key 묶음)
   const qAptSel = document.getElementById("qAptSel");
-  qAptSel.insertAdjacentHTML("beforeend", `<option value="__all__">전체 단지 (최신순)</option>`);
-  qAptSel.insertAdjacentHTML("beforeend", `<option value="__grouped__">전체 단지 (단지별 묶음)</option>`);
+  qAptSel.insertAdjacentHTML("beforeend", `<option value="__all__">전체 단지</option>`);
   complexNames.forEach(n => {
     const cnt = activeIn(byComplex[n]).length;
     qAptSel.insertAdjacentHTML("beforeend", `<option value="${esc(n)}">${esc(n)} (활성 ${cnt})</option>`);
@@ -993,15 +1122,25 @@ renderTable();
     }).sort((a, b) => a[0].price - b[0].price);
   }
   // 매매 거래내역과 동일한 형식: 확인일 | 단지 | 전용 | 동·층 | 호가 | 직전대비 | 비고
+  const qAreaSel = document.getElementById("qAreaSel");
+  const qSortSel = document.getElementById("qSortSel");
+  const qShowGoneEl = document.getElementById("qShowGone");
+  const qInApt = q => qAptSel.value === "__all__" || q.complex === qAptSel.value;
+  const qVisible = q => qInApt(q) && (qShowGoneEl.checked || q.status === "active");
+  function fillQAreaSel(want) {
+    fillPyeongSelect(qAreaSel, SALE_Q.filter(qVisible), want !== undefined ? want : qAreaSel.value);
+  }
   function renderQTable() {
-    const mode = qAptSel.value;
-    const showGone = document.getElementById("qShowGone").checked;
+    const area = qAreaSel.value, sort = qSortSel.value;
     const tbody = document.getElementById("qRows");
     tbody.innerHTML = "";
     let shown = 0;
-    const filt = list => (list || []).filter(q => showGone || q.status === "active");
+    // 매매 호가만 — 예전엔 '전체 단지'에서 QUOTES(전세 포함)를 써서 전세 호가가 매매처럼 섞였다
+    const reps = qReps(SALE_Q.filter(q => qVisible(q) && (area === "__all__" || pyKeyOf(q) === area)));
     const byDate = groups => groups.slice().sort((a, b) =>     // 최신순(확인일 desc), 동률 시 저가순
       (b[0].confirm_ymd || "").localeCompare(a[0].confirm_ymd || "") || a[0].price - b[0].price);
+    const byPrice = groups => groups.slice().sort((a, b) =>    // 저가순, 동률 시 최신 확인일
+      a[0].price - b[0].price || (b[0].confirm_ymd || "").localeCompare(a[0].confirm_ymd || ""));
 
     function emitReps(groups) {
       groups.forEach(group => {
@@ -1035,24 +1174,41 @@ renderTable();
       });
     }
 
-    if (mode === "__grouped__") {                       // 단지별 묶음(헤더 + 행)
-      complexNames.forEach(name => {
-        const groups = byDate(qReps(filt(byComplex[name])));
-        if (!groups.length) return;
-        const minP = Math.min(...groups.map(g => g[0].price));
-        tbody.insertAdjacentHTML("beforeend",
-          `<tr class="grp"><td colspan="7">📍 ${esc(name)} — 활성 ${activeIn(byComplex[name]).length}건 · 최저 ${fmtMoney(minP)}원</td></tr>`);
-        emitReps(groups);
-      });
-    } else {                                            // 전체(최신순) 또는 특정 단지
-      const list = mode === "__all__" ? QUOTES : (byComplex[mode] || []);
-      emitReps(byDate(qReps(filt(list))));
+    if (sort === "pyeong" || sort === "complex") {     // 묶음 보기(헤더 + 행)
+      const keyOf = sort === "pyeong" ? (g => pyKeyOf(g[0])) : (g => g[0].complex);
+      const bucket = {};
+      reps.forEach(g => (bucket[keyOf(g)] = bucket[keyOf(g)] || []).push(g));
+      Object.keys(bucket).sort(sort === "pyeong"
+          ? (x, y) => pyNumOf(bucket[x][0][0]) - pyNumOf(bucket[y][0][0]) || x.localeCompare(y)
+          : (x, y) => x.localeCompare(y))
+        .forEach(k => {
+          const gs = bucket[k];
+          const act = gs.reduce((n, g) => n + g.filter(q => q.status === "active").length, 0);
+          const live = gs.filter(g => g[0].status === "active").map(g => g[0].price);
+          const cs = new Set(gs.map(g => g[0].complex));
+          // 여러 단지가 섞인 평형 묶음엔 '최저'를 붙이지 않는다(다른 단지 가격이 대표값처럼 보임)
+          const info = cs.size > 1 ? ` · 단지 ${cs.size}곳` : live.length ? ` · 최저 ${fmtMoney(Math.min(...live))}원` : "";
+          tbody.insertAdjacentHTML("beforeend",
+            `<tr class="grp"><td colspan="7">${sort === "pyeong" ? "📐" : "📍"} ${esc(k)} — 활성 ${act}건${info}</td></tr>`);
+          emitReps(sort === "pyeong" ? byPrice(gs) : byDate(gs));
+        });
+    } else {
+      emitReps(sort === "price_asc" ? byPrice(reps) : sort === "price_desc" ? byPrice(reps).reverse() : byDate(reps));
     }
     document.getElementById("qRowCnt").textContent = `${shown}건`;
   }
   function fmtYmd(s) { return s && s.length === 8 ? `${s.slice(2, 4)}.${s.slice(4, 6)}.${s.slice(6)}` : "-"; }
-  qAptSel.addEventListener("change", () => { clearQCardSel(); renderQTable(); });
-  document.getElementById("qShowGone").addEventListener("change", renderQTable);
+  qAptSel.addEventListener("change", () => { clearQCardSel(); fillQAreaSel(); renderQTable(); });
+  qAreaSel.addEventListener("change", () => { clearQCardSel(); renderQTable(); });
+  qShowGoneEl.addEventListener("change", () => { fillQAreaSel(); renderQTable(); });
+  // 정렬 방식은 이 브라우저에 기억(새로고침해도 유지)
+  try { qSortSel.value = localStorage.getItem("quote_sort") || "date"; } catch (e) {}
+  if (!qSortSel.value) qSortSel.value = "date";
+  qSortSel.addEventListener("change", () => {
+    renderQTable();
+    try { localStorage.setItem("quote_sort", qSortSel.value); } catch (e) {}
+  });
+  fillQAreaSel("__all__");
   renderQTable();
 
   // 호가 카드 클릭 → 호가추이·목록을 해당 단지로 필터(재클릭 시 해제, 토글)
@@ -1068,13 +1224,13 @@ renderTable();
     if (selQCard === name) {                          // 토글 해제 → 전체로 복귀
       clearQCardSel();
       if (qSel.options.length) { qSel.value = qSel.options[0].value; drawQChart(qSel.value); }
-      qAptSel.value = "__all__"; renderQTable();
+      qAptSel.value = "__all__"; fillQAreaSel("__all__"); renderQTable();
       return;
     }
     selQCard = name;
     qCardsEl.querySelectorAll(".card").forEach(c => c.classList.toggle("sel", c === card));
     if ([...qSel.options].some(o => o.value === name)) { qSel.value = name; drawQChart(name); }
-    qAptSel.value = name; renderQTable();
+    qAptSel.value = name; fillQAreaSel("__all__"); renderQTable();
     document.getElementById("qChart").scrollIntoView({ behavior: "smooth", block: "center" });
   });
 
