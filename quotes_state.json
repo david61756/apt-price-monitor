@@ -132219,8 +132219,8 @@
    "unit_key": "41390|시흥목감 리벤티움|A1|1105|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-17T08:00:07+09:00",
@@ -133748,7 +133748,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-11-17T14:00:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -135748,7 +135748,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -135912,7 +135912,7 @@
    "relisted_count": 0,
    "relist_of": "2644867388",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -136272,7 +136272,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-18T14:00:08+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -137600,7 +137600,7 @@
    "relisted_count": 0,
    "relist_of": "2636111405",
    "first_seen": "2026-11-19T14:00:08+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -138680,7 +138680,7 @@
    "relisted_count": 0,
    "relist_of": "2643069331",
    "first_seen": "2026-11-19T18:00:04+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -138724,7 +138724,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-19T18:00:04+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -140204,7 +140204,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-20T14:00:05+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -141688,7 +141688,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-11-20T18:00:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143328,7 +143328,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-11-21T14:00:03+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143648,7 +143648,7 @@
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-11-21T14:00:03+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -143728,7 +143728,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-21T18:00:05+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144008,7 +144008,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144048,7 +144048,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144088,7 +144088,7 @@
    "relisted_count": 0,
    "relist_of": "2639723831",
    "first_seen": "2026-11-23T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144168,7 +144168,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-24T08:00:29+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -144816,7 +144816,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-11-24T14:00:13+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149056,7 +149056,7 @@
    "relisted_count": 0,
    "relist_of": "2657285803",
    "first_seen": "2026-11-26T14:00:58+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149736,7 +149736,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-26T18:02:09+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -149820,7 +149820,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-11-27T08:00:22+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150904,7 +150904,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150944,7 +150944,7 @@
    "relisted_count": 0,
    "relist_of": "2658489313",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -150984,7 +150984,7 @@
    "relisted_count": 0,
    "relist_of": "2661040053",
    "first_seen": "2026-11-27T14:00:57+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -152872,7 +152872,7 @@
    "relisted_count": 0,
    "relist_of": "2643202220",
    "first_seen": "2026-11-28T08:01:36+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153476,7 +153476,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-28T14:01:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153516,7 +153516,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-11-28T14:01:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -153996,7 +153996,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-28T18:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154116,7 +154116,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-11-30T14:01:32+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -154916,7 +154916,7 @@
    "relisted_count": 0,
    "relist_of": "2636057719",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155036,7 +155036,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155116,7 +155116,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155156,7 +155156,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -155836,7 +155836,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-01T14:01:02+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156676,7 +156676,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -156960,7 +156960,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-01T18:01:05+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -157520,7 +157520,7 @@
    "relisted_count": 0,
    "relist_of": "2639723831",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158120,7 +158120,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158240,7 +158240,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158600,7 +158600,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -158680,7 +158680,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-02T14:01:01+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159000,7 +159000,7 @@
    "relisted_count": 0,
    "relist_of": "2635945811",
    "first_seen": "2026-12-02T18:01:16+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159040,7 +159040,7 @@
    "relisted_count": 0,
    "relist_of": "2635945811",
    "first_seen": "2026-12-02T18:01:16+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159080,7 +159080,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-12-02T18:01:16+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -159280,7 +159280,7 @@
    "relisted_count": 0,
    "relist_of": "2635945811",
    "first_seen": "2026-12-03T14:00:32+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160160,7 +160160,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-03T14:00:32+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160280,7 +160280,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-03T18:01:16+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -160320,7 +160320,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-03T18:01:16+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -161080,7 +161080,7 @@
    "relisted_count": 0,
    "relist_of": "2635945811",
    "first_seen": "2026-12-04T14:01:17+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -161600,7 +161600,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-12-04T14:01:17+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -161640,7 +161640,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-12-04T14:01:17+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -161720,7 +161720,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-04T14:01:17+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -162360,7 +162360,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-04T14:01:17+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -162800,7 +162800,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-04T18:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -162840,7 +162840,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-04T18:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -164160,7 +164160,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-05T14:00:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -164280,7 +164280,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-05T18:01:35+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -164440,7 +164440,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-07T14:00:39+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -164560,7 +164560,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-12-07T14:00:39+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -164600,7 +164600,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-12-07T14:00:39+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -164640,7 +164640,7 @@
    "relisted_count": 0,
    "relist_of": "2639072702",
    "first_seen": "2026-12-07T14:00:39+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -164680,7 +164680,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-07T18:00:40+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -165160,7 +165160,7 @@
    "relisted_count": 0,
    "relist_of": "2639074407",
    "first_seen": "2026-12-08T14:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -166040,7 +166040,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -166080,7 +166080,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-12-08T14:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -166640,7 +166640,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167000,7 +167000,7 @@
    "relisted_count": 0,
    "relist_of": "2660043616",
    "first_seen": "2026-12-08T14:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167040,7 +167040,7 @@
    "relisted_count": 0,
    "relist_of": "2659415706",
    "first_seen": "2026-12-08T14:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167080,7 +167080,7 @@
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-12-08T14:01:00+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167684,7 +167684,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167724,7 +167724,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167764,7 +167764,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167804,7 +167804,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167844,7 +167844,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167884,7 +167884,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167924,7 +167924,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -167964,7 +167964,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168004,7 +168004,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168044,7 +168044,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168084,7 +168084,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168124,7 +168124,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168164,7 +168164,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168204,7 +168204,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168244,7 +168244,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168284,7 +168284,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168368,7 +168368,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168412,7 +168412,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168452,7 +168452,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168492,7 +168492,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -168656,7 +168656,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T14:31:06+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169016,7 +169016,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-08T18:01:44+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169216,7 +169216,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169296,7 +169296,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169376,7 +169376,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169416,7 +169416,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169456,7 +169456,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169496,7 +169496,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169816,7 +169816,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169856,7 +169856,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169896,7 +169896,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -169936,7 +169936,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170016,7 +170016,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170056,7 +170056,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170096,7 +170096,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170176,7 +170176,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170296,7 +170296,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170336,7 +170336,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170376,7 +170376,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170416,7 +170416,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170456,7 +170456,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170496,7 +170496,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170656,7 +170656,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:20:10+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170776,7 +170776,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170936,7 +170936,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -170971,8 +170971,8 @@
    "unit_key": "11710|파크리오|A1|317|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -171007,7 +171007,7 @@
    "cp_name": "아실",
    "feature": "26 l 주인의뢰 1순위급매 l 확장.수리특A 1단지로얄동 초초역세권",
    "confirm_ymd": "20261208",
-   "same_addr_cnt": 17,
+   "same_addr_cnt": 19,
    "unit_key": "11710|파크리오|A1|120|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -171016,7 +171016,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171140,7 +171140,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171180,7 +171180,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171220,7 +171220,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171300,7 +171300,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171335,8 +171335,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -171579,8 +171579,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -171624,7 +171624,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171664,7 +171664,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171699,8 +171699,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -171739,8 +171739,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -171784,7 +171784,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171824,7 +171824,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171904,7 +171904,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -171984,7 +171984,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172015,7 +172015,7 @@
    "cp_name": "부동산뱅크",
    "feature": "26. 올림픽공원뷰. 확장. 289트리플역세권. 잠실초. 상가이용편리",
    "confirm_ymd": "20261203",
-   "same_addr_cnt": 16,
+   "same_addr_cnt": 2,
    "unit_key": "11710|파크리오|A1|315|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -172024,7 +172024,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172107,8 +172107,8 @@
    "unit_key": "11710|파크리오|A1|105|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -172152,7 +172152,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172192,7 +172192,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172312,7 +172312,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172336,8 +172336,8 @@
    "floor_total": "30",
    "direction": "남동",
    "building_name": "315",
-   "price": 257000,
-   "price_raw": "25억 7,000",
+   "price": 250000,
+   "price_raw": "25억",
    "rent_man": 0,
    "realtor": "금탑공인중개사사무소",
    "cp_name": "매경부동산",
@@ -172352,12 +172352,16 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
      "date": "2026-12-08",
      "price": 257000
+    },
+    {
+     "date": "2026-12-15",
+     "price": 250000
     }
    ]
   },
@@ -172392,7 +172396,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172432,7 +172436,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172512,7 +172516,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172672,7 +172676,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172703,7 +172707,7 @@
    "cp_name": "매경부동산",
    "feature": "26추천입주매물O잔금전수리가능O확장O멋진올림픽공원뷰O조망,채광굿O상가근접",
    "confirm_ymd": "20261208",
-   "same_addr_cnt": 8,
+   "same_addr_cnt": 9,
    "unit_key": "11710|파크리오|A1|317|저|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -172712,7 +172716,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172752,7 +172756,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172783,7 +172787,7 @@
    "cp_name": "부동산뱅크",
    "feature": "26강추급매 I 입주 로얄동로얄층 올확장 수리 귀한1단지",
    "confirm_ymd": "20261208",
-   "same_addr_cnt": 17,
+   "same_addr_cnt": 19,
    "unit_key": "11710|파크리오|A1|120|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
@@ -172792,7 +172796,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172820,8 +172824,8 @@
    "floor_total": "24",
    "direction": "남",
    "building_name": "120",
-   "price": 250000,
-   "price_raw": "25억",
+   "price": 240000,
+   "price_raw": "24억",
    "rent_man": 0,
    "realtor": "제일공인중개사사무소",
    "cp_name": "부동산뱅크",
@@ -172836,12 +172840,16 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
      "date": "2026-12-08",
      "price": 250000
+    },
+    {
+     "date": "2026-12-15",
+     "price": 240000
     }
    ]
   },
@@ -172876,7 +172884,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172956,7 +172964,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -172996,7 +173004,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173036,7 +173044,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173076,7 +173084,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173156,7 +173164,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173180,8 +173188,8 @@
    "floor_total": "30",
    "direction": "남",
    "building_name": "315",
-   "price": 248000,
-   "price_raw": "24억 8,000",
+   "price": 242000,
+   "price_raw": "24억 2,000",
    "rent_man": 0,
    "realtor": "잠실베스트(02-6949-4924)공인중개사사무소",
    "cp_name": "부동산뱅크",
@@ -173196,7 +173204,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173206,6 +173214,10 @@
     {
      "date": "2026-12-14",
      "price": 248000
+    },
+    {
+     "date": "2026-12-15",
+     "price": 242000
     }
    ]
   },
@@ -173240,7 +173252,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173280,7 +173292,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173320,7 +173332,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173351,7 +173363,7 @@
    "cp_name": "부동산뱅크",
    "feature": "26판상형,1단지 귀한 입주 급매,역세권,확장 수리 내부 깔끔",
    "confirm_ymd": "20261208",
-   "same_addr_cnt": 17,
+   "same_addr_cnt": 19,
    "unit_key": "11710|파크리오|A1|120|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -173360,7 +173372,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173404,7 +173416,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -173439,8 +173451,8 @@
    "unit_key": "11710|파크리오|A1|203|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -173559,8 +173571,8 @@
    "unit_key": "11710|파크리오|A1|317|중|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -178060,7 +178072,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178224,7 +178236,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178388,7 +178400,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178468,7 +178480,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178508,7 +178520,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178548,7 +178560,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178588,7 +178600,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178632,7 +178644,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178672,7 +178684,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178712,7 +178724,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178752,7 +178764,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178792,7 +178804,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178832,7 +178844,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178872,7 +178884,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -178912,7 +178924,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179000,7 +179012,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179040,7 +179052,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179080,7 +179092,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179124,7 +179136,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179164,7 +179176,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179204,7 +179216,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179244,7 +179256,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179284,7 +179296,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179328,7 +179340,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179368,7 +179380,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179412,7 +179424,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179492,7 +179504,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179532,7 +179544,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179567,8 +179579,8 @@
    "unit_key": "11710|파크리오|B1|203|고|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -179652,7 +179664,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179732,7 +179744,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179812,7 +179824,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179852,7 +179864,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179896,7 +179908,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179936,7 +179948,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -179976,7 +179988,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180020,7 +180032,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180060,7 +180072,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180100,7 +180112,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180140,7 +180152,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180220,7 +180232,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180264,7 +180276,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180304,7 +180316,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180384,7 +180396,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180424,7 +180436,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180552,7 +180564,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180632,7 +180644,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180680,7 +180692,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180715,8 +180727,8 @@
    "unit_key": "11710|파크리오|B1|105|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -180760,7 +180772,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180800,7 +180812,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180880,7 +180892,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180924,7 +180936,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -180964,7 +180976,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181004,7 +181016,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181044,7 +181056,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181083,8 +181095,8 @@
    "unit_key": "11710|파크리오|B1|105|저|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
@@ -181132,7 +181144,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181172,7 +181184,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181252,7 +181264,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181292,7 +181304,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181332,7 +181344,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181412,7 +181424,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181452,7 +181464,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181492,7 +181504,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -181532,7 +181544,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -182012,7 +182024,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -182052,7 +182064,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -182092,7 +182104,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -182132,7 +182144,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -182176,7 +182188,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-08T23:27:38+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -182300,7 +182312,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183340,7 +183352,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183380,7 +183392,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183460,7 +183472,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183540,7 +183552,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183571,7 +183583,7 @@
    "cp_name": "아실",
    "feature": "26 입주 사전인테리어수리협의 해잘드는 공원조망",
    "confirm_ymd": "20261209",
-   "same_addr_cnt": 8,
+   "same_addr_cnt": 9,
    "unit_key": "11710|파크리오|A1|317|7|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
@@ -183580,7 +183592,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183620,7 +183632,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183740,7 +183752,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183784,7 +183796,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183859,7 +183871,7 @@
    "cp_name": "부동산뱅크",
    "feature": "26p,확장O올림픽공원뷰 O잠실초 O상가근접 O2,8,9역세권",
    "confirm_ymd": "20261209",
-   "same_addr_cnt": 7,
+   "same_addr_cnt": 8,
    "unit_key": "11710|파크리오|A1|317|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
@@ -183868,7 +183880,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -183948,7 +183960,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184028,7 +184040,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184308,7 +184320,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184348,7 +184360,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184388,7 +184400,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184468,7 +184480,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184508,7 +184520,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184548,7 +184560,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184588,7 +184600,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184632,7 +184644,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184672,7 +184684,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184756,7 +184768,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184800,7 +184812,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T14:01:55+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184840,7 +184852,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T18:02:22+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184880,7 +184892,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T18:02:22+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -184955,8 +184967,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T18:02:22+09:00",
@@ -185004,7 +185016,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T18:02:22+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -185084,7 +185096,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T18:02:22+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -185124,7 +185136,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T18:02:22+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -185204,7 +185216,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-09T18:02:22+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -185324,7 +185336,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T08:00:40+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -185355,7 +185367,7 @@
    "cp_name": "이실장플러스",
    "feature": "26 입주  잔금정 수리,조건제시 협의가능  공원조망 채광우수",
    "confirm_ymd": "20261210",
-   "same_addr_cnt": 8,
+   "same_addr_cnt": 9,
    "unit_key": "11710|파크리오|A1|317|저|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -185364,7 +185376,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T08:00:40+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -185484,7 +185496,7 @@
    "relisted_count": 0,
    "relist_of": "2639074407",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186448,7 +186460,7 @@
    "relisted_count": 0,
    "relist_of": "2641045372",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186488,7 +186500,7 @@
    "relisted_count": 0,
    "relist_of": "2656348073",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186528,7 +186540,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186568,7 +186580,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186608,7 +186620,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186648,7 +186660,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186688,7 +186700,7 @@
    "relisted_count": 0,
    "relist_of": "2665501533",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186803,8 +186815,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2666352328",
    "first_seen": "2026-12-10T14:01:46+09:00",
@@ -186892,7 +186904,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -186927,8 +186939,8 @@
    "unit_key": "11710|파크리오|A1|203|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2666690668",
    "first_seen": "2026-12-10T14:01:46+09:00",
@@ -186972,7 +186984,7 @@
    "relisted_count": 0,
    "relist_of": "2666352328",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187012,7 +187024,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187052,7 +187064,7 @@
    "relisted_count": 0,
    "relist_of": "2665763613",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187092,7 +187104,7 @@
    "relisted_count": 0,
    "relist_of": "2666814364",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187132,7 +187144,7 @@
    "relisted_count": 0,
    "relist_of": "2662563269",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187172,7 +187184,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187216,7 +187228,7 @@
    "relisted_count": 0,
    "relist_of": "2665501533",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187256,7 +187268,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187335,8 +187347,8 @@
    "unit_key": "11710|파크리오|A1|315|고|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2665763613",
    "first_seen": "2026-12-10T14:01:46+09:00",
@@ -187380,7 +187392,7 @@
    "relisted_count": 0,
    "relist_of": "2666814364",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187420,7 +187432,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187464,7 +187476,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187504,7 +187516,7 @@
    "relisted_count": 0,
    "relist_of": "2665242531",
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187544,7 +187556,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187584,7 +187596,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187664,7 +187676,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T14:01:46+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187704,7 +187716,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187744,7 +187756,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187784,7 +187796,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187824,7 +187836,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187864,7 +187876,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -187899,8 +187911,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T18:01:21+09:00",
@@ -187984,7 +187996,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -188024,7 +188036,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -188104,7 +188116,7 @@
    "relisted_count": 0,
    "relist_of": "2665570935",
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -188144,7 +188156,7 @@
    "relisted_count": 0,
    "relist_of": "2664548767",
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -188224,7 +188236,7 @@
    "relisted_count": 0,
    "relist_of": "2665383289",
    "first_seen": "2026-12-10T18:01:21+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -188464,7 +188476,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -188504,7 +188516,7 @@
    "relisted_count": 0,
    "relist_of": "2660784316",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -188584,7 +188596,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -188864,7 +188876,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -189539,8 +189551,8 @@
    "unit_key": "41117|e편한세상광교|A1|6118|중|101.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-11T14:00:54+09:00",
@@ -189579,8 +189591,8 @@
    "unit_key": "41117|e편한세상광교|A1|6108|고|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-11T14:00:54+09:00",
@@ -189744,7 +189756,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -189824,7 +189836,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -189864,7 +189876,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -189984,7 +189996,7 @@
    "relisted_count": 0,
    "relist_of": "2663916008",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190104,7 +190116,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190264,7 +190276,7 @@
    "relisted_count": 0,
    "relist_of": "2661591073",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190544,7 +190556,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190584,7 +190596,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190624,7 +190636,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190664,7 +190676,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190699,8 +190711,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
@@ -190784,7 +190796,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190815,7 +190827,7 @@
    "cp_name": "매경부동산",
    "feature": "올림픽공원이 가까운동으로 확장 잠실초",
    "confirm_ymd": "20261211",
-   "same_addr_cnt": 8,
+   "same_addr_cnt": 9,
    "unit_key": "11710|파크리오|A1|317|저|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -190824,7 +190836,7 @@
    "relisted_count": 0,
    "relist_of": "2665186474",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190864,7 +190876,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -190904,7 +190916,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191024,7 +191036,7 @@
    "relisted_count": 0,
    "relist_of": "2664560570",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191184,7 +191196,7 @@
    "relisted_count": 0,
    "relist_of": "2665501533",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191224,7 +191236,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191264,7 +191276,7 @@
    "relisted_count": 0,
    "relist_of": "2665570935",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191304,7 +191316,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191348,7 +191360,7 @@
    "relisted_count": 0,
    "relist_of": "2666814364",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191388,7 +191400,7 @@
    "relisted_count": 0,
    "relist_of": "2666716702",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191427,8 +191439,8 @@
    "unit_key": "11710|파크리오|B1|105|저|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2666449757",
    "first_seen": "2026-12-11T14:00:54+09:00",
@@ -191472,7 +191484,7 @@
    "relisted_count": 0,
    "relist_of": "2666449757",
    "first_seen": "2026-12-11T14:00:54+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191592,7 +191604,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191632,7 +191644,7 @@
    "relisted_count": 0,
    "relist_of": "2660878466",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191672,7 +191684,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191707,8 +191719,8 @@
    "unit_key": "41117|e편한세상광교|A1|6116|저|101.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-11T18:00:53+09:00",
@@ -191747,8 +191759,8 @@
    "unit_key": "41117|e편한세상광교|A1|6119|중|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-11T18:00:53+09:00",
@@ -191792,7 +191804,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191832,7 +191844,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191867,8 +191879,8 @@
    "unit_key": "41117|e편한세상광교|A1|6122|중|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-11T18:00:53+09:00",
@@ -191907,8 +191919,8 @@
    "unit_key": "41117|e편한세상광교|A1|6104|저|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-11T18:00:53+09:00",
@@ -191952,7 +191964,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -191992,7 +192004,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -192032,7 +192044,7 @@
    "relisted_count": 0,
    "relist_of": "2666814364",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -192072,7 +192084,7 @@
    "relisted_count": 0,
    "relist_of": "2665501533",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -192112,7 +192124,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -192152,7 +192164,7 @@
    "relisted_count": 0,
    "relist_of": "2663763760",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -192192,7 +192204,7 @@
    "relisted_count": 0,
    "relist_of": "2664207600",
    "first_seen": "2026-12-11T18:00:53+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -192872,7 +192884,7 @@
    "relisted_count": 0,
    "relist_of": "2652539674",
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -192912,7 +192924,7 @@
    "relisted_count": 0,
    "relist_of": "2658350526",
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -192952,7 +192964,7 @@
    "relisted_count": 0,
    "relist_of": "2656039535",
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193032,7 +193044,7 @@
    "relisted_count": 0,
    "relist_of": "2659411165",
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193472,7 +193484,7 @@
    "relisted_count": 0,
    "relist_of": "2666207975",
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193512,7 +193524,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193552,7 +193564,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193592,7 +193604,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193632,7 +193644,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193672,7 +193684,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193712,7 +193724,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193832,7 +193844,7 @@
    "relisted_count": 0,
    "relist_of": "2666557737",
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193912,7 +193924,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193952,7 +193964,7 @@
    "relisted_count": 0,
    "relist_of": "2665570935",
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -193992,7 +194004,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194307,8 +194319,8 @@
    "unit_key": "11710|파크리오|A1|119|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
@@ -194356,7 +194368,7 @@
    "relisted_count": 0,
    "relist_of": "2666557737",
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194396,7 +194408,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194476,7 +194488,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194516,7 +194528,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194556,7 +194568,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194596,7 +194608,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194636,7 +194648,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T14:00:37+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194716,7 +194728,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-12T18:00:43+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194796,7 +194808,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T18:00:43+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194836,7 +194848,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T18:00:43+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194880,7 +194892,7 @@
    "relisted_count": 0,
    "relist_of": "2664604139",
    "first_seen": "2026-12-12T18:00:43+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194920,7 +194932,7 @@
    "relisted_count": 0,
    "relist_of": "2665570935",
    "first_seen": "2026-12-12T18:00:43+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -194960,7 +194972,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T18:00:43+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195000,7 +195012,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-12T18:00:43+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195040,7 +195052,7 @@
    "relisted_count": 0,
    "relist_of": "2666449757",
    "first_seen": "2026-12-12T18:00:43+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195071,7 +195083,7 @@
    "cp_name": "매경부동산",
    "feature": "26 입주  잔금정 수리,조건제시 협의가능  공원조망 채광우수",
    "confirm_ymd": "20261213",
-   "same_addr_cnt": 8,
+   "same_addr_cnt": 9,
    "unit_key": "11710|파크리오|A1|317|저|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -195080,7 +195092,7 @@
    "relisted_count": 0,
    "relist_of": "2665626615",
    "first_seen": "2026-12-13T08:00:18+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195240,7 +195252,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195280,7 +195292,7 @@
    "relisted_count": 0,
    "relist_of": "2655222530",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195320,7 +195332,7 @@
    "relisted_count": 0,
    "relist_of": "2644867388",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195360,7 +195372,7 @@
    "relisted_count": 0,
    "relist_of": "2666207975",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195400,7 +195412,7 @@
    "relisted_count": 0,
    "relist_of": "2666690668",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195440,7 +195452,7 @@
    "relisted_count": 0,
    "relist_of": "2666684153",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195520,7 +195532,7 @@
    "relisted_count": 0,
    "relist_of": "2666033730",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195560,7 +195572,7 @@
    "relisted_count": 0,
    "relist_of": "2665865203",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195600,7 +195612,7 @@
    "relisted_count": 0,
    "relist_of": "2666033730",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195684,7 +195696,7 @@
    "relisted_count": 0,
    "relist_of": "2666814364",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195724,7 +195736,7 @@
    "relisted_count": 0,
    "relist_of": "2666079925",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195764,7 +195776,7 @@
    "relisted_count": 0,
    "relist_of": "2666557737",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195804,7 +195816,7 @@
    "relisted_count": 0,
    "relist_of": "2664604139",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195835,7 +195847,7 @@
    "cp_name": "부동산뱅크",
    "feature": "추천26  I 입주가능급매 I  판상형 I 추천매물 I 내부컨디션양호",
    "confirm_ymd": "20261214",
-   "same_addr_cnt": 3,
+   "same_addr_cnt": 4,
    "unit_key": "11710|파크리오|A1|315|고|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -195844,7 +195856,7 @@
    "relisted_count": 0,
    "relist_of": "2666033730",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195884,7 +195896,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -195908,8 +195920,8 @@
    "floor_total": "24",
    "direction": "남동",
    "building_name": "317",
-   "price": 250000,
-   "price_raw": "25억",
+   "price": 247000,
+   "price_raw": "24억 7,000",
    "rent_man": 0,
    "realtor": "잠실타운공인중개사사무소",
    "cp_name": "매경부동산",
@@ -195924,12 +195936,16 @@
    "relisted_count": 0,
    "relist_of": "2666705282",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
      "date": "2026-12-14",
      "price": 250000
+    },
+    {
+     "date": "2026-12-15",
+     "price": 247000
     }
    ]
   },
@@ -195955,7 +195971,7 @@
    "cp_name": "부동산뱅크",
    "feature": "26입주매매 I 확장 1순위매물 고층뷰  강력추천",
    "confirm_ymd": "20261214",
-   "same_addr_cnt": 3,
+   "same_addr_cnt": 4,
    "unit_key": "11710|파크리오|A1|315|고|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -195964,7 +195980,7 @@
    "relisted_count": 0,
    "relist_of": "2666079925",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196004,7 +196020,7 @@
    "relisted_count": 0,
    "relist_of": "2666684153",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196044,7 +196060,7 @@
    "relisted_count": 0,
    "relist_of": "2666033730",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196084,7 +196100,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196124,7 +196140,7 @@
    "relisted_count": 0,
    "relist_of": "2666690668",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196164,7 +196180,7 @@
    "relisted_count": 0,
    "relist_of": "2666814364",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196252,7 +196268,7 @@
    "relisted_count": 0,
    "relist_of": "2665198949",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196283,7 +196299,7 @@
    "cp_name": "부동산뱅크",
    "feature": "다온 I 파크26 I 올공뷰 I 확장 I 주인대출 I 초역세권 I",
    "confirm_ymd": "20261214",
-   "same_addr_cnt": 16,
+   "same_addr_cnt": 2,
    "unit_key": "11710|파크리오|A1|315|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
@@ -196292,7 +196308,7 @@
    "relisted_count": 0,
    "relist_of": "2666352328",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196327,8 +196343,8 @@
    "unit_key": "11710|파크리오|A1|316|저|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2664475235",
    "first_seen": "2026-12-14T14:01:34+09:00",
@@ -196372,7 +196388,7 @@
    "relisted_count": 0,
    "relist_of": "2665717655",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196411,8 +196427,8 @@
    "unit_key": "11710|파크리오|A1|315|저|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2665191474",
    "first_seen": "2026-12-14T14:01:34+09:00",
@@ -196456,7 +196472,7 @@
    "relisted_count": 0,
    "relist_of": "2665717655",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196540,7 +196556,7 @@
    "relisted_count": 0,
    "relist_of": "2666033730",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196579,8 +196595,8 @@
    "unit_key": "11710|파크리오|A1|105|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2664604139",
    "first_seen": "2026-12-14T14:01:34+09:00",
@@ -196619,8 +196635,8 @@
    "unit_key": "11710|파크리오|A1|105|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2664604139",
    "first_seen": "2026-12-14T14:01:34+09:00",
@@ -196659,8 +196675,8 @@
    "unit_key": "11710|파크리오|A1|315|고|59.0|남서",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2666079925",
    "first_seen": "2026-12-14T14:01:34+09:00",
@@ -196699,8 +196715,8 @@
    "unit_key": "11710|파크리오|A1|203|중|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2666690668",
    "first_seen": "2026-12-14T14:01:34+09:00",
@@ -196744,7 +196760,7 @@
    "relisted_count": 0,
    "relist_of": "2665865203",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196784,7 +196800,7 @@
    "relisted_count": 0,
    "relist_of": "2665758707",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196824,7 +196840,7 @@
    "relisted_count": 0,
    "relist_of": "2665714480",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196868,7 +196884,7 @@
    "relisted_count": 0,
    "relist_of": "2661469691",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196908,7 +196924,7 @@
    "relisted_count": 0,
    "relist_of": "2665278576",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196948,7 +196964,7 @@
    "relisted_count": 0,
    "relist_of": "2666983443",
    "first_seen": "2026-12-14T14:01:34+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -196988,7 +197004,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197028,7 +197044,7 @@
    "relisted_count": 0,
    "relist_of": "2665714480",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197068,7 +197084,7 @@
    "relisted_count": 0,
    "relist_of": "2666684153",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197108,7 +197124,7 @@
    "relisted_count": 0,
    "relist_of": "2663666336",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197152,7 +197168,7 @@
    "relisted_count": 0,
    "relist_of": "2663666336",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197183,7 +197199,7 @@
    "cp_name": "부동산뱅크",
    "feature": "26 최저가 급매 O올확장O올림픽공원뷰 O잠실초  O2,8,9역세권",
    "confirm_ymd": "20261214",
-   "same_addr_cnt": 3,
+   "same_addr_cnt": 2,
    "unit_key": "11710|파크리오|A1|317|저|59.0|남동",
    "unit_key_confident": true,
    "status": "active",
@@ -197192,7 +197208,7 @@
    "relisted_count": 0,
    "relist_of": "2666705282",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197232,7 +197248,7 @@
    "relisted_count": 0,
    "relist_of": "2663666336",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197272,7 +197288,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197312,7 +197328,7 @@
    "relisted_count": 0,
    "relist_of": "2666033730",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197352,7 +197368,7 @@
    "relisted_count": 0,
    "relist_of": "2665758707",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197392,7 +197408,7 @@
    "relisted_count": 0,
    "relist_of": "2665865203",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197427,8 +197443,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2665714480",
    "first_seen": "2026-12-14T18:01:11+09:00",
@@ -197467,8 +197483,8 @@
    "unit_key": "11710|파크리오|A1|120|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2666716702",
    "first_seen": "2026-12-14T18:01:11+09:00",
@@ -197512,7 +197528,7 @@
    "relisted_count": 0,
    "relist_of": "2665865203",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197547,8 +197563,8 @@
    "unit_key": "11710|파크리오|A1|119|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2665717655",
    "first_seen": "2026-12-14T18:01:11+09:00",
@@ -197592,7 +197608,7 @@
    "relisted_count": 0,
    "relist_of": "2666705282",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197636,7 +197652,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197676,7 +197692,7 @@
    "relisted_count": 0,
    "relist_of": "2661469691",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197716,7 +197732,7 @@
    "relisted_count": 0,
    "relist_of": "2666449757",
    "first_seen": "2026-12-14T18:01:11+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197756,7 +197772,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197796,7 +197812,7 @@
    "relisted_count": 0,
    "relist_of": "2645657128",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197836,7 +197852,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197876,7 +197892,7 @@
    "relisted_count": 0,
    "relist_of": "2645691069",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197916,7 +197932,7 @@
    "relisted_count": 0,
    "relist_of": "2645823707",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197936,7 +197952,7 @@
    "area_supply": 136.0,
    "area": 101.0,
    "area_name": "136G",
-   "floor_self": "고",
+   "floor_self": "28",
    "floor_total": "38",
    "direction": "남동",
    "building_name": "6112",
@@ -197948,7 +197964,7 @@
    "feature": "최고로얄동, 뷰최고, 주인거주로 관리잘된집, 하루종일 해들어오는집",
    "confirm_ymd": "20261215",
    "same_addr_cnt": 5,
-   "unit_key": "41117|e편한세상광교|A1|6112|고|101.0|남동",
+   "unit_key": "41117|e편한세상광교|A1|6112|28|101.0|남동",
    "unit_key_confident": true,
    "status": "active",
    "miss_count": 0,
@@ -197956,7 +197972,7 @@
    "relisted_count": 0,
    "relist_of": "2652956552",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -197996,7 +198012,7 @@
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198036,7 +198052,7 @@
    "relisted_count": 0,
    "relist_of": "2650522436",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198116,7 +198132,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198156,7 +198172,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198196,7 +198212,7 @@
    "relisted_count": 0,
    "relist_of": "2661756727",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198236,7 +198252,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198276,7 +198292,7 @@
    "relisted_count": 0,
    "relist_of": "2645742271",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198316,7 +198332,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198396,7 +198412,7 @@
    "relisted_count": 0,
    "relist_of": "2663212572",
    "first_seen": "2026-12-15T08:01:07+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198436,7 +198452,7 @@
    "relisted_count": 0,
    "relist_of": "2638978838",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198476,7 +198492,7 @@
    "relisted_count": 0,
    "relist_of": "2639913191",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198516,7 +198532,7 @@
    "relisted_count": 0,
    "relist_of": "2660784316",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198556,7 +198572,7 @@
    "relisted_count": 0,
    "relist_of": "2663882708",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198596,7 +198612,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198636,7 +198652,7 @@
    "relisted_count": 0,
    "relist_of": "2662892001",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198676,7 +198692,7 @@
    "relisted_count": 0,
    "relist_of": "2660784316",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198716,7 +198732,7 @@
    "relisted_count": 0,
    "relist_of": "2635722713",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198756,7 +198772,7 @@
    "relisted_count": 0,
    "relist_of": "2660814914",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198796,7 +198812,7 @@
    "relisted_count": 0,
    "relist_of": "2654506709",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198836,7 +198852,7 @@
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198876,7 +198892,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198916,7 +198932,7 @@
    "relisted_count": 0,
    "relist_of": "2644420206",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198956,7 +198972,7 @@
    "relisted_count": 0,
    "relist_of": "2635611879",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -198996,7 +199012,7 @@
    "relisted_count": 0,
    "relist_of": "2643899248",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199036,7 +199052,7 @@
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199076,7 +199092,7 @@
    "relisted_count": 0,
    "relist_of": "2638038600",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199116,7 +199132,7 @@
    "relisted_count": 0,
    "relist_of": "2647656588",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199156,7 +199172,7 @@
    "relisted_count": 0,
    "relist_of": "2643923857",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199196,7 +199212,7 @@
    "relisted_count": 0,
    "relist_of": "2635613416",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199236,7 +199252,7 @@
    "relisted_count": 0,
    "relist_of": "2657285803",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199276,7 +199292,7 @@
    "relisted_count": 0,
    "relist_of": "2649479105",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199316,7 +199332,7 @@
    "relisted_count": 0,
    "relist_of": "2642907420",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199356,7 +199372,7 @@
    "relisted_count": 0,
    "relist_of": "2659594302",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199396,7 +199412,7 @@
    "relisted_count": 0,
    "relist_of": "2642492592",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199436,7 +199452,7 @@
    "relisted_count": 0,
    "relist_of": "2641126203",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199476,7 +199492,7 @@
    "relisted_count": 0,
    "relist_of": "2659411165",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199516,7 +199532,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199556,7 +199572,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199596,7 +199612,7 @@
    "relisted_count": 0,
    "relist_of": "2660878466",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199636,7 +199652,7 @@
    "relisted_count": 0,
    "relist_of": "2660878466",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199676,7 +199692,7 @@
    "relisted_count": 0,
    "relist_of": "2662493288",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199716,7 +199732,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199756,7 +199772,7 @@
    "relisted_count": 0,
    "relist_of": "2641045282",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199796,7 +199812,7 @@
    "relisted_count": 0,
    "relist_of": "2665150563",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199836,7 +199852,7 @@
    "relisted_count": 0,
    "relist_of": "2640895857",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199876,7 +199892,7 @@
    "relisted_count": 0,
    "relist_of": "2654151587",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199916,7 +199932,7 @@
    "relisted_count": 0,
    "relist_of": "2641045372",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199956,7 +199972,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -199996,7 +200012,7 @@
    "relisted_count": 0,
    "relist_of": "2667379441",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200036,7 +200052,7 @@
    "relisted_count": 0,
    "relist_of": "2641045200",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200076,7 +200092,7 @@
    "relisted_count": 0,
    "relist_of": "2641044980",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200116,7 +200132,7 @@
    "relisted_count": 0,
    "relist_of": "2656348073",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200156,7 +200172,7 @@
    "relisted_count": 0,
    "relist_of": "2665583612",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200196,7 +200212,7 @@
    "relisted_count": 0,
    "relist_of": "2665186847",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200236,7 +200252,7 @@
    "relisted_count": 0,
    "relist_of": "2661103118",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200276,7 +200292,7 @@
    "relisted_count": 0,
    "relist_of": "2660043616",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200316,7 +200332,7 @@
    "relisted_count": 0,
    "relist_of": "2645779675",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200356,7 +200372,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200396,7 +200412,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200436,7 +200452,7 @@
    "relisted_count": 0,
    "relist_of": "2660043616",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200476,7 +200492,7 @@
    "relisted_count": 0,
    "relist_of": "2645662848",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200516,7 +200532,7 @@
    "relisted_count": 0,
    "relist_of": "2645823707",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200556,7 +200572,7 @@
    "relisted_count": 0,
    "relist_of": "2645744322",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200596,7 +200612,7 @@
    "relisted_count": 0,
    "relist_of": "2661710650",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200636,7 +200652,7 @@
    "relisted_count": 0,
    "relist_of": "2655803185",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200676,7 +200692,7 @@
    "relisted_count": 0,
    "relist_of": "2645823676",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200716,7 +200732,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200747,7 +200763,7 @@
    "cp_name": "매경부동산",
    "feature": "일부수리  I 관리잘 된집 I 새 시스템에어컨 I 앞동 로얄 I 뷰 맛집",
    "confirm_ymd": "20261215",
-   "same_addr_cnt": 1,
+   "same_addr_cnt": 2,
    "unit_key": "41117|e편한세상광교|A1|6104|중|100.0|남동",
    "unit_key_confident": true,
    "status": "active",
@@ -200756,7 +200772,7 @@
    "relisted_count": 0,
    "relist_of": "2654409373",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200796,7 +200812,7 @@
    "relisted_count": 0,
    "relist_of": "2658594496",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200836,7 +200852,7 @@
    "relisted_count": 0,
    "relist_of": "2655794388",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200867,7 +200883,7 @@
    "cp_name": "매경부동산",
    "feature": "세대 전체 최신 풀인테리어 I 빠른입주가능 I 누구나 반할 집",
    "confirm_ymd": "20261215",
-   "same_addr_cnt": 1,
+   "same_addr_cnt": 2,
    "unit_key": "41117|e편한세상광교|B1|6112|중|101.0|남서",
    "unit_key_confident": true,
    "status": "active",
@@ -200876,7 +200892,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200916,7 +200932,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200945,7 +200961,7 @@
    "rent_man": 0,
    "realtor": "e편한세상광교공인중개사사무소",
    "cp_name": "매경부동산",
-   "feature": "인기많은 초등학교 근접동, 공원쪽으로 탁트여 밝고 따듯한집, 채광최고",
+   "feature": "단독. 조율가능,인기많은 초등학교 근접동,공원쪽으로 탁트여 밝고 따듯한집",
    "confirm_ymd": "20261215",
    "same_addr_cnt": 1,
    "unit_key": "41117|e편한세상광교|B1|6119|고|101.0|남서",
@@ -200956,7 +200972,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -200996,7 +201012,7 @@
    "relisted_count": 0,
    "relist_of": "2663068116",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201036,7 +201052,7 @@
    "relisted_count": 0,
    "relist_of": "2655184048",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201076,7 +201092,7 @@
    "relisted_count": 0,
    "relist_of": "2655184048",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201116,7 +201132,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201156,7 +201172,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201196,7 +201212,7 @@
    "relisted_count": 0,
    "relist_of": "2666635405",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201236,7 +201252,7 @@
    "relisted_count": 0,
    "relist_of": "2666684153",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201276,7 +201292,7 @@
    "relisted_count": 0,
    "relist_of": "2666038826",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201316,7 +201332,7 @@
    "relisted_count": 0,
    "relist_of": "2664475235",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201347,7 +201363,7 @@
    "cp_name": "부동산뱅크",
    "feature": "추천26급매 1순위매물 l 확장.특수리A 초역세권 로얄동.층 방3화2",
    "confirm_ymd": "20261215",
-   "same_addr_cnt": 17,
+   "same_addr_cnt": 19,
    "unit_key": "11710|파크리오|A1|120|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -201356,7 +201372,7 @@
    "relisted_count": 0,
    "relist_of": "2666716702",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201396,7 +201412,7 @@
    "relisted_count": 0,
    "relist_of": "2666627082",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201436,7 +201452,7 @@
    "relisted_count": 0,
    "relist_of": "2666751982",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201471,8 +201487,8 @@
    "unit_key": "11710|파크리오|A1|315|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
-   "miss_count": 0,
-   "last_miss_date": null,
+   "miss_count": 1,
+   "last_miss_date": "2026-12-15",
    "relisted_count": 0,
    "relist_of": "2666005147",
    "first_seen": "2026-12-15T14:00:19+09:00",
@@ -201507,7 +201523,7 @@
    "cp_name": "부동산뱅크",
    "feature": "26  특수리  로얄층  채광좋음  판상형",
    "confirm_ymd": "20261215",
-   "same_addr_cnt": 17,
+   "same_addr_cnt": 19,
    "unit_key": "11710|파크리오|A1|120|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -201516,7 +201532,7 @@
    "relisted_count": 0,
    "relist_of": "2666716702",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201556,7 +201572,7 @@
    "relisted_count": 0,
    "relist_of": "2666005147",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201587,7 +201603,7 @@
    "cp_name": "매경부동산",
    "feature": "파크26A 트리플역세권  확트인뷰 올확장 상태굿 올림픽공원 지금매수기회",
    "confirm_ymd": "20261215",
-   "same_addr_cnt": 3,
+   "same_addr_cnt": 4,
    "unit_key": "11710|파크리오|A1|315|고|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -201596,7 +201612,7 @@
    "relisted_count": 0,
    "relist_of": "2666038826",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201636,7 +201652,7 @@
    "relisted_count": 0,
    "relist_of": "2665717655",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201676,7 +201692,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201716,7 +201732,7 @@
    "relisted_count": 0,
    "relist_of": "2666751982",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201747,7 +201763,7 @@
    "cp_name": "매경부동산",
    "feature": "A급매O26확장O1단지로얄동O탁트인시티뷰O특인테리어O컨디션최상O초역세권",
    "confirm_ymd": "20261215",
-   "same_addr_cnt": 17,
+   "same_addr_cnt": 19,
    "unit_key": "11710|파크리오|A1|120|중|59.0|남",
    "unit_key_confident": true,
    "status": "active",
@@ -201756,7 +201772,7 @@
    "relisted_count": 0,
    "relist_of": "2666716702",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201796,7 +201812,7 @@
    "relisted_count": 0,
    "relist_of": "2665717655",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201825,7 +201841,7 @@
    "rent_man": 0,
    "realtor": "파크리오공인중개사",
    "cp_name": "부동산뱅크",
-   "feature": "26 추천매물 입주",
+   "feature": "26 추천매물 초역세권  근저당10억가능",
    "confirm_ymd": "20261215",
    "same_addr_cnt": 1,
    "unit_key": "11710|파크리오|A1|104|저|59.0|남",
@@ -201836,7 +201852,7 @@
    "relisted_count": 0,
    "relist_of": null,
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201876,7 +201892,7 @@
    "relisted_count": 0,
    "relist_of": "2665969249",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201916,7 +201932,7 @@
    "relisted_count": 0,
    "relist_of": "2666449757",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201956,7 +201972,7 @@
    "relisted_count": 0,
    "relist_of": "2666807429",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -201996,7 +202012,7 @@
    "relisted_count": 0,
    "relist_of": "2663983020",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -202036,7 +202052,7 @@
    "relisted_count": 0,
    "relist_of": "2665374722",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -202076,7 +202092,7 @@
    "relisted_count": 0,
    "relist_of": "2666303223",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
@@ -202116,12 +202132,1452 @@
    "relisted_count": 0,
    "relist_of": "2666807429",
    "first_seen": "2026-12-15T14:00:19+09:00",
-   "last_seen": "2026-12-15T14:00:19+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
    "gone_date": null,
    "price_history": [
     {
      "date": "2026-12-15",
      "price": 115000
+    }
+   ]
+  },
+  "2668292993": {
+   "article_no": "2668292993",
+   "complex": "시흥목감 리벤티움",
+   "naver_id": "166117",
+   "apt_nm": "리벤티움",
+   "lawd_cd": "41390",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 85.0,
+   "area": 59.0,
+   "area_name": "85A1",
+   "floor_self": "중",
+   "floor_total": "16",
+   "direction": "남",
+   "building_name": "1105",
+   "price": 45000,
+   "price_raw": "4억 5,000",
+   "rent_man": 0,
+   "realtor": "신안인스빌 공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "一초,중고인접一 주인거주로관리잘된집,목감역예정지도보권,거주만족도좋은단지",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 5,
+   "unit_key": "41390|시흥목감 리벤티움|A1|1105|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2639913191",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 45000
+    }
+   ]
+  },
+  "2668290132": {
+   "article_no": "2668290132",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 130.0,
+   "area": 100.0,
+   "area_name": "130A",
+   "floor_self": "중",
+   "floor_total": "10",
+   "direction": "남동",
+   "building_name": "6104",
+   "price": 230000,
+   "price_raw": "23억",
+   "rent_man": 0,
+   "realtor": "e편한세상광교공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 2,
+   "unit_key": "41117|e편한세상광교|A1|6104|중|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2654409373",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 230000
+    }
+   ]
+  },
+  "2668255740": {
+   "article_no": "2668255740",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 132.0,
+   "area": 100.0,
+   "area_name": "132B",
+   "floor_self": "고",
+   "floor_total": "10",
+   "direction": "남동",
+   "building_name": "6108",
+   "price": 210000,
+   "price_raw": "21억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "최신인테리어. 풀시에. 중문설비. 광교중앙역인접. 세안고",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 3,
+   "unit_key": "41117|e편한세상광교|A1|6108|고|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2655803185",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 210000
+    }
+   ]
+  },
+  "2668249802": {
+   "article_no": "2668249802",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 129.0,
+   "area": 100.0,
+   "area_name": "129C",
+   "floor_self": "중",
+   "floor_total": "37",
+   "direction": "남동",
+   "building_name": "6119",
+   "price": 230000,
+   "price_raw": "23억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "39C 판상형, 남동향 , 산의초 앞 탁트인 로얄동, 넓은 드레스룸",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 5,
+   "unit_key": "41117|e편한세상광교|A1|6119|중|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2645823676",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 230000
+    }
+   ]
+  },
+  "2668256993": {
+   "article_no": "2668256993",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 136.0,
+   "area": 101.0,
+   "area_name": "136I",
+   "floor_self": "중",
+   "floor_total": "37",
+   "direction": "남서",
+   "building_name": "6118",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "귀한 41판상. 로얄동. 커뮤니티광장. 앞뒤로 탁트인전망.",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6118|중|101.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2645691069",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668249191": {
+   "article_no": "2668249191",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 137.0,
+   "area": 101.0,
+   "area_name": "137H",
+   "floor_self": "저",
+   "floor_total": "37",
+   "direction": "남서",
+   "building_name": "6116",
+   "price": 235000,
+   "price_raw": "23억 5,000",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "41판상형. 최신풀인테리어. 풀시에. 카페거리가까운동.",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6116|저|101.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2645742271",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 235000
+    }
+   ]
+  },
+  "2668258643": {
+   "article_no": "2668258643",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 130.0,
+   "area": 100.0,
+   "area_name": "130A",
+   "floor_self": "저",
+   "floor_total": "10",
+   "direction": "남동",
+   "building_name": "6104",
+   "price": 230000,
+   "price_raw": "23억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "39A판상형. 풀시에. 광교중앙역인접동. 채광좋음. 멋진정원뷰",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 4,
+   "unit_key": "41117|e편한세상광교|A1|6104|저|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2650522436",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 230000
+    }
+   ]
+  },
+  "2668247661": {
+   "article_no": "2668247661",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 129.0,
+   "area": 100.0,
+   "area_name": "129C",
+   "floor_self": "중",
+   "floor_total": "15",
+   "direction": "남동",
+   "building_name": "6122",
+   "price": 240000,
+   "price_raw": "24억",
+   "rent_man": 0,
+   "realtor": "광교이편한세상(031-8050-7777)공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "39판상형. 산의초인접. 사계절녹지조망. 실거주수요만족최상.",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 3,
+   "unit_key": "41117|e편한세상광교|A1|6122|중|100.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2645744322",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 240000
+    }
+   ]
+  },
+  "2668270398": {
+   "article_no": "2668270398",
+   "complex": "e편한세상광교",
+   "naver_id": "102091",
+   "apt_nm": "e편한세상광교",
+   "lawd_cd": "41117",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 137.0,
+   "area": 101.0,
+   "area_name": "137H",
+   "floor_self": "중",
+   "floor_total": "38",
+   "direction": "남동",
+   "building_name": "6112",
+   "price": 120000,
+   "price_raw": "12억",
+   "rent_man": 0,
+   "realtor": "e편한세상광교공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "로얄동, 최신풀인테리어, 생활편한좋은동, 인테리어후 첫입주집, 채광최고",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 2,
+   "unit_key": "41117|e편한세상광교|B1|6112|중|101.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": null,
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 120000
+    }
+   ]
+  },
+  "2668265209": {
+   "article_no": "2668265209",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "23",
+   "direction": "남",
+   "building_name": "105",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "유진 공인중개사사무소",
+   "cp_name": "아실",
+   "feature": "26 확장 화이트수리 로얄동 깔끔한내부 강력추천",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 10,
+   "unit_key": "11710|파크리오|A1|105|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666814364",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668275121": {
+   "article_no": "2668275121",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "24",
+   "direction": "남동",
+   "building_name": "317",
+   "price": 265000,
+   "price_raw": "26억 5,000",
+   "rent_man": 0,
+   "realtor": "서울공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "올림픽공원전망,올확장,잠실초,상가근접,입주협의, 채광좋음, 조정가",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 8,
+   "unit_key": "11710|파크리오|A1|317|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2665975650",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 265000
+    }
+   ]
+  },
+  "2668259709": {
+   "article_no": "2668259709",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "24",
+   "direction": "남서",
+   "building_name": "317",
+   "price": 265000,
+   "price_raw": "26억 5,000",
+   "rent_man": 0,
+   "realtor": "금성공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "채광좋음 생활편리 잠실초학군 교통편리 입주물 올림픽공원이용편리",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 6,
+   "unit_key": "11710|파크리오|A1|317|중|59.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2664842776",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 265000
+    }
+   ]
+  },
+  "2668266274": {
+   "article_no": "2668266274",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86B",
+   "floor_self": "20",
+   "floor_total": "23",
+   "direction": "남서",
+   "building_name": "105",
+   "price": 275000,
+   "price_raw": "27억 5,000",
+   "rent_man": 0,
+   "realtor": "신천공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "26B 판상 2호선초역세권.O최고입지 O상가근접 O세안고  바로계약",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 8,
+   "unit_key": "11710|파크리오|A1|105|20|59.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": null,
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 275000
+    }
+   ]
+  },
+  "2668289923": {
+   "article_no": "2668289923",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "28",
+   "direction": "남동",
+   "building_name": "203",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "잠래아공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "26p,확장 O로얄동급매 O채광좋은밝은집 O공원,상가인접 O잠실초",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 18,
+   "unit_key": "11710|파크리오|A1|203|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666690668",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668308857": {
+   "article_no": "2668308857",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "고",
+   "floor_total": "28",
+   "direction": "남",
+   "building_name": "203",
+   "price": 265000,
+   "price_raw": "26억 5,000",
+   "rent_man": 0,
+   "realtor": "잠실골드공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "골드26,모든조건협의가능,맞통풍,확장올수리,잠현초",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 1,
+   "unit_key": "11710|파크리오|A1|203|고|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": null,
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 265000
+    }
+   ]
+  },
+  "2668265311": {
+   "article_no": "2668265311",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "고",
+   "floor_total": "30",
+   "direction": "남서",
+   "building_name": "315",
+   "price": 242000,
+   "price_raw": "24억 2,000",
+   "rent_man": 0,
+   "realtor": "잠실다온잠래아르엘공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "다온 I 파크26 I 최저가매수기회 I 정상입주 I 개방감굿 트인뷰",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 14,
+   "unit_key": "11710|파크리오|A1|315|고|59.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666079925",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 242000
+    }
+   ]
+  },
+  "2668268276": {
+   "article_no": "2668268276",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "24",
+   "direction": "남",
+   "building_name": "120",
+   "price": 240000,
+   "price_raw": "24억",
+   "rent_man": 0,
+   "realtor": "잠실프라임공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "26 특매매 O1단지초급매 O입주 O방3화2 O인기판상형",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 19,
+   "unit_key": "11710|파크리오|A1|120|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666716702",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 240000
+    }
+   ]
+  },
+  "2668266976": {
+   "article_no": "2668266976",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "24",
+   "direction": "남",
+   "building_name": "120",
+   "price": 240000,
+   "price_raw": "24억",
+   "rent_man": 0,
+   "realtor": "파크리오 미래공인중개사사무소",
+   "cp_name": "아실",
+   "feature": "잠실나루역5분거리 특수리 방3화2 로얄동층 추천급매",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 19,
+   "unit_key": "11710|파크리오|A1|120|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666716702",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 240000
+    }
+   ]
+  },
+  "2668265297": {
+   "article_no": "2668265297",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "28",
+   "direction": "남동",
+   "building_name": "203",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "잠실다온잠래아르엘공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "다온 I 파크26 I 강력추천 I 정상입주 I 다확장 I 초역세권",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 18,
+   "unit_key": "11710|파크리오|A1|203|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666690668",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668276789": {
+   "article_no": "2668276789",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "28",
+   "direction": "남",
+   "building_name": "203",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "신천공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "26 초급매 O확장. 선호하는 인기타입 O잠실초 공원접 O집보기가능",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 18,
+   "unit_key": "11710|파크리오|A1|203|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666684153",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668265272": {
+   "article_no": "2668265272",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "저",
+   "floor_total": "30",
+   "direction": "남동",
+   "building_name": "315",
+   "price": 252000,
+   "price_raw": "25억 2,000",
+   "rent_man": 0,
+   "realtor": "잠실다온잠래아르엘공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "급매 I 파크26 I 높은세안고 I 올확장 I 잠실초 I 초역세권",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 20,
+   "unit_key": "11710|파크리오|A1|315|저|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666070058",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 252000
+    }
+   ]
+  },
+  "2668261841": {
+   "article_no": "2668261841",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "고",
+   "floor_total": "30",
+   "direction": "남",
+   "building_name": "315",
+   "price": 242000,
+   "price_raw": "24억 2,000",
+   "rent_man": 0,
+   "realtor": "잠실타운공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "26 시원한 조망 I 확장형 I 입주가능 I 최저가 I 바로계약가능",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 14,
+   "unit_key": "11710|파크리오|A1|315|고|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666038826",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 242000
+    }
+   ]
+  },
+  "2668265279": {
+   "article_no": "2668265279",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "저",
+   "floor_total": "27",
+   "direction": "남서",
+   "building_name": "316",
+   "price": 260000,
+   "price_raw": "26억",
+   "rent_man": 0,
+   "realtor": "잠실다온잠래아르엘공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "다온 I 파크26 I 정상입주 I 올공인근 I 개방감굿 트인뷰 확장",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 17,
+   "unit_key": "11710|파크리오|A1|316|저|59.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2664475235",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 260000
+    }
+   ]
+  },
+  "2668272284": {
+   "article_no": "2668272284",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "고",
+   "floor_total": "30",
+   "direction": "남",
+   "building_name": "315",
+   "price": 240000,
+   "price_raw": "24억",
+   "rent_man": 0,
+   "realtor": "신천공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "26. 급매 확장 O올림픽공원근접 O상가근접 O잠실초 O역세권",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 2,
+   "unit_key": "11710|파크리오|A1|315|고|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666038826",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 240000
+    }
+   ]
+  },
+  "2668262955": {
+   "article_no": "2668262955",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "저",
+   "floor_total": "30",
+   "direction": "남동",
+   "building_name": "315",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "잠실타운공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "26 세안고 매매 I 잠실초 I 방3화2 I 최저가 바로계약가능",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 20,
+   "unit_key": "11710|파크리오|A1|315|저|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666070058",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668269742": {
+   "article_no": "2668269742",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "고",
+   "floor_total": "30",
+   "direction": "남서",
+   "building_name": "315",
+   "price": 242000,
+   "price_raw": "24억 2,000",
+   "rent_man": 0,
+   "realtor": "잠실다온잠래아르엘공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "다온 I 파크26 I 최저가매수기회 I 정상입주 I 개방감굿 트인뷰",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 4,
+   "unit_key": "11710|파크리오|A1|315|고|59.0|남서",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666079925",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 242000
+    }
+   ]
+  },
+  "2668265288": {
+   "article_no": "2668265288",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "23",
+   "direction": "남동",
+   "building_name": "105",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "잠실다온잠래아르엘공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "다온 I 파크26 I 강추 I 정상입주 I 화이트올수리 I 초역세권",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 10,
+   "unit_key": "11710|파크리오|A1|105|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666080438",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668265307": {
+   "article_no": "2668265307",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "23",
+   "direction": "남동",
+   "building_name": "105",
+   "price": 260000,
+   "price_raw": "26억",
+   "rent_man": 0,
+   "realtor": "잠실다온잠래아르엘공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "다온 I 파크26 I 세안고 I 초역세권 I 주인근저당 I 매수기회",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 3,
+   "unit_key": "11710|파크리오|A1|105|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666080438",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 260000
+    }
+   ]
+  },
+  "2668273925": {
+   "article_no": "2668273925",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "24",
+   "direction": "남동",
+   "building_name": "317",
+   "price": 267000,
+   "price_raw": "26억 7,000",
+   "rent_man": 0,
+   "realtor": "스피드공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "26 올확장O올림픽공원뷰O채광굿O내부컨디션굿O역세권O상가이용편리O잠실초O",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 8,
+   "unit_key": "11710|파크리오|A1|317|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2665975650",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 267000
+    }
+   ]
+  },
+  "2668268758": {
+   "article_no": "2668268758",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "28",
+   "direction": "남",
+   "building_name": "119",
+   "price": 240000,
+   "price_raw": "24억",
+   "rent_man": 0,
+   "realtor": "잠실프라임공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "26 화이트특수리 O1단지초급매 O입주 O방3화2 O인기판상형",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 1,
+   "unit_key": "11710|파크리오|A1|119|중|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2665717655",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 240000
+    }
+   ]
+  },
+  "2668248982": {
+   "article_no": "2668248982",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "저",
+   "floor_total": "24",
+   "direction": "남동",
+   "building_name": "317",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "잠실모아공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "26모아 l 멋진 올림픽공원조망 햇살 좋은집 l 잔금전 인테리어 가능",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 9,
+   "unit_key": "11710|파크리오|A1|317|저|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666751982",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668250642": {
+   "article_no": "2668250642",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "28",
+   "direction": "남동",
+   "building_name": "203",
+   "price": 250000,
+   "price_raw": "25억",
+   "rent_man": 0,
+   "realtor": "진주태양공인중개사사무소",
+   "cp_name": "아실",
+   "feature": "",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 18,
+   "unit_key": "11710|파크리오|A1|203|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666690668",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 250000
+    }
+   ]
+  },
+  "2668243831": {
+   "article_no": "2668243831",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "매매",
+   "trade_code": "A1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86A",
+   "floor_self": "중",
+   "floor_total": "24",
+   "direction": "남동",
+   "building_name": "120",
+   "price": 240000,
+   "price_raw": "24억",
+   "rent_man": 0,
+   "realtor": "잠실모아공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "26모아.계약1순위 특급매추천. 확장.수리. 방3,화2. 로얄동.선점",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 19,
+   "unit_key": "11710|파크리오|A1|120|중|59.0|남동",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2665174422",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 240000
+    }
+   ]
+  },
+  "2668270175": {
+   "article_no": "2668270175",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 87.0,
+   "area": 59.0,
+   "area_name": "87C",
+   "floor_self": "고",
+   "floor_total": "28",
+   "direction": "남",
+   "building_name": "203",
+   "price": 115000,
+   "price_raw": "11억 5,000",
+   "rent_man": 0,
+   "realtor": "신천공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "26p귀한전세 O확장.탁트인뷰 O월세도가능 O트리플역세권 O잠실초옆",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 17,
+   "unit_key": "11710|파크리오|B1|203|고|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666303223",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 115000
+    }
+   ]
+  },
+  "2668308268": {
+   "article_no": "2668308268",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86B",
+   "floor_self": "저",
+   "floor_total": "23",
+   "direction": "남",
+   "building_name": "105",
+   "price": 105000,
+   "price_raw": "10억 5,000",
+   "rent_man": 0,
+   "realtor": "잠실골드공인중개사사무소",
+   "cp_name": "부동산뱅크",
+   "feature": "골드26, 2호선1분거리 , 1단지귀한전세, 잠현초",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 22,
+   "unit_key": "11710|파크리오|B1|105|저|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666449757",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 105000
+    }
+   ]
+  },
+  "2668278340": {
+   "article_no": "2668278340",
+   "complex": "파크리오",
+   "naver_id": "22675",
+   "apt_nm": "파크리오",
+   "lawd_cd": "11710",
+   "trade_type": "전세",
+   "trade_code": "B1",
+   "area_supply": 86.0,
+   "area": 59.0,
+   "area_name": "86B",
+   "floor_self": "저",
+   "floor_total": "23",
+   "direction": "남",
+   "building_name": "105",
+   "price": 105000,
+   "price_raw": "10억 5,000",
+   "rent_man": 0,
+   "realtor": "파크리오아이파크공인중개사사무소",
+   "cp_name": "매경부동산",
+   "feature": "파크26 완전역세권 상가인근으로 생활편리 1단지 귀한전세 올확장  상태굿",
+   "confirm_ymd": "20261215",
+   "same_addr_cnt": 1,
+   "unit_key": "11710|파크리오|B1|105|저|59.0|남",
+   "unit_key_confident": true,
+   "status": "active",
+   "miss_count": 0,
+   "last_miss_date": null,
+   "relisted_count": 0,
+   "relist_of": "2666449757",
+   "first_seen": "2026-12-15T18:00:05+09:00",
+   "last_seen": "2026-12-15T18:00:05+09:00",
+   "gone_date": null,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 105000
     }
    ]
   }
@@ -202184,11 +203640,11 @@
    "active_cnt": 14
   },
   "시흥목감 리벤티움": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
-   "active_cnt": 31
+   "last_ok": "2026-12-15T18:00:05+09:00",
+   "active_cnt": 32
   },
   "성복역 현대홈타운": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
+   "last_ok": "2026-12-15T18:00:05+09:00",
    "active_cnt": 52
   },
   "수지구청 신정7단지 24평": {
@@ -202216,7 +203672,7 @@
    "active_cnt": 8
   },
   "서원마을3단지아이파크": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
+   "last_ok": "2026-12-15T18:00:05+09:00",
    "active_cnt": 58
   },
   "진산마을성원상떼빌 32평": {
@@ -202228,7 +203684,7 @@
    "active_cnt": 20
   },
   "진산마을성원상떼빌": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
+   "last_ok": "2026-12-15T18:00:05+09:00",
    "active_cnt": 38
   },
   "분당 시범우성 29, 32평": {
@@ -202236,26 +203692,26 @@
    "active_cnt": 130
   },
   "e편한세상광교": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
-   "active_cnt": 95
+   "last_ok": "2026-12-15T18:00:05+09:00",
+   "active_cnt": 103
   },
   "상록우성": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
+   "last_ok": "2026-12-15T18:00:05+09:00",
    "active_cnt": 20
   },
   "신정7단지상록": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
+   "last_ok": "2026-12-15T18:00:05+09:00",
    "active_cnt": 11
   },
   "수지파크푸르지오": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
+   "last_ok": "2026-12-15T18:00:05+09:00",
    "active_cnt": 40
   },
   "파크리오": {
-   "last_ok": "2026-12-15T14:00:19+09:00",
-   "active_cnt": 312
+   "last_ok": "2026-12-15T18:00:05+09:00",
+   "active_cnt": 339
   }
  },
  "tracking_since": "2026-06-14",
- "last_run": "2026-12-15T14:00:19+09:00"
+ "last_run": "2026-12-15T18:00:05+09:00"
 }
