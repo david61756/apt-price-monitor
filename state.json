@@ -18677,13 +18677,30 @@
    "sler_gbn": "개인"
   }
  },
- "last_run": "2026-12-17T04:24:22+09:00",
+ "last_run": "2026-12-17T08:00:09+09:00",
  "reg_checked": {
   "on": "2026-12-17",
   "since": "2026-03-01"
  },
  "rents": {
   "11710|202612": [
+   {
+    "apt_nm": "파크리오",
+    "apt_seq": "11710-6266",
+    "umd_nm": "신천동",
+    "area": 59.95,
+    "floor": "16",
+    "date": "2026-12-16",
+    "deposit": 115000,
+    "monthly": 0,
+    "contract_type": "신규",
+    "term": "27.02~29.02",
+    "pre_deposit": null,
+    "pre_monthly": null,
+    "rr_right": "",
+    "lawd_cd": "11710",
+    "complex": "파크리오"
+   },
    {
     "apt_nm": "파크리오",
     "apt_seq": "11710-6266",
@@ -18890,6 +18907,23 @@
    }
   ],
   "11710|202611": [
+   {
+    "apt_nm": "파크리오",
+    "apt_seq": "11710-6266",
+    "umd_nm": "신천동",
+    "area": 59.95,
+    "floor": "10",
+    "date": "2026-11-20",
+    "deposit": 68000,
+    "monthly": 160,
+    "contract_type": "갱신",
+    "term": "26.12~28.12",
+    "pre_deposit": 68000,
+    "pre_monthly": 80,
+    "rr_right": "",
+    "lawd_cd": "11710",
+    "complex": "파크리오"
+   },
    {
     "apt_nm": "파크리오",
     "apt_seq": "11710-6266",
@@ -25026,6 +25060,23 @@
    }
   ],
   "41465|202611": [
+   {
+    "apt_nm": "신정7단지(상록)공무원",
+    "apt_seq": "41465-17",
+    "umd_nm": "풍덕천동",
+    "area": 84.98,
+    "floor": "2",
+    "date": "2026-11-21",
+    "deposit": 55000,
+    "monthly": 80,
+    "contract_type": "신규",
+    "term": "27.02~29.02",
+    "pre_deposit": null,
+    "pre_monthly": null,
+    "rr_right": "",
+    "lawd_cd": "41465",
+    "complex": "신정7단지상록"
+   },
    {
     "apt_nm": "서원마을3단지아이파크",
     "apt_seq": "41465-118",
