@@ -129,4 +129,24 @@ ob = A.compute_analytics(old, now_date="2026-06-01")["units"]["A단지|84"]["buy
 chk("최근 90일 3층↑ 거래가 2건 미만이면 최근 3건 중앙값(basis=last3)",
     ob["basis"] == "last3" and ob["fair"] == 92000)
 
+# 실거래 전세가율 입력: 신규 전세(월세 0)·3층↑만, 6개월 3건 미만이면 1년, 그래도 부족하면 None
+def rent(date, dep, ctype="신규", floor="10", monthly=0, area=84.9, cx="A단지"):
+    return {"date": date, "deposit": dep, "monthly": monthly, "contract_type": ctype,
+            "floor": floor, "area": area, "complex": cx}
+
+
+rs = [rent("2026-11-01", 60000), rent("2026-10-01", 62000), rent("2026-09-01", 64000),
+      rent("2026-11-05", 50000, ctype="갱신"),             # 갱신 → 제외(참고만)
+      rent("2026-11-06", 40000, floor="2"),                # 1~2층 → 제외
+      rent("2026-11-07", 30000, monthly=100),              # 월세 → 제외
+      rent("2026-11-08", 20000, ctype="")]                 # 계약구분 빈 값 → 신규로 보지 않음
+js = A.jeonse_stats(rs, "2026-12-16")["A단지|84"]
+chk("신규 전세·3층↑만 중앙값", js["med"] == 62000 and js["n"] == 3 and js["days"] == 180)
+chk("갱신·빈 값은 참고 건수로만", js["renew_n"] == 2 and js["renew_med"] == 35000)
+wide = A.jeonse_stats([rent("2026-11-01", 60000), rent("2026-03-01", 55000), rent("2026-01-10", 50000)],
+                      "2026-12-16")["A단지|84"]
+chk("6개월 3건 미만이면 1년으로 넓힘", wide["days"] == 365 and wide["med"] == 55000)
+thin = A.jeonse_stats([rent("2026-11-01", 60000), rent("2025-10-01", 50000)], "2026-12-16")["A단지|84"]
+chk("1년에도 3건 미만이면 내지 않음", thin["med"] is None and thin["n"] == 0)
+
 print("\n✅ 모든 테스트 통과")

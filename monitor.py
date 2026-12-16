@@ -35,6 +35,11 @@ API_URL = (
     "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev"
     "/getRTMSDataSvcAptTradeDev"
 )
+# 전월세 실거래 — 별도 활용신청(2026-12-16 승인). 키는 APTRENT_API_KEY, 없으면 MOLIT_API_KEY(현재 같은 키)
+RENT_API_URL = (
+    "https://apis.data.go.kr/1613000/RTMSDataSvcAptRent"
+    "/getRTMSDataSvcAptRent"
+)
 # data.go.kr 게이트웨이가 기본(curl/requests) User-Agent를 차단하므로 필수
 HTTP_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -97,8 +102,9 @@ def load_config():
 
 # ----------------------------------------------------------------- API 호출
 
-def fetch_month(service_key, lawd_cd, deal_ymd):
-    """한 지역·한 달의 전체 거래를 페이지네이션하며 수집."""
+def fetch_month(service_key, lawd_cd, deal_ymd, url=API_URL, parse=None):
+    """한 지역·한 달의 전체 거래를 페이지네이션하며 수집. 전월세는 url=RENT_API_URL, parse=_parse_rent_item."""
+    parse = parse or _parse_item
     records, page = [], 1
     while True:
         params = {
@@ -108,14 +114,14 @@ def fetch_month(service_key, lawd_cd, deal_ymd):
             "pageNo": page,
             "numOfRows": PAGE_SIZE,
         }
-        root = _request_with_retry(params)
+        root = _request_with_retry(params, url)
         body = root.find("body")
         if body is None:
             raise RuntimeError(f"API 응답에 body가 없습니다: {ET.tostring(root, encoding='unicode')[:300]}")
         items = body.find("items")
         if items is not None:
             for item in items.findall("item"):
-                rec = _parse_item(item, lawd_cd)
+                rec = parse(item, lawd_cd)
                 if rec:
                     records.append(rec)
         total = int(body.findtext("totalCount") or 0)
@@ -125,11 +131,11 @@ def fetch_month(service_key, lawd_cd, deal_ymd):
     return records
 
 
-def _request_with_retry(params):
+def _request_with_retry(params, url=API_URL):
     last_err = None
     for attempt in range(1, MAX_RETRIES + 1):
         try:
-            resp = requests.get(API_URL, params=params, headers=HTTP_HEADERS, timeout=30)
+            resp = requests.get(url, params=params, headers=HTTP_HEADERS, timeout=30)
             resp.raise_for_status()
             root = ET.fromstring(resp.content)
             # data.go.kr 게이트웨이 에러 (인증키 오류 등)
@@ -178,7 +184,135 @@ def _parse_item(item, lawd_cd):
         "cancelled": g("cdealType") == "O",
         "cancel_date": g("cdealDay"),
         "lawd_cd": lawd_cd,
+        # 아래 4개는 등기 뒤에야 채워지거나 바뀔 수 있어 merge_reg_fields로 기존 레코드에도 반영한다.
+        "apt_dong": g("aptDong"),                 # 동 — 국토부는 등기된 거래만 공개(등기 전엔 빈 값)
+        "rgst_date": _yymmdd_iso(g("rgstDate")),  # 등기일 YYYY-MM-DD, 등기 전이면 ""
+        "buyer_gbn": g("buyerGbn"),               # 매수자 구분(개인/법인/공공기관/기타)
+        "sler_gbn": g("slerGbn"),                 # 매도자 구분
     }
+
+
+def _parse_rent_item(item, lawd_cd):
+    """전월세 1건. 보증금·월세는 만원. 전세 = 월세 0. 동(棟) 정보는 국토부가 주지 않는다."""
+    def g(tag):
+        return (item.findtext(tag) or "").strip()
+
+    def num(s):
+        s = s.replace(",", "")
+        return int(s) if s.lstrip("-").isdigit() else None
+
+    try:
+        date = datetime(int(g("dealYear")), int(g("dealMonth")),
+                        int(g("dealDay"))).strftime("%Y-%m-%d")
+        area = float(g("excluUseAr") or 0)
+    except ValueError:
+        return None
+    deposit, monthly = num(g("deposit")), num(g("monthlyRent") or "0")
+    # 보증금 0 + 월세(무보증 월세)는 정상 거래라 남기고, 둘 다 0이거나 숫자가 아니면 드롭
+    if deposit is None or monthly is None or deposit < 0 or monthly < 0 or deposit + monthly <= 0:
+        return None
+    return {
+        "apt_nm": g("aptNm"), "apt_seq": g("aptSeq"), "umd_nm": g("umdNm"),
+        "area": area, "floor": g("floor"), "date": date,
+        "deposit": deposit, "monthly": monthly,
+        "contract_type": g("contractType"),        # 신규/갱신(빈 값 가능) — 갱신은 5% 상한이 걸려 시세보다 낮다
+        "term": g("contractTerm"),                 # 'YY.MM~YY.MM'
+        "pre_deposit": num(g("preDeposit")), "pre_monthly": num(g("preMonthlyRent")),
+        "rr_right": g("useRRRight"),               # 계약갱신요구권 사용 여부
+        "lawd_cd": lawd_cd,
+    }
+
+
+def _rent_cfg_sig(complexes, lawd_cd):
+    """그 지역 관심단지 매칭 규칙의 지문 — 바뀌면(단지 추가·match/areas 수정) 보관 기간 전체를 다시 받는다."""
+    return json.dumps(sorted([c["name"], c["match"], c["areas"]] for c in complexes
+                             if c["lawd_cd"] == lawd_cd), ensure_ascii=False)
+
+
+def sync_rents(state, complexes, service_key, lawd_cds, now_kst, keep_months, fetch=None):
+    """전월세 실거래를 state['rents']['지역|YYYYMM']에 '달 단위 교체'로 저장. (받은 달 수, 실패 목록)
+
+    - 최근 2개월(이번 달·지난달, 신고 기한 30일)은 매번 다시 받고, 그 이전 달은 처음 한 번만 받는다.
+    - 전월세에는 동(棟)·해제 정보가 없어 같은 날·층·금액의 다른 집이 있을 수 있다 → ID 중복제거 대신 달 단위로 통째 교체.
+    - 한 달 조회가 실패하면 그 달만 기존 값을 유지한다(매매 저장에는 영향 없음).
+    """
+    fetch = fetch or (lambda lawd, ym: fetch_month(service_key, lawd, ym, url=RENT_API_URL,
+                                                   parse=_parse_rent_item))
+    keep = target_months(now_kst, keep_months - 1)
+    refresh = set(keep[:2])
+    store = state.setdefault("rents", {})
+    sigs = state.setdefault("rents_sig", {})
+    done, failed = 0, []
+    for lawd in lawd_cds:
+        sig = _rent_cfg_sig(complexes, lawd)
+        changed = sigs.get(lawd) != sig
+        ok = True
+        for ym in keep:
+            k = f"{lawd}|{ym}"
+            if k in store and ym not in refresh and not changed:
+                continue
+            try:
+                recs = fetch(lawd, ym)
+            except RuntimeError as e:
+                print(f"  ! 전월세 {k} 조회 실패(기존 값 유지): {e}")
+                failed.append(k)
+                ok = False
+                continue
+            store[k] = [{**r, "complex": n} for r in recs
+                        if (n := matching_complex_name(r, complexes))]
+            done += 1
+        if ok:
+            sigs[lawd] = sig
+    # 보관 기간 밖·config에서 빠진 지역 정리, 남은 건 현재 단지명으로 재태깅
+    cfg_lawds = {c["lawd_cd"] for c in complexes}
+    for k in list(store):
+        lawd, ym = k.split("|")
+        if ym not in keep or lawd not in cfg_lawds:
+            del store[k]
+            continue
+        store[k] = [{**r, "complex": n} for r in store[k] if (n := matching_complex_name(r, complexes))]
+    for lawd in list(sigs):
+        if lawd not in cfg_lawds:
+            del sigs[lawd]
+    return done, failed
+
+
+def _yymmdd_iso(s):
+    """국토부 'YY.MM.DD'(등기일 등) → 'YYYY-MM-DD'. 빈 값·형식 오류는 ""."""
+    try:
+        return datetime.strptime(s.strip(), "%y.%m.%d").strftime("%Y-%m-%d")
+    except ValueError:
+        return ""
+
+
+REG_FIELDS = ("apt_dong", "rgst_date", "buyer_gbn", "sler_gbn")
+
+
+def merge_reg_fields(known_rec, fetched_rec):
+    """등기일·동·거래주체를 이미 저장된 거래에 반영. 바뀐 필드가 있으면 True.
+    호출하는 쪽은 해제 여부가 같은 레코드끼리만 넘긴다.
+
+    등기는 계약 뒤 수개월 후에야 공개되므로 같은 거래를 다시 조회했을 때 채운다.
+    한 번도 확인 안 된 필드는 빈 값이라도 키를 만들어 '확인함'을 남기고(대시보드가 미확인과 구분),
+    이미 있는 값은 빈 값으로 덮지 않는다.
+    """
+    changed = False
+    for f in REG_FIELDS:
+        v = fetched_rec.get(f, "")
+        if f not in known_rec or (v and known_rec[f] != v):
+            known_rec[f] = v
+            changed = True
+    return changed
+
+
+def reg_coverage_since(covered_months, now_kst):
+    """이번 조회가 이번 달부터 끊김 없이 덮은 가장 오래된 달의 1일('YYYY-MM-01'). 이번 달이 없으면 None."""
+    since = None
+    for ym in target_months(now_kst, len(covered_months)):
+        if ym not in covered_months:
+            break
+        since = f"{ym[:4]}-{ym[4:]}-01"
+    return since
 
 
 def deal_id(rec):
@@ -346,17 +480,56 @@ def main():
 
     # 신규/해제 diff
     new_deals, cancelled_deals = [], []
+    reg_updated = 0
     for rid, r in sorted(matched.items(), key=lambda kv: kv[1]["date"]):
         if rid not in known:
             known[rid] = {**r, "first_seen": datetime.now(KST).isoformat(timespec="seconds")}
             if not r["cancelled"]:
                 new_deals.append(r)
-        elif r["cancelled"] and not known[rid].get("cancelled"):
+            continue
+        if r["cancelled"] and not known[rid].get("cancelled"):
             known[rid].update(cancelled=True, cancel_date=r["cancel_date"])
             cancelled_deals.append(r)
+        if r["cancelled"] == bool(known[rid].get("cancelled")):
+            reg_updated += merge_reg_fields(known[rid], r)
 
     print(f"\n관심단지 거래 {len(matched)}건 중 신규 {len(new_deals)}건, "
           f"해제 {len(cancelled_deals)}건")
+
+    # 등기 재확인: 하루 한 번 최근 N개월 계약분을 다시 받아 이미 저장된 거래의 등기일·동만 채운다.
+    # (신규·해제 감지는 위의 짧은 창 그대로 — 여기서는 거래를 추가하지 않는다.)
+    # 실패해도 신규 거래 저장은 막지 않는다. 그날은 재확인 범위(reg_checked)를 갱신하지 않을 뿐이다.
+    now = datetime.now(KST)
+    today = now.strftime("%Y-%m-%d")
+    covered = set(months)
+    reg_months = int(cfg["options"].get("reg_refresh_months", 9))
+    reg_window = target_months(now, reg_months)
+    want_since = f"{reg_window[-1][:4]}-{reg_window[-1][4:]}-01"
+    prev = state.get("reg_checked") or {}
+    done_today = prev.get("on") == today and (prev.get("since") or "9") <= want_since
+    if not args.dry_run and not args.lawd and not done_today:
+        extra = [m for m in reg_window if m not in covered]
+        try:
+            for lawd_cd in lawd_cds:
+                for ymd in extra:
+                    print(f"등기 재확인: LAWD_CD={lawd_cd} DEAL_YMD={ymd} ...", end=" ")
+                    recs = fetch_month(service_key, lawd_cd, ymd)
+                    print(f"{len(recs)}건")
+                    for r in recs:
+                        rid = deal_id(r)
+                        # 해제 후 같은 조건 재신고분(정상)의 등기일이 해제 레코드에 섞이지 않게 상태가 같을 때만
+                        if rid in known and r["cancelled"] == bool(known[rid].get("cancelled")):
+                            reg_updated += merge_reg_fields(known[rid], r)
+            covered |= set(extra)
+        except RuntimeError as e:
+            print(f"  ! 등기 재확인 실패(신규 거래 저장은 계속): {e}")
+    if not args.lawd:
+        since = reg_coverage_since(covered, now)
+        # 오늘 더 넓게 확인한 기록이 있으면 좁은 정기 조회로 덮지 않는다.
+        if since and not (prev.get("on") == today and (prev.get("since") or "9") <= since):
+            state["reg_checked"] = {"on": today, "since": since}
+    if reg_updated:
+        print(f"등기일·동 갱신: {reg_updated}건")
 
     # 알림 메시지 생성 (직전 거래 비교는 전체 기록 기준)
     all_known = list(known.values())
@@ -378,6 +551,16 @@ def main():
     if args.dry_run:
         print("\n--dry-run: state.json/대시보드를 갱신하지 않았습니다.")
         return
+
+    # 전월세 실거래(실거래 전세가율용). 실패해도 매매 저장·대시보드는 그대로 진행.
+    rent_key = os.environ.get("APTRENT_API_KEY") or service_key
+    try:
+        n_done, n_fail = sync_rents(state, cfg["complexes"], rent_key, lawd_cds, now,
+                                    int(cfg["options"].get("rent_months", 13)))
+        n_rent = sum(len(v) for v in state.get("rents", {}).values())
+        print(f"전월세: {n_done}개월분 조회{f', 실패 {len(n_fail)}' if n_fail else ''} · 관심단지 보관 {n_rent}건")
+    except Exception as e:                       # 예상 못한 오류도 매매 저장을 막지 않는다
+        print(f"  ! 전월세 동기화 건너뜀: {e}")
 
     # 관심단지에서 빠진(현재 config에 매칭 안 되는) 옛 거래는 정리해 state를 동기화.
     # 남는 거래는 complex 이름을 현재 config 기준으로 재태깅(단지명 변경 시 옛 이름으로 쪼개지는 것 방지).

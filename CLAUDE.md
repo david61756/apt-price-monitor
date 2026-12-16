@@ -30,6 +30,8 @@ venv 없음. 스크립트는 시스템 `python3`(= /opt/anaconda3/bin, 셸 스�
 `python3 test_quotes.py` — quotes.py 순수 로직을 네트워크 없이 검증(가격 파싱·재등록·차단 가드·리네임 재연결 등).
 `python3 test_update.py` — Discord 요약 로직(세대 단위 diff·평형 라벨·직전 거래 대비·저점 매수가 알림) 검증.
 `python3 test_analytics.py` — 밴드·상대가치·매수 기준가(3층 이상 시세·저점·급매선) 검증.
+`python3 test_monitor.py` — 등기일·동·거래주체 파싱·병합·재확인 범위 검증.
+`python3 backtest_estimate.py` — 자체 추정시세 시제품(지수·층 보정 비교사례) vs 현 시세를 사후 실거래로 검증(구 원자료는 real-estate-planning/research).
 `python3 backtest_buy.py --save` — 저점 매수가 워크포워드 도달률 → `buy_backtest.json`(대시보드 '과거 검증' 문구).
 
 ## 스케줄러 / 주의·함정
@@ -48,6 +50,15 @@ venv 없음. 스크립트는 시스템 `python3`(= /opt/anaconda3/bin, 셸 스�
 - 세션만료/차단 방어: 전체 0건이면 `BLOCKED_SUSPECT`로 저장 스킵(기존 보존), 부분 0건은 `EMPTY_SUSPECT`로 해당 단지 GONE 판정만 스킵. GONE은 연속 2회 미관측(2일 디바운스) 후 확정.
 - `config.yaml`의 `match`는 **실제 등록 단지명과 정확 일치** 필요(예: `이매촌(삼성)` — 괄호까지). `areas`는 실제 존재하는 전용면적 정수.
 - data.go.kr는 기본 curl/스크립트 User-Agent 차단 → 코드가 브라우저 UA로 호출.
+- 등기일(`rgst_date`)·동(`apt_dong`)·매수/매도자(`buyer_gbn`/`sler_gbn`): 국토부는 **등기 뒤에야** 동·등기일을 공개(계약→등기 중앙 82일, 98%가 120일 안).
+  그래서 monitor.py가 **하루 한 번 최근 9개월**(`options.reg_refresh_months`)을 다시 받아 기존 거래에 채우고 `state.reg_checked`에 확인 범위를 남긴다.
+  대시보드는 확인 범위 밖·미확인 거래를 '미등기'로 표시하지 않는다. 해제 거래에는 등기일을 넣지 않는다(해제 후 같은 조건 재신고분의 등기일이 섞임).
+- 국토부 **전월세** 실거래(RTMSDataSvcAptRent, 2026-12-16 활용 승인): 키 `APTRENT_API_KEY`(없으면 `MOLIT_API_KEY` — 현재 같은 키라 Actions도 동작).
+  monitor.py가 `state.rents['지역|YYYYMM']`에 **달 단위 교체** 저장(동·해제 정보가 없어 ID 중복제거 불가). 보관 13개월(`options.rent_months`),
+  최근 2개월만 매번 재조회, 옛 달은 한 번만, 매칭 규칙이 바뀌면(`rents_sig`) 전부 다시. 실패한 달은 기존 값 유지 — 매매 저장은 막지 않음.
+  대시보드 🔑 **실거래 전세가율** = 신규 전세(월세 0·3층↑) 보증금 중앙값 ÷ 매매 시세(`analytics.jeonse_stats`). 갱신 계약은 5% 상한이라 제외,
+  6개월 3건 미만이면 1년, 그래도 부족하면 표시 안 함. 기존 호가 기반 줄은 '호가 전세가율'로 이름을 바꿔 구분.
+  (2026-12-16 안정성 점검: 5개 지역×4개월 페이지네이션 누락 0, 같은 달 재조회 동일, 응답 0.4~1.7초, 첫 동기화 65개월 53초·이후 10개월 7초)
 - git push 인증은 `.env`의 `GITHUB_TOKEN`을 extraheader로 주입(리모트 URL/.git/config에 토큰 안 남김). 키: `.env`(MOLIT_API_KEY, DISCORD_WEBHOOK_URL, GITHUB_TOKEN, NAVER_AUTH/COOKIE).
 - run_quotes ↔ sync_quotes 는 `logs/.run.lock` 으로 상호배제(동일 .naver_profile/Chromium·push 경쟁 방지).
 - Discord 호가 알림은 **세대(unit_key=동·층·향·면적) 단위**: 같은 집을 여러 중개사가 올린 중복(활성의 ~59%)과

@@ -10,7 +10,7 @@
 import json
 from pathlib import Path
 
-from analytics import compute_analytics
+from analytics import compute_analytics, jeonse_stats
 from matching import matching_complex_name
 from quotes import quote_in_config
 
@@ -109,6 +109,8 @@ _TEMPLATE = """<!DOCTYPE html>
               text-align: left; text-decoration: none; font-size: 13px; }
   .badge { display: inline-block; padding: 1px 7px; border-radius: 99px;
            font-size: 11px; background: #fee2e2; color: #b91c1c; text-decoration: none; }
+  .badge.reg-late { background: #fef3c7; color: #92400e; }
+  .reg-note { font-size: 11px; color: var(--sub); white-space: nowrap; }
   select, input[type=text], input[type=password] {
     padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px;
     font-size: 13px; background: #fff; }
@@ -190,10 +192,14 @@ _TEMPLATE = """<!DOCTYPE html>
       <span class="cnt" id="rowCnt"></span>
     </div>
     <table>
-      <thead><tr><th>계약일</th><th>단지</th><th>평형·전용(㎡)</th><th>층</th>
+      <thead><tr><th>계약일</th><th>단지</th><th>평형·전용(㎡)</th><th>동·층</th>
                  <th>거래금액</th><th>직전대비</th><th>비고</th></tr></thead>
       <tbody id="rows"></tbody>
     </table>
+    <div class="legend">비고의 <b>등기</b>는 국토부 등기일입니다(동은 등기된 거래만 공개). '등기 전'은 마지막 확인일 기준이고,
+      <span class="badge reg-late">미등기 N일</span>은 계약 후 120일이 넘도록 등기가 없는 거래입니다 —
+      등기된 거래의 98%는 120일 안에 등기됐습니다(2026-12 실측, 중앙 82일). 잔금이 늦은 거래일 수 있으니 의심 신호로만 보세요.
+      <span id="regRange"></span></div>
   </div>
 </div>
 
@@ -308,6 +314,10 @@ const SGG = __SGG__;
 const WARNINGS = __WARNINGS__;
 const QUOTES = __QUOTES__;
 const ANALYTICS = __ANALYTICS__;
+// 실거래 전세 {"단지|면적": {med, n, days, last, renew_med, renew_n}} — 국토부 전월세 '신규' 전세(3층↑) 보증금 중앙값
+const RENT_STATS = __RENT_STATS__;
+// 등기 재확인 범위 {on: 확인일, since: 이 날짜 이후 계약분을 확인}. monitor.py가 하루 한 번 최근 9개월을 다시 조회한다.
+const REG_CHECKED = __REG_CHECKED__;
 // 밴드 성능은 숨기지 않는다: 워크포워드 백테스트로 잰 실측 적중률을 제목에 표기.
 // 이 단지×평형의 자체 표본(평가 30건+)이 있으면 그 값을, 없으면 전역값을 '전체' 라벨로 구분해 보여준다
 // (예전엔 전역 72%를 모든 카드에 똑같이 붙여 '이 단지의 적중률'로 오독됐다).
@@ -475,6 +485,16 @@ const cardsEl = document.getElementById("cards");
 const pyKeyOf = d => { const p = pyOf(d.complex, d.area); return p ? p + "평" : Math.floor(d.area) + "㎡"; };
 const pyNumOf = d => pyOf(d.complex, d.area) || Math.floor(d.area) / 3.3058 * 1.33;
 const GRAY = s => `<span style="color:#9ca3af">${s}</span>`;
+// 🔑 실거래 전세가율 = 신규 전세 보증금 중앙값 ÷ 매매 시세(둘 다 3층↑ 실거래). 갱신 계약은 5% 상한이라 제외.
+// 신규가 최근 6개월 3건 미만이면 1년으로 넓히고, 그래도 없으면 표시하지 않는다(갱신 기준으로 대체하지 않음).
+function jeonseRealHtml(complex, area, fair, label) {
+  const j = RENT_STATS[complex + "|" + area];
+  if (!j || !j.med || !fair) return "";
+  const renew = j.renew_n ? ` · 갱신 ${j.renew_n}건 중앙 ${fmtMoney(j.renew_med)}은 제외` : "";
+  return `<div class="meta">🔑 ${label || ""}실거래 전세가율 <b>${Math.round(j.med / fair * 100)}%</b> `
+    + GRAY(`(신규 전세 중앙 ${fmtMoney(j.med)} · ${j.n}건 · 최근 ${j.days === 180 ? "6개월" : "1년"} ÷ 매매 시세 ${fmtMoney(fair)}`
+      + ` · 갭 ${fmtMoney(fair - j.med)}${renew})`) + `</div>`;
+}
 const pctSpan = (v, digits = 1) => {           // v: 비율(%) 숫자 → 색·부호 붙인 span
   const cls = v > 0 ? "diff-up" : v < 0 ? "diff-down" : "";
   return `<span class="${cls}">${v > 0 ? "+" : ""}${v.toFixed(digits)}%</span>`;
@@ -598,6 +618,7 @@ function dealCardHtml(complex, region, units) {
         ${pyeongHtml}
         ${relHtml}
         ${buyHtml}
+        ${units.map(u => u.an && u.an.buy ? jeonseRealHtml(complex, u.area, u.an.buy.fair, L(u)) : "").join("")}
         ${supplyHtml}
         ${bandHtml}
       </div>
@@ -800,14 +821,37 @@ function rowHtml(d) {
     diff = dv > 0 ? `<span class="diff-up">+${fmtMoney(dv)} (+${pct}%)</span>`
          : dv < 0 ? `<span class="diff-down">${fmtMoney(dv)} (${pct}%)</span>` : "보합";
   }
+  const note = d.cancelled ? '<span class="badge">해제</span>'
+    : [esc(d.dealing_gbn || ""), regHtml(d), partyHtml(d)].filter(Boolean).join(" ");
   return `
     <tr class="${d.cancelled ? "cancelled" : ""}">
       <td>${d.date}</td><td>${esc(d.complex || d.apt_nm)}</td><td>${areaCell(d.complex, d.area)}</td>
-      <td>${d.floor || "?"}</td><td><b>${fmtMoney(d.amount)}</b></td>
+      <td>${d.apt_dong ? esc(d.apt_dong) + "동 " : ""}${esc(d.floor || "?")}층</td><td><b>${fmtMoney(d.amount)}</b></td>
       <td>${diff}</td>
-      <td>${d.cancelled ? '<span class="badge">해제</span>' : (d.dealing_gbn || "")}</td>
+      <td>${note}</td>
     </tr>`;
 }
+
+// 등기 상태(국토부 등기일). 재확인 범위 밖이거나 아직 한 번도 확인 안 된 거래의 미등기는 '모름'이라 표시하지 않는다.
+const REG_LATE_DAYS = 120;   // 2026-12 실측: 등기된 129건 중 계약 후 120일 넘긴 건 2.3%(중앙 82일, 최장 140일)
+function regHtml(d) {
+  if (d.rgst_date) return `<span class="reg-note" title="등기일 ${d.rgst_date}">등기 ${d.rgst_date.slice(5).replace("-", ".")}</span>`;
+  if (d.rgst_date !== "" || !REG_CHECKED.since || d.date < REG_CHECKED.since) return "";
+  const n = Math.round((new Date(REG_CHECKED.on) - new Date(d.date)) / 86400000);
+  return n > REG_LATE_DAYS
+    ? `<span class="badge reg-late" title="${REG_CHECKED.on} 확인 기준. 잔금이 늦은 거래일 수도 있음">미등기 ${n}일</span>`
+    : `<span class="reg-note" title="${REG_CHECKED.on} 확인 기준">등기 전</span>`;
+}
+// 매수·매도자가 개인이 아니면(법인·공공기관 등) 표시 — 시세와 다른 조건의 거래일 수 있음
+function partyHtml(d) {
+  const t = [];
+  if (d.sler_gbn && d.sler_gbn !== "개인") t.push(`매도 ${esc(d.sler_gbn)}`);
+  if (d.buyer_gbn && d.buyer_gbn !== "개인") t.push(`매수 ${esc(d.buyer_gbn)}`);
+  return t.length ? `<span class="reg-note">${t.join(" · ")}</span>` : "";
+}
+document.getElementById("regRange").textContent = REG_CHECKED.since
+  ? `확인 범위: ${REG_CHECKED.since} 이후 계약분(${REG_CHECKED.on} 확인). 그보다 오래된 거래의 미등기는 표시하지 않습니다.`
+  : "등기 확인 기록이 아직 없습니다.";
 
 function renderTable() {
   const area = areaSel.value, sort = sortSel.value;
@@ -968,7 +1012,7 @@ renderTable();
       const sameAreaSale = act.filter(q => Math.floor(q.area) === ca).map(q => q.price);
       if (js.length && sameAreaSale.length) {
         const jlo = Math.min(...js.map(q => q.price)), slo = Math.min(...sameAreaSale);
-        jeonseHtml = `<div class="meta">🔑 ${areaLabel(name, ca)} 전세 최저 ${fmtMoney(jlo)} · 전세가율 `
+        jeonseHtml = `<div class="meta">🔑 ${areaLabel(name, ca)} 전세 최저호가 ${fmtMoney(jlo)} · 호가 전세가율 `
           + `<b>${(jlo / slo * 100).toFixed(0)}%</b> <span style="color:#9ca3af">(갭 ${fmtMoney(slo - jlo)})</span></div>`;
       }
     }
@@ -1000,6 +1044,10 @@ renderTable();
         ${qBuyHtml}
         ${qSupplyHtml}
         ${jeonseHtml}
+        ${areasIn.map(a => {
+          const u = (ANALYTICS.units || {})[name + "|" + a];
+          return u && u.buy ? jeonseRealHtml(name, a, u.buy.fair, areaLabel(name, a) + " ") : "";
+        }).join("")}
         <div class="selhint">▸ 클릭하면 이 단지로 호가추이·목록 보기</div>
       </div>`);
   });
@@ -1699,6 +1747,22 @@ function copyYaml() {
 """
 
 
+def _today_kst():
+    from datetime import datetime, timedelta, timezone
+    return datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+
+
+def _visible_rents(state, complexes):
+    """state['rents'](지역|월 → 목록)를 현재 config 단지로 재매칭해 평탄화."""
+    out = []
+    for recs in (state.get("rents") or {}).values():
+        for r in recs:
+            name = matching_complex_name(r, complexes)
+            if name:
+                out.append({**r, "complex": name})
+    return out
+
+
 def render_dashboard(state, cfg, out_path, quotes_state=None):
     complexes = cfg.get("complexes", [])
     all_deals = sorted(state.get("deals", {}).values(), key=lambda d: d["date"])
@@ -1767,6 +1831,8 @@ def render_dashboard(state, cfg, out_path, quotes_state=None):
         "QUOTES": _js(visible_quotes),
         "QUOTES_META": _js(quotes_meta),
         "ANALYTICS": _js(compute_analytics(visible)),
+        "REG_CHECKED": _js(state.get("reg_checked") or {}),
+        "RENT_STATS": _js(jeonse_stats(_visible_rents(state, complexes), _today_kst())),
     }
     # 단일 패스 치환: 데이터 안에 우연히 __TOKEN__ 문자열이 있어도 재치환되지 않음.
     # 대문자/언더스코어 placeholder만 매칭 → JS의 __all__/__grouped__ 같은 소문자 센티넬은 안전.

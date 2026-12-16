@@ -144,6 +144,45 @@ def _shift(date_str, days):
     return (date(y, m, d) + timedelta(days=days)).isoformat()
 
 
+JEONSE_MIN_N = 3                        # 실거래 전세가율을 내는 최소 신규 전세 건수
+JEONSE_WINDOWS = (180, 365)             # 최근 6개월에 부족하면 1년으로 넓힌다
+
+
+def jeonse_stats(rents, today):
+    """국토부 전월세 실거래 → 단지×전용면적(정수)별 신규 전세 보증금 중앙값.
+
+    - 전세 = 월세 0. 매매 시세와 같은 기준으로 3층 이상만.
+    - '신규' 계약만 쓴다. 갱신은 계약갱신요구권(5% 상한) 탓에 시세보다 낮아 전세가율을 끌어내린다
+      (2026-12 관심단지 3개월: 전세 63건 중 갱신·빈값 절반 가까이) — 건수·중앙값만 참고로 남긴다.
+    - 최근 180일 신규가 JEONSE_MIN_N건 미만이면 365일로 넓히고, 그래도 부족하면 med=None.
+    today: 'YYYY-MM-DD'. 반환 키는 대시보드 ANALYTICS.units와 같은 '단지|면적'.
+    """
+    by = defaultdict(list)
+    for r in rents:
+        if r.get("monthly") or not r.get("deposit") or not is_upper_floor(r.get("floor")):
+            continue
+        by[(r.get("complex", ""), int(r.get("area") or 0))].append(r)
+    out = {}
+    for (cx, a), g in by.items():
+        new = [r for r in g if r.get("contract_type") == "신규"]
+        sel, days = [], None
+        for w in JEONSE_WINDOWS:
+            cut = _shift(today, -w)
+            cand = [r for r in new if r["date"] >= cut]
+            if len(cand) >= JEONSE_MIN_N:
+                sel, days = cand, w
+                break
+        ren_cut = _shift(today, -JEONSE_WINDOWS[0])
+        ren = [r["deposit"] for r in g if r.get("contract_type") != "신규" and r["date"] >= ren_cut]
+        out[f"{cx}|{a}"] = {
+            "med": int(median([r["deposit"] for r in sel])) if sel else None,
+            "n": len(sel), "days": days,
+            "last": max(r["date"] for r in sel) if sel else None,
+            "renew_med": int(median(ren)) if ren else None, "renew_n": len(ren),
+        }
+    return out
+
+
 def compute_analytics(deals, now_date=None, asof=None, embargo_days=0):
     """전체 거래 → 단위(단지×전용면적대)별 밴드·상대가치.
 
