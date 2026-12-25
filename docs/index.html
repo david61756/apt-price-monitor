@@ -130,7 +130,7 @@
 </head>
 <body>
 <h1>🏠 아파트 실거래가 모니터</h1>
-<div class="sub">매매 갱신: 2026-12-25T21:02:32+09:00 · 관심단지 9곳 · 표시 거래 1127건<span id="quotesRunHdr"></span></div>
+<div class="sub">매매 갱신: 2026-12-26T01:35:12+09:00 · 관심단지 9곳 · 표시 거래 1127건<span id="quotesRunHdr"></span></div>
 
 <div id="staleBanner"></div>
 <div id="warnBanner"></div>
@@ -299,7 +299,7 @@ const ANALYTICS = {"units": {"성복역 현대홈타운|59": {"complex": "성복
 // 실거래 전세 {"단지|면적": {med, n, days, last, renew_med, renew_n}} — 국토부 전월세 '신규' 전세(3층↑) 보증금 중앙값
 const RENT_STATS = {"파크리오|59": {"med": 110000, "n": 19, "days": 180, "last": "2026-12-16", "renew_med": 93450, "renew_n": 32}, "e편한세상광교|101": {"med": 100000, "n": 7, "days": 365, "last": "2026-05-23", "renew_med": 89000, "renew_n": 5}, "e편한세상광교|100": {"med": null, "n": 0, "days": null, "last": null, "renew_med": 87000, "renew_n": 5}, "상록우성|84": {"med": 85000, "n": 3, "days": 180, "last": "2026-09-18", "renew_med": 74750, "renew_n": 2}, "시흥목감 리벤티움|59": {"med": 29000, "n": 3, "days": 365, "last": "2026-07-16", "renew_med": 27800, "renew_n": 3}, "진산마을성원상떼빌|84": {"med": 57000, "n": 11, "days": 180, "last": "2026-12-01", "renew_med": 45550, "renew_n": 8}, "성복역 현대홈타운|84": {"med": 58000, "n": 6, "days": 180, "last": "2026-10-27", "renew_med": 52000, "renew_n": 7}, "진산마을성원상떼빌|133": {"med": 64000, "n": 3, "days": 365, "last": "2026-05-06", "renew_med": 52500, "renew_n": 3}, "서원마을3단지아이파크|127": {"med": 65000, "n": 3, "days": 365, "last": "2026-11-12", "renew_med": 54000, "renew_n": 1}, "수지파크푸르지오|59": {"med": 66000, "n": 13, "days": 180, "last": "2026-11-15", "renew_med": 59000, "renew_n": 3}, "신정7단지상록|84": {"med": 70000, "n": 5, "days": 180, "last": "2026-11-26", "renew_med": 63000, "renew_n": 6}, "성복역 현대홈타운|59": {"med": 50000, "n": 13, "days": 365, "last": "2026-08-01", "renew_med": 44500, "renew_n": 2}, "서원마을3단지아이파크|84": {"med": null, "n": 0, "days": null, "last": null, "renew_med": 41141, "renew_n": 2}};
 // 등기 재확인 범위 {on: 확인일, since: 이 날짜 이후 계약분을 확인}. monitor.py가 하루 한 번 최근 9개월을 다시 조회한다.
-const REG_CHECKED = {"on": "2026-12-25", "since": "2026-03-01"};
+const REG_CHECKED = {"on": "2026-12-26", "since": "2026-03-01"};
 // 밴드 성능은 숨기지 않는다: 워크포워드 백테스트로 잰 실측 적중률을 제목에 표기.
 // 이 단지×평형의 자체 표본(평가 30건+)이 있으면 그 값을, 없으면 전역값을 '전체' 라벨로 구분해 보여준다
 // (예전엔 전역 72%를 모든 카드에 똑같이 붙여 '이 단지의 적중률'로 오독됐다).
@@ -400,7 +400,7 @@ function esc(s) {
 // 데이터 신선도 경고 — 수집이 24시간 넘게 멈추면 화면이 스스로 알린다.
 // (예전엔 launchd가 멈춰도 오래된 값이 정상처럼 보여 알아채기 어려웠다)
 (function staleCheck() {
-  const pairs = [["매매", "2026-12-25T21:02:32+09:00"], ["호가", (QUOTES_META || {}).last_run || ""]];
+  const pairs = [["매매", "2026-12-26T01:35:12+09:00"], ["호가", (QUOTES_META || {}).last_run || ""]];
   const now = Date.now(), bad = [];
   pairs.forEach(([label, iso]) => {
     if (!iso || iso === "-") { bad.push(`${label}: 기록 없음`); return; }
