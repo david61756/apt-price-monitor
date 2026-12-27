@@ -120,4 +120,30 @@ low = s3.split("📉 **저점 이하 실거래**")[1].split("\n\n")[0] if "저�
 chk("3층 이상 저점 이하 실거래 → 📉 신호", "7층" in low and "10억원" in low)
 chk("2층 실거래는 📉 신호에서 제외", "2층" not in low)
 
+# 실패가 있으면 '변동 없음'으로 읽히지 않아야 함 (2026-12-23~27 호가 차단이 '변동 없음'으로 묻혔던 회귀 방지)
+EMPTY = (([], []), ([], [], [], []), ([], [], [], []))
+s4 = update.build_summary(NOW, *EMPTY, [])
+chk("실패 없음 → '변동 없음'", "변동 없음 — 신규/해제/호가 변동이 없습니다." in s4)
+s5 = update.build_summary(NOW, *EMPTY, ["호가 갱신 실패 (마지막 성공 2026-12-23 14:00)"])
+chk("호가 실패 → 상단 ⚠ 표시", "⚠ 호가 갱신 실패 (마지막 성공 2026-12-23 14:00)" in s5)
+chk("호가 실패 → '변동 없음' 단정 안 함", "변동 없음 — 신규/해제/호가" not in s5 and "확인하지 못했습니다" in s5)
+
+s6 = update.build_summary(NOW, *EMPTY, [], notes=["호가 수집 꺼짐 — 호가 변동은 확인하지 않습니다"])
+chk("호가 꺼짐 → ℹ 안내", "ℹ 호가 수집 꺼짐" in s6)
+chk("호가 꺼짐 → '호가 변동이 없습니다'라고 하지 않음", "호가 변동이 없습니다" not in s6)
+
+import json as _json
+import tempfile
+from pathlib import Path as _P
+_orig = update.QUOTES_PATH
+with tempfile.TemporaryDirectory() as td:
+    p = _P(td) / "q.json"
+    p.write_text(_json.dumps({"last_run": "2026-12-23T14:00:13+09:00", "last_error": "전체 매물 0건"}), encoding="utf-8")
+    update.QUOTES_PATH = p
+    chk("실패 메모에 원인·마지막 성공 시각", update._quotes_fail_note() == " (전체 매물 0건 · 마지막 성공 2026-12-23 14:00)")
+    chk("꺼짐 메모는 마지막 호가 시각만", update._quotes_fail_note(last_only=True) == " (마지막 호가 2026-12-23 14:00)")
+    update.QUOTES_PATH = _P(td) / "none.json"
+    chk("상태 파일 없으면 빈 메모", update._quotes_fail_note() == "")
+update.QUOTES_PATH = _orig
+
 print("\n✅ 모든 테스트 통과")

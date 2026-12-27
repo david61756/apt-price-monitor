@@ -22,7 +22,7 @@ import requests
 import monitor
 from monitor import KST, STATE_PATH, fmt_money, load_env
 from analytics import compute_analytics, is_upper_floor
-from quotes import QUOTES_PATH, retag_quotes
+from quotes import QUOTES_PATH, quotes_enabled, retag_quotes
 
 # 요약에 단지별로 나열할 최대 항목 수(초과분은 '외 N건'으로 축약)
 MAX_ITEMS_PER_SECTION = 8
@@ -196,7 +196,7 @@ def buy_map(deals):
 
 
 def build_summary(now, deal_diff, quote_diff, unit_diff, failures, deals=(),
-                  buy_now=None, buy_prev=None):
+                  buy_now=None, buy_prev=None, notes=()):
     new_d, cancel_d = deal_diff
     new_q, down_q, up_q, gone_q = quote_diff      # 매물 단위 — 📌 관심 매물(매물번호 지정) 추적용
     new_u, down_u, up_u, gone_u = unit_diff       # 세대 단위 — 일반 호가 알림
@@ -204,6 +204,7 @@ def build_summary(now, deal_diff, quote_diff, unit_diff, failures, deals=(),
 
     if failures:
         out.append("⚠ " + " / ".join(failures))
+    out += ["ℹ " + n for n in notes]      # 실패는 아니지만 확인하지 않은 항목(예: 호가 수집 꺼짐)
 
     cx, targets, watch = _load_alert_rules()
 
@@ -255,7 +256,9 @@ def build_summary(now, deal_diff, quote_diff, unit_diff, failures, deals=(),
 
     changed = any([new_d, cancel_d, new_u, down_u, up_u, gone_u])
     if not changed:
-        out.append("\n변동 없음 — 신규/해제/호가 변동이 없습니다.")
+        # 실패한 항목이 있으면 '변동 없음'이 아니라 '확인 못 함' — 실패가 정상처럼 읽히지 않게
+        out.append("\n변동 없음 — 신규/해제/호가 변동이 없습니다." if not (failures or notes) else
+                   "\n그 밖의 변동 없음 (위 ⚠·ℹ 항목은 이번 회차에 확인하지 못했습니다)")
         return "\n".join(out)
 
     # 📉 저점 이하 실거래 — 3층 이상 체결가가 직전 기준(이번 거래 반영 전) 저점 매수가 이하. 시장 약세 신호 후보
@@ -329,6 +332,18 @@ def _run(script):
     return True
 
 
+def _quotes_fail_note(last_only=False):
+    """호가 실패 알림에 붙일 원인·마지막 성공 시각 (quotes_state.json 기준). last_only면 시각만."""
+    try:
+        qs = json.loads(QUOTES_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ""
+    parts = [qs["last_error"]] if qs.get("last_error") and not last_only else []
+    if qs.get("last_run"):
+        parts.append(("마지막 호가 " if last_only else "마지막 성공 ") + qs["last_run"][:16].replace("T", " "))
+    return f" ({' · '.join(parts)})" if parts else ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-notify", action="store_true", help="Discord 전송 없이 요약만 출력")
@@ -337,11 +352,18 @@ def main():
     load_env()
     before_deals, before_quotes = snapshot()
 
-    failures = []
+    failures, notes = [], []
     if not _run("monitor.py"):
         failures.append("실거래 갱신 실패")
-    if not _run("quotes_monitor.py"):
-        failures.append("호가 갱신 실패")
+    try:
+        quotes_on = quotes_enabled(monitor.load_config())
+    except SystemExit:
+        quotes_on = True                  # config 오류는 quotes_monitor가 직접 보고하게 둔다
+    if not quotes_on:
+        # 꺼져 있으면 브라우저를 띄우지 않는다(대시보드는 monitor.py가 기존 호가로 이미 렌더)
+        notes.append("호가 수집 꺼짐 — 호가 변동은 확인하지 않습니다" + _quotes_fail_note(last_only=True))
+    elif not _run("quotes_monitor.py"):
+        failures.append("호가 갱신 실패" + _quotes_fail_note())
 
     after_deals, after_quotes = snapshot()
     # 이번 회차에 단지명이 바뀌었어도 직전 스냅샷을 같은 기준(새 이름·unit_key)으로 맞춰 비교
@@ -355,7 +377,8 @@ def main():
 
     summary = build_summary(datetime.now(KST), deal_diff, quote_diff, unit_diff, failures,
                             list(after_deals.values()),
-                            buy_now=buy_map(after_deals.values()), buy_prev=buy_map(before_deals.values()))
+                            buy_now=buy_map(after_deals.values()), buy_prev=buy_map(before_deals.values()),
+                            notes=notes)
     print("\n" + "=" * 50 + "\n" + summary + "\n" + "=" * 50)
 
     if args.no_notify:

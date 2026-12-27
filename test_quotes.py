@@ -163,4 +163,10 @@ TWO = [dict(NEW[0], name="X"), dict(NEW[0], name="Y")]         # 같은 naver_id
 chk("naver_id가 모호하면 건드리지 않음",
     q.retag_quotes(amb, TWO) == 0 and amb["M1"]["complex"] == "옛이름")
 
+# 호가 수집 스위치(config.yaml naver.enabled): 명시적 false일 때만 꺼짐
+chk("naver 키 없음 → 켜짐", q.quotes_enabled({}) is True)
+chk("enabled 미지정 → 켜짐", q.quotes_enabled({"naver": {"trade_types": ["A1"]}}) is True)
+chk("enabled: false → 꺼짐", q.quotes_enabled({"naver": {"enabled": False}}) is False)
+chk("naver: null → 켜짐", q.quotes_enabled({"naver": None}) is True)
+
 print("\n✅ 모든 테스트 통과")

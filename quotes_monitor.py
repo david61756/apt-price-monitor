@@ -56,8 +56,19 @@ def build_quote_messages(events):
             msgs.append(f"⚠ <b>{ev[1]}</b> 매물 0건 — 세션 만료/차단 의심 (이번 회차 정리 스킵)")
         elif kind == "BLOCKED_SUSPECT":
             msgs.append(f"⚠ <b>차단 의심</b> — 전체 매물 급감(직전 {ev[1]} → {ev[2]}건). "
-                        f"저장을 건너뛰었습니다. 네이버 재로그인 후 세션을 갱신하세요.")
+                        f"저장을 건너뛰었습니다. 세션 만료·자동화 차단·네이버 사이트 변경 중 하나로 보입니다 "
+                        f"(logs/quotes.log의 '도착 페이지' 확인).")
     return msgs
+
+
+def _render(cfg, qstate):
+    """대시보드: 매매(state.json) + 호가(qstate) 함께 렌더."""
+    import json
+    state = {}
+    if monitor.STATE_PATH.exists():
+        state = json.loads(monitor.STATE_PATH.read_text(encoding="utf-8"))
+    monitor.DASHBOARD_PATH.parent.mkdir(exist_ok=True)
+    render_dashboard(state, cfg, monitor.DASHBOARD_PATH, quotes_state=qstate)
 
 
 def main():
@@ -71,6 +82,12 @@ def main():
 
     monitor.load_env()
     cfg = monitor.load_config()
+    if not Q.quotes_enabled(cfg):
+        # 네이버 호출 없이 끝낸다. 단지 설정이 바뀌었을 수 있으니(sync_quotes.sh) 기존 호가로 대시보드만 다시 그림
+        print("호가 수집 꺼짐(config.yaml naver.enabled: false) — 네이버를 호출하지 않습니다.")
+        if not args.dry_run:
+            _render(cfg, Q.load_quotes_state())
+        return
     targets = [c for c in cfg["complexes"] if c.get("naver_id")]
     if not targets:
         sys.exit("config.yaml의 어떤 단지에도 naver_id가 없습니다. "
@@ -98,11 +115,19 @@ def main():
         print(f"재태깅: 단지명 변경분 매물 {retagged}건을 현재 이름으로 연결")
     quotes, events = Q.reconcile(qstate, fetched, scanned, now)
 
-    # 차단 의심 → 저장 스킵, 경고만
+    # 차단 의심 → 호가 저장 스킵(기존 보존). 시도·실패 사실만 남기고 실패 코드로 끝낸다
+    # (예전엔 정상 종료해서 update.py 요약이 '변동 없음'으로 나가 실패가 며칠씩 묻혔다).
     if quotes is None:
         print("⚠ 차단 의심으로 저장을 건너뜁니다.")
         monitor.print_changes(build_quote_messages(events))
-        return
+        if not args.dry_run:
+            qstate["last_attempt"] = now.isoformat(timespec="seconds")
+            qstate["last_error"] = "전체 매물 0건 — 세션 만료·자동화 차단·사이트 변경 의심"
+            Q.save_quotes_state(qstate)
+            _render(cfg, qstate)          # 같은 회차에 대시보드 경고에 실패 원인 반영
+        sys.exit(2)
+    qstate["last_attempt"] = now.isoformat(timespec="seconds")
+    qstate.pop("last_error", None)
 
     # 관심단지에서 빠진 매물 정리
     before = len(quotes)
@@ -133,13 +158,7 @@ def main():
         return
 
     Q.save_quotes_state(qstate)
-    # 대시보드: 매매(state.json) + 호가(qstate) 함께 렌더
-    state = {}
-    if monitor.STATE_PATH.exists():
-        import json
-        state = json.loads(monitor.STATE_PATH.read_text(encoding="utf-8"))
-    monitor.DASHBOARD_PATH.parent.mkdir(exist_ok=True)
-    render_dashboard(state, cfg, monitor.DASHBOARD_PATH, quotes_state=qstate)
+    _render(cfg, qstate)
     print(f"quotes_state.json 저장 (활성+소멸 {len(qstate['quotes'])}건), 대시보드 갱신.")
 
 

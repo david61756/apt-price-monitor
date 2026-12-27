@@ -69,6 +69,7 @@ options:
   notify_cancellations: true
 
 naver:
+  enabled: false              # 2026-12-23 네이버 부동산 개편 뒤 자동 수집이 막혀 꺼 둠(마지막 호가 12-23 14:00). 다시 켜려면 true
   trade_types: ["A1", "B1"]   # A1=매매, B1=전세(전세가율·기존주택 전세시세 추적용)
   notify: true
 

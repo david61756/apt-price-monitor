@@ -48,6 +48,13 @@ venv 없음. 스크립트는 시스템 `python3`(= /opt/anaconda3/bin, 셸 스�
   (`deal_sort`/`quote_sort` localStorage). 호가 목록은 **SALE_Q(매매)만** — 전세가 섞이지 않게.
 - 호가는 **네이버 비공식 API**(ToS 회색지대) — 하루 1회 수준으로만. **과거 백필 불가**(수집 시작일부터 스냅샷만 축적). 로그인 세션은 `.naver_profile`에 저장. 방식B는 `naver_curl.txt` 토큰이 ~3시간 만료.
 - 세션만료/차단 방어: 전체 0건이면 `BLOCKED_SUSPECT`로 저장 스킵(기존 보존), 부분 0건은 `EMPTY_SUSPECT`로 해당 단지 GONE 판정만 스킵. GONE은 연속 2회 미관측(2일 디바운스) 후 확정.
+  차단 시 quotes_monitor는 **종료코드 2** + `quotes_state.last_attempt/last_error` 기록 → Discord 요약 상단 ⚠·대시보드 배너에 원인 표시('변동 없음'으로 묻히지 않게).
+- ⛔ **2026-12-23 18시부터 호가 수집 중단**: `new.land.naver.com/complexes/{id}`가 `fin.land.naver.com`으로 리다이렉트된 뒤
+  자동화 브라우저는 404로 끝남(페이지가 telemetry로 `NAVIGATOR_WEB_DRIVER` 신호 전송). 옛 `/api/articles/complex/` 요청이 안 생겨 토큰 캡처 실패.
+  봇 탐지 우회(stealth 등)로 고치지 않는다. 마지막 정상 호가 = 2026-12-23 14:00(활성 609건).
+  → 2026-12-28 `config.yaml naver.enabled: false`로 **호가 수집 꺼 둠**: update.py는 quotes_monitor를 아예 안 띄우고 Discord에 ℹ 안내,
+  quotes_monitor 단독 실행(sync_quotes.sh 포함)은 네이버 호출 없이 기존 호가로 대시보드만 렌더, 대시보드는 'ℹ 호가 수집 꺼짐' 배너.
+  대시보드 YAML 내보내기도 `enabled: false`를 보존한다. 다시 켜려면 `true`(또는 줄 삭제).
 - `config.yaml`의 `match`는 **실제 등록 단지명과 정확 일치** 필요(예: `이매촌(삼성)` — 괄호까지). `areas`는 실제 존재하는 전용면적 정수.
 - data.go.kr는 기본 curl/스크립트 User-Agent 차단 → 코드가 브라우저 UA로 호출.
 - 등기일(`rgst_date`)·동(`apt_dong`)·매수/매도자(`buyer_gbn`/`sler_gbn`): 국토부는 **등기 뒤에야** 동·등기일을 공개(계약→등기 중앙 82일, 98%가 120일 안).

@@ -418,7 +418,8 @@ function esc(s) {
 // 데이터 신선도 경고 — 수집이 24시간 넘게 멈추면 화면이 스스로 알린다.
 // (예전엔 launchd가 멈춰도 오래된 값이 정상처럼 보여 알아채기 어려웠다)
 (function staleCheck() {
-  const pairs = [["매매", "__LAST_RUN__"], ["호가", (QUOTES_META || {}).last_run || ""]];
+  const qm = QUOTES_META || {};
+  const pairs = [["매매", "__LAST_RUN__"]].concat(qm.disabled ? [] : [["호가", qm.last_run || ""]]);
   const now = Date.now(), bad = [];
   pairs.forEach(([label, iso]) => {
     if (!iso || iso === "-") { bad.push(`${label}: 기록 없음`); return; }
@@ -427,13 +428,26 @@ function esc(s) {
     const hrs = (now - t) / 3600000;
     if (hrs >= 24) bad.push(`${label} ${Math.floor(hrs / 24)}일 ${Math.floor(hrs % 24)}시간 전`);
   });
-  if (!bad.length) return;
-  document.getElementById("staleBanner").innerHTML = `
-    <div class="warn">⚠ <b>데이터가 최신이 아닙니다</b> — ${bad.map(esc).join(" · ")}.
-      자동 수집(launchd)이 멈췄거나 Mac이 꺼져 있었을 수 있습니다.
+  // 호가 수집을 일부러 꺼 둔 경우 — 오래된 호가가 현재 값처럼 보이지 않게 기준 시각을 알린다
+  const qOff = qm.disabled
+    ? `<div class="warn">ℹ <b>호가 수집 꺼짐</b> — 네이버 부동산 개편(2026-12-23) 뒤 자동 수집이 막혀 중지했습니다.
+        호가 수치는 마지막 수집 <b>${esc(String(qm.last_run || "-").slice(0, 16).replace("T", " "))}</b> 기준입니다.
+        실거래는 계속 갱신됩니다.</div>`
+    : "";
+  // 스케줄러는 돌았는데 호가 수집 자체가 실패한 경우 — '멈춤'과 구분해 원인을 보여 준다
+  const qFail = !qm.disabled && qm.last_error
+    ? `호가 수집은 ${String(qm.last_attempt || "").slice(0, 16).replace("T", " ")}에도 시도됐지만 실패했습니다(${qm.last_error}).`
+    : "";
+  if (!bad.length && !qFail) { document.getElementById("staleBanner").innerHTML = qOff; return; }
+  const cause = qFail
+    ? `${esc(qFail)} 스케줄러는 정상이며, 원인은 <code>logs/quotes.log</code>의 '도착 페이지'에서 확인하세요.`
+    : `자동 수집(launchd)이 멈췄거나 Mac이 꺼져 있었을 수 있습니다.
       터미널에서 <code>bash run_quotes.sh</code> 를 실행하거나
-      <code>launchctl list | grep aptmonitor</code> 로 스케줄러를 확인하세요.
-      <b>아래 수치는 위 시점 기준</b>이며 현재 시세와 다를 수 있습니다.</div>`;
+      <code>launchctl list | grep aptmonitor</code> 로 스케줄러를 확인하세요.`;
+  document.getElementById("staleBanner").innerHTML = `
+    <div class="warn">⚠ <b>데이터가 최신이 아닙니다</b> — ${bad.length ? bad.map(esc).join(" · ") : "호가 최근 수집 실패"}.
+      ${cause}
+      <b>아래 수치는 위 시점 기준</b>이며 현재 시세와 다를 수 있습니다.</div>` + qOff;
 })();
 
 function showTab(name) {
@@ -1702,7 +1716,9 @@ function buildYaml(complexes) {
   // 호가 수집 옵션(naver:) 보존
   const nv = CONFIG.naver || {};
   const tt = (nv.trade_types && nv.trade_types.length) ? nv.trade_types : ["A1"];
-  out += `\\nnaver:\\n  trade_types: [${tt.map(yamlStr).join(", ")}]\\n`;
+  out += `\\nnaver:\\n`;
+  if (nv.enabled === false) out += `  enabled: false\\n`;
+  out += `  trade_types: [${tt.map(yamlStr).join(", ")}]\\n`;
   out += `  notify: ${nv.notify ?? true}\\n`;
   return out;
 }
@@ -1793,6 +1809,9 @@ def render_dashboard(state, cfg, out_path, quotes_state=None):
     quotes_meta = {
         "tracking_since": qs.get("tracking_since", ""),
         "last_run": qs.get("last_run", ""),
+        "last_attempt": qs.get("last_attempt", ""),
+        "last_error": qs.get("last_error", ""),
+        "disabled": (cfg.get("naver") or {}).get("enabled", True) is False,
     }
 
     config_pub = {

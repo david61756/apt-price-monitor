@@ -94,9 +94,13 @@ def fetch_all_playwright(cfg, headless=True, log=print):
                 log(f"호가 조회(PW): {c['name']} (naver_id={nid}) ...")
                 page = ctx.new_page()
                 raws, ok = _fetch_articles_inpage(page, str(nid), trade_types)
+                landed = page.url             # 토큰 실패 원인 진단용(리다이렉트·404 여부)
                 page.close()
                 if not raws and not ok:
-                    log("    ! 토큰/조회 실패 — 로그인이 필요하면: python naver_playwright.py login")
+                    log(f"    ! 토큰/조회 실패 (도착 페이지: {landed[:100]})"
+                        + (" — 404로 이동: 네이버가 자동화 브라우저를 막거나 주소를 바꾼 것으로 보임"
+                           if "404" in landed else
+                           " — 로그인이 필요하면: python naver_playwright.py login"))
                 recs = []
                 for raw in raws:
                     r = parse_article(raw, c["name"], c["lawd_cd"], c.get("naver_id"))

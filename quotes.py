@@ -276,6 +276,11 @@ def prune_quotes(quotes, complexes):
 
 # --------------------------------------------------------------------- state IO
 
+def quotes_enabled(cfg):
+    """config.yaml naver.enabled — 명시적으로 false일 때만 호가 수집을 끈다(키가 없으면 켜짐)."""
+    return (cfg.get("naver") or {}).get("enabled", True) is not False
+
+
 def load_quotes_state(path=QUOTES_PATH):
     path = Path(path)
     if not path.exists():
