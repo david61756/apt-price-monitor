@@ -155,7 +155,7 @@ _TEMPLATE = """<!DOCTYPE html>
 
 <div class="tabs">
   <button id="tabBtnDash" class="active" onclick="showTab('dash')">📊 매매 실거래</button>
-  <button id="tabBtnQuotes" onclick="showTab('quotes')">🏷️ 호가</button>
+  <button __QUOTE_VISIBILITY__ id="tabBtnQuotes" onclick="showTab('quotes')">🏷️ 호가</button>
   <button id="tabBtnManage" onclick="showTab('manage')">⚙️ 단지 관리</button>
 </div>
 
@@ -204,6 +204,7 @@ _TEMPLATE = """<!DOCTYPE html>
 </div>
 
 <div id="tab-quotes" style="display:none">
+__MANUAL_PANEL__
   <div id="quotesEmpty" class="section" style="display:none">
     <h2>🏷️ 호가 데이터가 아직 없습니다</h2>
     <div class="legend" style="line-height:1.8">
@@ -419,7 +420,7 @@ function esc(s) {
 // (예전엔 launchd가 멈춰도 오래된 값이 정상처럼 보여 알아채기 어려웠다)
 (function staleCheck() {
   const qm = QUOTES_META || {};
-  const pairs = [["매매", "__LAST_RUN__"]].concat(qm.disabled ? [] : [["호가", qm.last_run || ""]]);
+  const pairs = [["매매", "__LAST_RUN__"]].concat(!qm.local || qm.disabled ? [] : [["호가", qm.last_run || ""]]);
   const now = Date.now(), bad = [];
   pairs.forEach(([label, iso]) => {
     if (!iso || iso === "-") { bad.push(`${label}: 기록 없음`); return; }
@@ -429,7 +430,7 @@ function esc(s) {
     if (hrs >= 24) bad.push(`${label} ${Math.floor(hrs / 24)}일 ${Math.floor(hrs % 24)}시간 전`);
   });
   // 호가 수집을 일부러 꺼 둔 경우 — 오래된 호가가 현재 값처럼 보이지 않게 기준 시각을 알린다
-  const qOff = qm.disabled
+  const qOff = qm.local && qm.disabled
     ? `<div class="warn">ℹ <b>호가 수집 꺼짐</b> — 네이버 부동산 개편(2026-12-23) 뒤 자동 수집이 막혀 중지했습니다.
         호가 수치는 마지막 수집 <b>${esc(String(qm.last_run || "-").slice(0, 16).replace("T", " "))}</b> 기준입니다.
         실거래는 계속 갱신됩니다.</div>`
@@ -577,7 +578,7 @@ function dealCardHtml(complex, region, units) {
   // 현재 최저호가(매매만) — 같은 평형의 최신 실거래 대비
   const ask = units.filter(u => u.ask != null).map(u =>
     `${L(u)}<b>${fmtMoney(u.ask)}</b> (${pctSpan((u.ask - u.last.amount) / u.last.amount * 100)})`);
-  const askHtml = ask.length ? `<div class="meta">🏷️ 현재 최저호가 ${ask.join(" · ")}</div>` : "";
+  const askHtml = ask.length ? `<div class="meta">🏷️ ${QUOTES_META.disabled ? "마지막 수집 당시" : "현재"} 최저호가 ${ask.join(" · ")}</div>` : "";
   // 🎯 목표가(config targets) — 있으면 상태를 항상 표시, 도달 시 강조
   const targetHtml = units.filter(u => u.target).map(u => (u.ask != null && u.ask <= u.target)
     ? `<div class="meta" style="color:#15803d;font-weight:700">🎯 ${L(u)}목표가 도달! 최저호가 ${fmtMoney(u.ask)} ≤ 목표 ${fmtMoney(u.target)}</div>`
@@ -1757,6 +1758,7 @@ function copyYaml() {
     .then(() => setStatus("📋 YAML이 복사되었습니다. config.yaml에 붙여넣으세요.", true))
     .catch(() => setStatus("복사 실패 — 'GitHub에서 직접 편집'을 이용하세요.", false));
 }
+__MANUAL_SCRIPT__
 </script>
 </body>
 </html>
@@ -1779,7 +1781,12 @@ def _visible_rents(state, complexes):
     return out
 
 
-def render_dashboard(state, cfg, out_path, quotes_state=None):
+def render_dashboard(state, cfg, out_path, quotes_state=None, *, local=False):
+    # 공개가 기본값. 로컬 출력은 docs 트리 외부에서만 허용한다.
+    if local and (Path(__file__).resolve().parent / "docs") in out_path.resolve().parents:
+        raise ValueError("로컬 호가를 docs에 저장할 수 없습니다")
+    if not local:
+        quotes_state = None
     complexes = cfg.get("complexes", [])
     all_deals = sorted(state.get("deals", {}).values(), key=lambda d: d["date"])
 
@@ -1807,6 +1814,7 @@ def render_dashboard(state, cfg, out_path, quotes_state=None):
     visible_quotes = [q for q in qs.get("quotes", {}).values()
                       if quote_in_config(q, complexes) is not None]
     quotes_meta = {
+        "local": local,
         "tracking_since": qs.get("tracking_since", ""),
         "last_run": qs.get("last_run", ""),
         "last_attempt": qs.get("last_attempt", ""),
@@ -1821,7 +1829,7 @@ def render_dashboard(state, cfg, out_path, quotes_state=None):
              "match": c.get("match") or [],
              "areas": c.get("areas") or [],
              "targets": {str(k): v for k, v in (c.get("targets") or {}).items()},
-             "watch": c.get("watch") or [],
+             "watch": (c.get("watch") or []) if local else [],
              "pyeong": {str(k): v for k, v in (c.get("pyeong") or {}).items()},
              **({"naver_id": c["naver_id"]} if c.get("naver_id") else {})}
             for c in complexes
@@ -1838,8 +1846,18 @@ def render_dashboard(state, cfg, out_path, quotes_state=None):
     # 카드 지역별 그룹핑용: config 단지명 → 지역 라벨(시군구)
     region_map = {c["name"]: (c.get("region") or c.get("lawd_cd") or "기타 지역")
                   for c in complexes}
+    import html as html_lib
+    panel = script = ""
+    if local:
+        root = Path(__file__).resolve().parent
+        date = str(qs.get("last_run") or "기록 없음")[:16].replace("T", " ")
+        panel = (root / "manual_quotes.html").read_text().replace("__DATE__", html_lib.escape(date))
+        script = (root / "manual_quotes.js").read_text()
     subs = {
+        "MANUAL_PANEL": panel,
+        "MANUAL_SCRIPT": script,
         "LAST_RUN": state.get("last_run", "-"),
+        "QUOTE_VISIBILITY": "" if local else 'hidden style="display:none"',
         "TOTAL": str(len(visible)),
         "WATCHED": str(len(complexes)),
         "DEALS": _js(visible),

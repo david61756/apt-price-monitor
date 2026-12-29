@@ -62,9 +62,35 @@ def commit_push():
     return False, "push 실패 — 네트워크/토큰 확인"
 
 
+def render_local():
+    import monitor
+    import quotes
+    from dashboard import render_dashboard
+    path = BASE / ".local-dashboard" / "index.html"
+    path.parent.mkdir(mode=0o700, exist_ok=True)
+    state = json.loads(monitor.STATE_PATH.read_text(encoding="utf-8"))
+    render_dashboard(state, monitor.load_config(), path, quotes.load_quotes_state(), local=True)
+    return path
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **k):
         super().__init__(*a, directory=str(DOCS), **k)
+
+    def send_head(self):
+        if self.path.split("?", 1)[0] in ("/", "/index.html"):
+            if self.headers.get("Host", "").split(":")[0] not in ("localhost", "127.0.0.1"):
+                self.send_error(403)
+                return None
+            from io import BytesIO
+            data = render_local().read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            return BytesIO(data)
+        return super().send_head()
 
     def do_POST(self):
         if self.path.split("?")[0] != "/save-order":

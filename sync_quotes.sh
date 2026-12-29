@@ -49,8 +49,8 @@ echo "===== $(ts) config 변경 감지 → 호가 동기화 =====" >> "$LOG"
 if ! git pull --rebase --autostash origin main >> "$LOG" 2>&1; then
   if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
     echo "$(ts) rebase 충돌 — 생성물 원격 우선 해소" >> "$LOG"
-    git checkout --ours -- docs/index.html quotes_state.json state.json config.yaml >> "$LOG" 2>&1 || true
-    git add docs/index.html quotes_state.json state.json config.yaml >> "$LOG" 2>&1 || true
+    git checkout --ours -- docs/index.html state.json config.yaml >> "$LOG" 2>&1 || true
+    git add docs/index.html state.json config.yaml >> "$LOG" 2>&1 || true
     git rebase --continue >> "$LOG" 2>&1 || git rebase --abort >> "$LOG" 2>&1
   else
     echo "$(ts) git pull 실패(네트워크 등) — 종료" >> "$LOG"; exit 0
@@ -59,7 +59,7 @@ fi
 
 python3 quotes_monitor.py >> "$LOG" 2>&1
 echo "quotes_monitor 종료코드: $?" >> "$LOG"
-git add quotes_state.json docs/index.html >> "$LOG" 2>&1
+git add docs/index.html >> "$LOG" 2>&1
 if git diff --cached --quiet; then
   echo "변경 없음 — 커밋 생략" >> "$LOG"
 else

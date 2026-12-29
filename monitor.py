@@ -585,13 +585,7 @@ def main():
     STATE_PATH.write_text(
         json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
     DASHBOARD_PATH.parent.mkdir(exist_ok=True)
-    # 호가 데이터가 있으면 함께 렌더(읽기만 — 매매 워크플로에 영향 없음)
-    try:
-        from quotes import load_quotes_state, QUOTES_PATH
-        qstate = load_quotes_state(QUOTES_PATH) if QUOTES_PATH.exists() else None
-    except Exception:
-        qstate = None
-    render_dashboard(state, cfg, DASHBOARD_PATH, quotes_state=qstate)
+    render_dashboard(state, cfg, DASHBOARD_PATH)
     print(f"state.json 저장 (관심단지 누적 {len(known)}건), 대시보드 갱신: {DASHBOARD_PATH}")
 
 

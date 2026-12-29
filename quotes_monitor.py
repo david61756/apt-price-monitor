@@ -62,13 +62,13 @@ def build_quote_messages(events):
 
 
 def _render(cfg, qstate):
-    """대시보드: 매매(state.json) + 호가(qstate) 함께 렌더."""
+    """대시보드: 매매(state.json) + 공개용 렌더 (호가는 로컬 서버에서만 표시)."""
     import json
     state = {}
     if monitor.STATE_PATH.exists():
         state = json.loads(monitor.STATE_PATH.read_text(encoding="utf-8"))
     monitor.DASHBOARD_PATH.parent.mkdir(exist_ok=True)
-    render_dashboard(state, cfg, monitor.DASHBOARD_PATH, quotes_state=qstate)
+    render_dashboard(state, cfg, monitor.DASHBOARD_PATH)
 
 
 def main():

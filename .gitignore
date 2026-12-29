@@ -7,3 +7,6 @@ __pycache__/
 naver_curl.txt
 .naver_profile/
 logs/
+
+/quotes_state.json
+/.local-dashboard/
