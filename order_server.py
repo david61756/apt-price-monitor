@@ -93,6 +93,27 @@ class Handler(SimpleHTTPRequestHandler):
         return super().send_head()
 
     def do_POST(self):
+        if self.path in ("/history", "/history/save"):
+            from manual_history import history
+            import sqlite3
+            host = self.headers.get("Host", "")
+            if (host not in (f"localhost:{self.server.server_port}", f"127.0.0.1:{self.server.server_port}")
+                    or self.headers.get("Origin") != "http://" + host
+                    or self.headers.get_content_type() != "application/json"):
+                self.send_error(403)
+                return
+            try:
+                size = int(self.headers.get("Content-Length", 0))
+                if not 0 < size <= 65536:
+                    raise ValueError
+                result = history(json.loads(self.rfile.read(size)), save=self.path == "/history/save")
+            except (ValueError, TypeError):
+                self._json(400, {"msg": "단지와 집계값을 확인하세요."})
+            except (OSError, sqlite3.Error):
+                self._json(500, {"msg": "로컬 이력 DB를 확인하세요."})
+            else:
+                self._json(200, result)
+            return
         if self.path.split("?")[0] != "/save-order":
             self.send_error(404)
             return
@@ -113,7 +134,7 @@ class Handler(SimpleHTTPRequestHandler):
         body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
         self.send_response(code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
-        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         self.wfile.write(body)

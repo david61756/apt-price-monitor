@@ -32,11 +32,72 @@ function setupManual() {
   const input = document.getElementById("manualText");
   const output = document.getElementById("manualResult");
   CONFIG.complexes.forEach((c,i) => select.add(new Option(c.name,i)));
-  select.onchange = () => { input.value = ""; output.textContent = ""; };
-  input.oninput = () => { output.textContent = ""; };
+  const save = document.getElementById("manualSave");
+  const status = document.getElementById("manualStatus");
+  const table = document.getElementById("manualHistory");
+  const online = location.protocol === "http:" && ["localhost","127.0.0.1"].includes(location.hostname);
+  let pending = [], request = 0;
+  function draw(records) {
+    table.replaceChildren();
+    for (const r of records) {
+      const tr = table.insertRow();
+      tr.insertCell().textContent = r.stamp.slice(0,19).replace("T"," ");
+      tr.insertCell().textContent = r.key;
+      for (const k of ["n","min","median","mean","max","high"]) {
+        const td = tr.insertCell();
+        const fmt = x => k === "n" ? String(x) : fmtMoney(x);
+        td.textContent = r[k] == null ? "—" : fmt(r[k]);
+        const d = r.delta[k];
+        if (d != null) {
+          const span = document.createElement("small");
+          span.style.color = d > 0 ? "#b91c1c" : d < 0 ? "#1d4ed8" : "#64748b";
+          span.textContent = d === 0 ? " (동일)" : " (" + (d > 0 ? "+" : "") + fmt(d) + ")";
+          if (d && k !== "n") {
+            const pct = 100 * d / (r[k] - d);
+            span.textContent += " " + (pct > 0 ? "+" : "") + pct.toFixed(1) + "%";
+          }
+          td.append(span);
+        }
+      }
+    }
+  }
+  async function sync(write) {
+    const seq = ++request;
+    const c = CONFIG.complexes[select.value];
+    if (!online) {
+      status.textContent = "저장과 이력 조회는 로컬 서버에서 가능합니다.";
+      return;
+    }
+    const rows = pending;
+    if (write) save.disabled = true;
+    try {
+      const response = await fetch(write ? "/history/save" : "/history", {
+        method:"POST", headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({id:c.naver_id, rows:write ? rows : []})
+      });
+      const result = await response.json();
+      if (seq !== request) return;
+      if (!response.ok) throw Error(result.msg);
+      draw(result.records);
+      status.textContent = write ? (result.saved ? result.saved + "개 집계 저장 완료" : "오늘 같은 집계가 이미 저장됐습니다.")
+        : result.records.length ? "" : "아직 저장한 집계가 없습니다.";
+    } catch (err) {
+      if (seq !== request) return;
+      status.textContent = "이력 처리 실패 · 로컬 서버와 집계값을 확인하세요.";
+      if (write && rows === pending) save.disabled = false;
+    }
+  }
+  save.onclick = () => {
+    if (pending.length && confirm(output.textContent + "\n단지와 카드 수를 확인했나요? 이 Mac에 저장합니다.")) sync(true);
+  };
+  input.oninput = () => { pending = []; save.disabled = true; output.textContent = ""; };
+  select.onchange = () => { input.value = ""; input.oninput(); table.replaceChildren(); sync(false); };
+  sync(false);
   document.getElementById("manualCalc").onclick = () => {
     const c = CONFIG.complexes[select.value];
     const {count, summary} = summarizeCards(input.value, c.areas);
+    pending = summary;
+    save.disabled = !online || !summary.length;
     const lines = [c.name + " · 인식 " + count + "개 · 화면의 매물 수와 대조하세요."];
     for (const x of summary) {
       lines.push(x.key + " · " + x.n + "개 | 최저 " + fmtMoney(x.min) +
